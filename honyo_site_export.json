@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18T21:01:10.045942+00:00",
+  "generated_at": "2026-12-19T21:01:06.791310+00:00",
   "schema_version": 1,
-  "count": 400,
+  "count": 401,
   "affiliate_amazon_tag": "otona_radio-22",
   "notes": "summary_md=description.md散文(Web掲載可)。生OCR全文は非出力(著作権)。publisher/ISBN13/読了時間はパイプラインに無し。cover_scan=/covers/<asin>.jpg(ルート相対・源=assets/covers=サムネと同一クリーン書影・honyouyaku-webが/covers/でCDN配信)。契約=docs/web_data_handoff.md。",
   "books": [
@@ -15406,7 +15406,7 @@
           "variant": "v25_asm",
           "video_id": "KZNnbyzYRA4",
           "url": "https://youtu.be/KZNnbyzYRA4",
-          "privacy": "private",
+          "privacy": "public",
           "publish_at": "2026-10-13T17:00:00+09:00",
           "uploaded_at": "2026-10-13T00:08:48.845365+00:00"
         }
@@ -16353,7 +16353,7 @@
           "variant": "v24_radio",
           "video_id": "ZnvLyWPsik4",
           "url": "https://youtu.be/ZnvLyWPsik4",
-          "privacy": "private",
+          "privacy": "public",
           "publish_at": "2026-10-04T17:00:00+09:00",
           "uploaded_at": "2026-10-03T00:58:43.398067+00:00"
         }
@@ -23958,6 +23958,145 @@
       "updated_at": null
     },
     {
+      "asin": "B0D3JFXBFW",
+      "slug": "b0d3jfxbfw",
+      "title_book": "Protocols",
+      "title_video": "【未邦訳688ページ】Protocols｜アンドリュー・ヒューバーマン｜朝の光・睡眠・集中の科学を3時間で読み解く",
+      "author": null,
+      "publisher": null,
+      "genre": null,
+      "amazon_url": "https://www.amazon.co.jp/dp/B0D3JFXBFW?tag=otona_radio-22&linkCode=ll1",
+      "shelf_name": "本のまとめ棚",
+      "shelf_url": "https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22",
+      "shelf_items": [],
+      "action_plans": [],
+      "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/B0D3JFXBFW.jpg",
+      "rakuten_url": null,
+      "cover_scan": "/covers/B0D3JFXBFW.jpg",
+      "summary_md": "▼『Protocols』アンドリュー・ヒューバーマン 著\n▶ Amazonで見る: https://link.amazon/B06W8fFLf\n\nスタンフォード大学医学部准教授・神経科学者アンドリュー・ヒューバーマンの著書『Protocols: An Operating Manual for the Human Body』（2026年9月刊・688頁・未邦訳）を全10章で解説します。ポッドキャスト「Huberman Lab」の知見を集約し、ニューヨーク・タイムズ ベストセラー1位となった話題書です。\n\n【この動画で分かること】\n第1章：課金より0円の行動を重んじる本書の全体像\n第2章：朝の光と夜のLEDが体内時計に働く仕組み\n第3章：深い睡眠に関わる体温・入浴・珈琲・飲酒の条件\n第4章：呼吸・冷水・NSDRと自律神経・喪失の脳科学\n第5章：別室スマホと小休止・自己テストによる集中と学習\n第6章：基礎代謝の誤解と腸の糖センサー・発酵食品の役割\n第7章：食後の散歩と週3回の筋トレ・休養週の運動設計\n第8章：サプリや処方薬を巡る論争と日本の法規制\n第9章：科学的根拠の強弱で整理した優先順位と自己観察法\n第10章：本の手順を日本の通勤・住まい・食事に合わせて並べ直した1日の行動表\n\n本動画は著者の主張だけでなく、比較試験で裏付けられた知見と根拠の薄い仮説を切り分け、利害関係への批判や日本の住環境・法制度との差も検証します。\nこの動画は書籍の内容の解説であり、医療の助言ではありません。体調や治療・服薬については医師にご相談ください。\n\n\n目次\n0:00:00 オープニング\n0:00:05 第1章 この本は何者か｜話題書『人体の取説』の概要と全体地図\n0:08:06 第2章 朝の光と夜のLED｜朝日と夜LEDが体内時計を動かす仕組み\n0:17:11 窓越し採光の限界と1日の光4段階・赤色光\n0:25:20 就寝時の薄明かりの影響と日本の住宅・梅雨\n0:34:40 第3章 熟睡と風呂・カフェイン・寝酒｜睡眠4段階とカフェインの仕組み\n0:41:40 熱い風呂と靴下の注意点・酒と珈琲の門限\n0:50:26 朝の珈琲遅延論争と日本の湯船・飲み会\n1:00:30 第4章 ストレス・冷水・NSDR｜ストレスの仕組みと自律神経を整える呼吸法\n1:08:25 冷水と眠らない深い休息NSDR\n1:17:10 反芻思考と過去の傷・喪失に向き合う脳科学\n1:26:47 第5章 スマホ隔離と大人の勉強法｜同室スマホの認知低下と20倍速の脳内反復\n1:34:27 蛍光ペンと夢宣言の盲点・WOOP学習法\n1:44:12 第6章 食事と腸・断食｜基礎代謝の誤解と脳に働く腸の糖センサー\n1:51:44 タンパク質効率と皿3等分・水分補給の設計\n1:59:55 8時間断食の検証と味噌・納豆の発酵食品\n2:10:05 第7章 筋トレ・有酸素・食後散歩｜食後10分の散歩と週3回の限界筋トレ設計\n2:17:22 余力を残さない理由と3ヶ月ごとの休養週\n2:26:22 第8章 サプリと薬｜米国のサプリ流行と「行動9割」の基本原則\n2:36:33 過去発言からの修正とスポンサーとの距離\n2:45:02 メラトニン・処方薬の論争と日本の法規制\n2:53:53 第9章 まとめ｜全技術1枚マップと自分を実験室にする方法\n3:00:45 第10章 日本の暮らしに合わせた1日の行動表｜朝から夜・1週間の回し方\n\n▼ 動画に出てきた食品\n【発酵食品】\n納豆 ▶ https://link.amazon/B0gUosXMX\n味噌 ▶ https://link.amazon/B05HCW4NU\nキムチ ▶ https://link.amazon/B0ee4ZRpN\nぬか漬け（ぬか床） ▶ https://link.amazon/B0j27LtnC\nヨーグルト ▶ https://link.amazon/B08hOT8br\n【飲み物】\nデカフェのコーヒー ▶ https://link.amazon/B08hjdoI8\n緑茶 ▶ https://link.amazon/B08Pjjk3D\n麦茶 ▶ https://link.amazon/B0iiJkrfk\n【たんぱく質と間食】\nサバ缶（水煮） ▶ https://link.amazon/B02uro44e\nオートミール ▶ https://link.amazon/B01V6GwTq\nミックスナッツ（無塩） ▶ https://link.amazon/B02zKdUB4",
+      "chapters": [
+        {
+          "t": "0:00:00",
+          "title": "オープニング"
+        },
+        {
+          "t": "0:00:05",
+          "title": "第1章 この本は何者か｜話題書『人体の取説』の概要と全体地図"
+        },
+        {
+          "t": "0:08:06",
+          "title": "第2章 朝の光と夜のLED｜朝日と夜LEDが体内時計を動かす仕組み"
+        },
+        {
+          "t": "0:17:11",
+          "title": "窓越し採光の限界と1日の光4段階・赤色光"
+        },
+        {
+          "t": "0:25:20",
+          "title": "就寝時の薄明かりの影響と日本の住宅・梅雨"
+        },
+        {
+          "t": "0:34:40",
+          "title": "第3章 熟睡と風呂・カフェイン・寝酒｜睡眠4段階とカフェインの仕組み"
+        },
+        {
+          "t": "0:41:40",
+          "title": "熱い風呂と靴下の注意点・酒と珈琲の門限"
+        },
+        {
+          "t": "0:50:26",
+          "title": "朝の珈琲遅延論争と日本の湯船・飲み会"
+        },
+        {
+          "t": "1:00:30",
+          "title": "第4章 ストレス・冷水・NSDR｜ストレスの仕組みと自律神経を整える呼吸法"
+        },
+        {
+          "t": "1:08:25",
+          "title": "冷水と眠らない深い休息NSDR"
+        },
+        {
+          "t": "1:17:10",
+          "title": "反芻思考と過去の傷・喪失に向き合う脳科学"
+        },
+        {
+          "t": "1:26:47",
+          "title": "第5章 スマホ隔離と大人の勉強法｜同室スマホの認知低下と20倍速の脳内反復"
+        },
+        {
+          "t": "1:34:27",
+          "title": "蛍光ペンと夢宣言の盲点・WOOP学習法"
+        },
+        {
+          "t": "1:44:12",
+          "title": "第6章 食事と腸・断食｜基礎代謝の誤解と脳に働く腸の糖センサー"
+        },
+        {
+          "t": "1:51:44",
+          "title": "タンパク質効率と皿3等分・水分補給の設計"
+        },
+        {
+          "t": "1:59:55",
+          "title": "8時間断食の検証と味噌・納豆の発酵食品"
+        },
+        {
+          "t": "2:10:05",
+          "title": "第7章 筋トレ・有酸素・食後散歩｜食後10分の散歩と週3回の限界筋トレ設計"
+        },
+        {
+          "t": "2:17:22",
+          "title": "余力を残さない理由と3ヶ月ごとの休養週"
+        },
+        {
+          "t": "2:26:22",
+          "title": "第8章 サプリと薬｜米国のサプリ流行と「行動9割」の基本原則"
+        },
+        {
+          "t": "2:36:33",
+          "title": "過去発言からの修正とスポンサーとの距離"
+        },
+        {
+          "t": "2:45:02",
+          "title": "メラトニン・処方薬の論争と日本の法規制"
+        },
+        {
+          "t": "2:53:53",
+          "title": "第9章 まとめ｜全技術1枚マップと自分を実験室にする方法"
+        },
+        {
+          "t": "3:00:45",
+          "title": "第10章 日本の暮らしに合わせた1日の行動表｜朝から夜・1週間の回し方"
+        }
+      ],
+      "videos": [
+        {
+          "format": "long",
+          "variant": "kaibou",
+          "video_id": "aO7L5-xjagQ",
+          "url": "https://youtu.be/aO7L5-xjagQ",
+          "privacy": "public",
+          "publish_at": "2026-12-19T14:32:35Z",
+          "uploaded_at": "2026-12-19T13:51:39.513064+00:00"
+        }
+      ],
+      "excerpt": null,
+      "article_category": null,
+      "article_tags": null,
+      "article_format": null,
+      "reading_time": null,
+      "article": null,
+      "sources": null,
+      "article_ruleset": null,
+      "article_has_source": false,
+      "article_review_status": null,
+      "article_reviewed_at": null,
+      "goods": [],
+      "indexable": false,
+      "has_raw": false,
+      "raw_type": null,
+      "updated_at": "2026-12-19T14:09:40.078860+00:00"
+    },
+    {
       "asin": "B0D3TZXG2N",
       "slug": "b0d3tzxg2n",
       "title_book": "好きな場所、時間、スタイルで月8万円稼げる！ちいさな起業のすすめ",
@@ -30317,7 +30456,7 @@
           "variant": "v25_asm",
           "video_id": "04KXDihtFes",
           "url": "https://youtu.be/04KXDihtFes",
-          "privacy": "private",
+          "privacy": "public",
           "publish_at": "2026-10-25T17:00:00+09:00",
           "uploaded_at": "2026-10-25T04:30:39.796569+00:00"
         }
