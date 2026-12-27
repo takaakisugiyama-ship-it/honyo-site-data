@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T21:01:41.042371+00:00",
+  "generated_at": "2026-12-27T21:05:21.502917+00:00",
   "schema_version": 1,
-  "count": 406,
+  "count": 417,
   "affiliate_amazon_tag": "otona_radio-22",
   "notes": "summary_md=description.md散文(Web掲載可)。生OCR全文は非出力(著作権)。publisher/ISBN13/読了時間はパイプラインに無し。cover_scan=/covers/<asin>.jpg(ルート相対・源=assets/covers=サムネと同一クリーン書影・honyouyaku-webが/covers/でCDN配信)。契約=docs/web_data_handoff.md。",
   "books": [
@@ -2263,8 +2263,113 @@
       "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/B0079A8CNQ.jpg",
       "rakuten_url": null,
       "cover_scan": "/covers/B0079A8CNQ.jpg",
-      "summary_md": "『自分に気づく心理学（愛蔵版）』加藤諦三 著\n→ Amazonで見る: https://www.amazon.co.jp/dp/B0079A8CNQ?tag=otona_radio-22&linkCode=ll1\n▶ honyouyaku.com で読む: https://honyouyaku.com/b0079a8cnq\n\n🔼【徹底解説（完全版）】制作リクエスト受付中！\nこの本の完全版（徹底解説）を見たい方は、コメントで「徹底解説希望」と教えてください（👍いいねも歓迎）。リクエストの多い本から、順番に完全版を制作していきます。あなたの一声で、この本の制作順位が上がります。\n\n　公開時点ではKindle Unlimited（読み放題）の対象です！\n\n「疲れているんだろう。少し休んでいいんだよ」と、自分自身をいたわるやさしい理解者になること。\n\n― この本がよかったら、チャンネル登録を。次の一冊で、また。\n※この動画はAI（音声合成・画像生成）を用いて制作しています。\n\n▶ 次の一冊は「習慣と人づきあいが変わる本」から: https://www.amazon.co.jp/shop/sugiyam/list/20SHU65Q221H4?tag=otona_radio-22\n\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。本動画は書籍の批評・要約・再構成で、受け取り方には個人差があります。",
-      "chapters": [],
+      "summary_md": "▼『自分に気づく心理学（愛蔵版）』加藤諦三 著（PHP研究所）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/B0079A8CNQ?tag=otona_radio-22&linkCode=ll1\n\n小さな事で傷ついて、わけもなくいらいらして、そんな自分を責めてしまう。そんなあなたへ。心がざわつく時、本音が隠れている時、人といて疲れる時、自分の気持ちが分からない時。順番にたどりながら、最後は自分の味方になる24の話を、ゆっくり聞ける動画です。\n\n目次\n0:00 はじめに\n1:58 同じひと言でも、重さは違う\n5:08 誰も言っていない、期待の声\n7:39 ドアを開けたかった、六歳の子\n10:25 十分の遅れと、青い空\n13:10 本当は、一緒に行きたかった\n16:12 自分だけの、秘密の場所\n18:55 甘えたい気持ちは、あっていい\n21:45 心ののどが、かわいている\n24:24 親切にされると、落ち着かない\n26:48 役に立たなくても、好かれている\n29:11 欠点は、好きなあなたの欠点\n31:51 ほめすぎた後の、もやもや\n34:39 あの人の不機嫌は、あなたのせいではない\n37:35 別々の世界を、喜べる仲\n39:59 かげで示される、やさしさ\n42:50 休む事まで、頑張らない\n44:56 「楽しいはず」を、おろしてみる\n46:54 どちらの色が、好きですか\n48:49 なぜか心に引っかかる、ひと言\n50:52 つらい時に、つらいと言う\n53:31 「立派な自分」から、手をはなす\n56:08 ご機嫌を、とらなくていい人\n59:16 小さいころに決めた事を、決め直す\n62:29 自分の、いちばんの理解者になる\n64:49 今日のまとめ\n\n本の内容を、私たちの言葉で紹介した動画です。医療の助言ではありません。眠れない日や、気持ちの沈む日が続く時は、医師や相談窓口に話してください。\n\n▶ 習慣と人づきあいが変わる本: https://www.amazon.co.jp/shop/sugiyam/list/20SHU65Q221H4?tag=otona_radio-22\n🎧 本を耳で聴くなら、Audible の無料体験 ▶ https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n📚 Kindle Unlimited（読み放題）の無料体験 ▶ https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=otona_radio-22\n※この動画はAI（音声合成・画像生成）を用いて制作しています。\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。本動画は書籍の批評・要約・再構成で、受け取り方には個人差があります。",
+      "chapters": [
+        {
+          "t": "0:00",
+          "title": "はじめに"
+        },
+        {
+          "t": "1:58",
+          "title": "同じひと言でも、重さは違う"
+        },
+        {
+          "t": "5:08",
+          "title": "誰も言っていない、期待の声"
+        },
+        {
+          "t": "7:39",
+          "title": "ドアを開けたかった、六歳の子"
+        },
+        {
+          "t": "10:25",
+          "title": "十分の遅れと、青い空"
+        },
+        {
+          "t": "13:10",
+          "title": "本当は、一緒に行きたかった"
+        },
+        {
+          "t": "16:12",
+          "title": "自分だけの、秘密の場所"
+        },
+        {
+          "t": "18:55",
+          "title": "甘えたい気持ちは、あっていい"
+        },
+        {
+          "t": "21:45",
+          "title": "心ののどが、かわいている"
+        },
+        {
+          "t": "24:24",
+          "title": "親切にされると、落ち着かない"
+        },
+        {
+          "t": "26:48",
+          "title": "役に立たなくても、好かれている"
+        },
+        {
+          "t": "29:11",
+          "title": "欠点は、好きなあなたの欠点"
+        },
+        {
+          "t": "31:51",
+          "title": "ほめすぎた後の、もやもや"
+        },
+        {
+          "t": "34:39",
+          "title": "あの人の不機嫌は、あなたのせいではない"
+        },
+        {
+          "t": "37:35",
+          "title": "別々の世界を、喜べる仲"
+        },
+        {
+          "t": "39:59",
+          "title": "かげで示される、やさしさ"
+        },
+        {
+          "t": "42:50",
+          "title": "休む事まで、頑張らない"
+        },
+        {
+          "t": "44:56",
+          "title": "「楽しいはず」を、おろしてみる"
+        },
+        {
+          "t": "46:54",
+          "title": "どちらの色が、好きですか"
+        },
+        {
+          "t": "48:49",
+          "title": "なぜか心に引っかかる、ひと言"
+        },
+        {
+          "t": "50:52",
+          "title": "つらい時に、つらいと言う"
+        },
+        {
+          "t": "53:31",
+          "title": "「立派な自分」から、手をはなす"
+        },
+        {
+          "t": "56:08",
+          "title": "ご機嫌を、とらなくていい人"
+        },
+        {
+          "t": "59:16",
+          "title": "小さいころに決めた事を、決め直す"
+        },
+        {
+          "t": "62:29",
+          "title": "自分の、いちばんの理解者になる"
+        },
+        {
+          "t": "64:49",
+          "title": "今日のまとめ"
+        }
+      ],
       "videos": [
         {
           "format": "medium",
@@ -3815,47 +3920,47 @@
       "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/B00AZWTGFI.jpg",
       "rakuten_url": null,
       "cover_scan": "/covers/B00AZWTGFI.jpg",
-      "summary_md": "▶ honyouyaku.com で読む: https://honyouyaku.com/b00azwtgfi\n\n『あした死ぬかもよ』を1冊まるごと徹底解剖。要点だけでなく、実践の手順まで踏み込んで解説します。\n\n▼ チャプター\n0:00 10見出し\n13:18 10見出し\n23:58 10見出し\n35:21 10見出し\n46:19 10見出し\n54:46 10見出し\n1:04:43 10見出し\n1:14:38 10見出し\n1:22:22 10見出し\n1:33:00 10見出し\n\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。本動画は書籍の批評・要約・再構成で、受け取り方には個人差があります。\n\n▶ 次の一冊は「世の中の読み方が変わる本」から: https://www.amazon.co.jp/shop/sugiyam/list/12ACG8I7D5ZFH?tag=otona_radio-22\n\n※この動画はAI（音声合成・画像生成）を用いて制作しています。",
+      "summary_md": "▼『あした死ぬかもよ？』ひすいこたろう 著（ディスカヴァー・トゥエンティワン）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/B00AZWTGFI?tag=otona_radio-22&linkCode=ll1\n\n毎日をこなすだけで、やりたかった事は「いつか」のまま。そんな自分を責めてきたあなたが、普通の日の幸せに気づき、「ありがとう」を伝え、「いつか」を5分だけ始めてみるまでの8つの場面です。\n\n目次\n0:00 はじめに\n2:06 今年の桜を味わう\n7:00 自分への「だめ」をゆるめる\n11:08 普通の日の幸せに気づく\n15:09 一杯のお茶を味わう\n18:42 「ありがとう」を伝える\n21:57 いやな気持ちに居場所をつくる\n26:13 「いつか」を小さく始める\n30:17 本当の気持ちを聞く\n34:10 今日のまとめ\n\n本の内容を、私たちの言葉で紹介した動画です。医療の助言ではありません。消えてしまいたいほどつらい時は、ひとりで抱えず、身近な人や相談窓口に話してください。電話やSNSの相談先は、厚生労働省の「まもろうよ こころ」で探せます。\n\n▶ 世の中の読み方が変わる本: https://www.amazon.co.jp/shop/sugiyam/list/12ACG8I7D5ZFH?tag=otona_radio-22\n🎧 本を耳で聴くなら、Audible の無料体験 ▶ https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n📚 Kindle Unlimited（読み放題）の無料体験 ▶ https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=otona_radio-22\n※この動画はAI（音声合成・画像生成）を用いて制作しています。\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。本動画は書籍の批評・要約・再構成で、受け取り方には個人差があります。",
       "chapters": [
         {
           "t": "0:00",
-          "title": "10見出し"
+          "title": "はじめに"
         },
         {
-          "t": "13:18",
-          "title": "10見出し"
+          "t": "2:06",
+          "title": "今年の桜を味わう"
         },
         {
-          "t": "23:58",
-          "title": "10見出し"
+          "t": "7:00",
+          "title": "自分への「だめ」をゆるめる"
         },
         {
-          "t": "35:21",
-          "title": "10見出し"
+          "t": "11:08",
+          "title": "普通の日の幸せに気づく"
         },
         {
-          "t": "46:19",
-          "title": "10見出し"
+          "t": "15:09",
+          "title": "一杯のお茶を味わう"
         },
         {
-          "t": "54:46",
-          "title": "10見出し"
+          "t": "18:42",
+          "title": "「ありがとう」を伝える"
         },
         {
-          "t": "1:04:43",
-          "title": "10見出し"
+          "t": "21:57",
+          "title": "いやな気持ちに居場所をつくる"
         },
         {
-          "t": "1:14:38",
-          "title": "10見出し"
+          "t": "26:13",
+          "title": "「いつか」を小さく始める"
         },
         {
-          "t": "1:22:22",
-          "title": "10見出し"
+          "t": "30:17",
+          "title": "本当の気持ちを聞く"
         },
         {
-          "t": "1:33:00",
-          "title": "10見出し"
+          "t": "34:10",
+          "title": "今日のまとめ"
         }
       ],
       "videos": [
@@ -3876,6 +3981,24 @@
           "privacy": "deleted",
           "publish_at": null,
           "uploaded_at": "2026-07-21T07:36:55.829439+00:00"
+        },
+        {
+          "format": "long",
+          "variant": "legacy",
+          "video_id": "aqiUBPwQMvQ",
+          "url": "https://youtu.be/aqiUBPwQMvQ",
+          "privacy": "public",
+          "publish_at": null,
+          "uploaded_at": "2026-04-30T09:00:07Z"
+        },
+        {
+          "format": "long",
+          "variant": "kaibou",
+          "video_id": "NXfp6VsDsec",
+          "url": "https://youtu.be/NXfp6VsDsec",
+          "privacy": "private",
+          "publish_at": "2026-12-29T09:10:00Z",
+          "uploaded_at": "2026-12-27T04:17:47.762675+00:00"
         }
       ],
       "excerpt": "ひすいこたろう氏のベストセラー『あした死ぬかもよ』を凝縮解説。「死」という100%確定したタイムリミットを覚醒スイッチに変え、自分にかかっていた無意識の制限を解除し、人生最後の日に後悔を残さないための原則と行動体系を明示します。",
@@ -4142,9 +4265,9 @@
       "shelf_url": "https://www.amazon.co.jp/shop/sugiyam/list/37JC09694DI5Y?tag=otona_radio-22",
       "shelf_items": [],
       "action_plans": [],
-      "amazon_cover_url": null,
+      "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/B00BN16XX8.jpg",
       "rakuten_url": null,
-      "cover_scan": null,
+      "cover_scan": "/covers/B00BN16XX8.jpg",
       "summary_md": null,
       "chapters": [],
       "videos": [],
@@ -5446,11 +5569,124 @@
       "shelf_url": "https://www.amazon.co.jp/shop/sugiyam/list/20SHU65Q221H4?tag=otona_radio-22",
       "shelf_items": [],
       "action_plans": [],
-      "amazon_cover_url": null,
+      "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/B00IIC9DVO.jpg",
       "rakuten_url": null,
-      "cover_scan": null,
-      "summary_md": null,
-      "chapters": [],
+      "cover_scan": "/covers/B00IIC9DVO.jpg",
+      "summary_md": "▼『自信は「この瞬間」に生まれる』柳沢幸雄 著（ダイヤモンド社）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/B00IIC9DVO?tag=otona_radio-22&linkCode=ll1\n\n言いたい事があるのに、口を閉じてしまう。始めたい事があるのに、最後のボタンが押せない。そんな自分を責めてきたあなたへ。芽が出るまで、自分を見る目、はじめの一歩、人の前で話す時、つまずいた日。26の話を、ゆっくり聞ける動画です。\n\n目次\n0:00 はじめに\n1:57 土の下の種\n4:38 いちばん軽い歯車から\n7:18 英語が、ふっと聞こえた日\n10:02 壁に着いた人\n12:28 「そのうち、通りすぎるよ」\n14:41 甲羅の大きさ\n17:19 柱のしるし\n20:07 ゼロから足す\n23:06 「だめ」の続き\n26:23 ねじ回しの名前\n28:50 岩の上から見える道\n31:02 一本の丸太\n33:22 いちばんいい道は、選ばなくていい\n35:43 九十八歳の先生\n38:15 本は、さあっと流していい\n40:53 前の夜の会場\n43:45 いちばんに、手を挙げる\n46:19 質問は、花束\n48:59 かばんの中の千代紙\n51:40 「分かりません」\n54:04 寄席に通った先生\n56:44 となりの椅子に座ってみる\n58:49 「さて、どうしようか」\n60:44 前向きな「しょうがない」\n63:04 青い鳥は、追わなくていい\n65:27 配管工さんの、午後三時\n68:05 今日のまとめ\n\n本の内容を、私たちの言葉で紹介した動画です。医療の助言ではありません。眠れない日や、気持ちの沈む日が続く時は、医師や相談窓口に話してください。\n\n▶ 習慣と人づきあいが変わる本: https://www.amazon.co.jp/shop/sugiyam/list/20SHU65Q221H4?tag=otona_radio-22\n🎧 本を耳で聴くなら、Audible の無料体験 ▶ https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n※この動画はAI（音声合成・画像生成）を用いて制作しています。\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。本動画は書籍の批評・要約・再構成で、受け取り方には個人差があります。",
+      "chapters": [
+        {
+          "t": "0:00",
+          "title": "はじめに"
+        },
+        {
+          "t": "1:57",
+          "title": "土の下の種"
+        },
+        {
+          "t": "4:38",
+          "title": "いちばん軽い歯車から"
+        },
+        {
+          "t": "7:18",
+          "title": "英語が、ふっと聞こえた日"
+        },
+        {
+          "t": "10:02",
+          "title": "壁に着いた人"
+        },
+        {
+          "t": "12:28",
+          "title": "「そのうち、通りすぎるよ」"
+        },
+        {
+          "t": "14:41",
+          "title": "甲羅の大きさ"
+        },
+        {
+          "t": "17:19",
+          "title": "柱のしるし"
+        },
+        {
+          "t": "20:07",
+          "title": "ゼロから足す"
+        },
+        {
+          "t": "23:06",
+          "title": "「だめ」の続き"
+        },
+        {
+          "t": "26:23",
+          "title": "ねじ回しの名前"
+        },
+        {
+          "t": "28:50",
+          "title": "岩の上から見える道"
+        },
+        {
+          "t": "31:02",
+          "title": "一本の丸太"
+        },
+        {
+          "t": "33:22",
+          "title": "いちばんいい道は、選ばなくていい"
+        },
+        {
+          "t": "35:43",
+          "title": "九十八歳の先生"
+        },
+        {
+          "t": "38:15",
+          "title": "本は、さあっと流していい"
+        },
+        {
+          "t": "40:53",
+          "title": "前の夜の会場"
+        },
+        {
+          "t": "43:45",
+          "title": "いちばんに、手を挙げる"
+        },
+        {
+          "t": "46:19",
+          "title": "質問は、花束"
+        },
+        {
+          "t": "48:59",
+          "title": "かばんの中の千代紙"
+        },
+        {
+          "t": "51:40",
+          "title": "「分かりません」"
+        },
+        {
+          "t": "54:04",
+          "title": "寄席に通った先生"
+        },
+        {
+          "t": "56:44",
+          "title": "となりの椅子に座ってみる"
+        },
+        {
+          "t": "58:49",
+          "title": "「さて、どうしようか」"
+        },
+        {
+          "t": "60:44",
+          "title": "前向きな「しょうがない」"
+        },
+        {
+          "t": "63:04",
+          "title": "青い鳥は、追わなくていい"
+        },
+        {
+          "t": "65:27",
+          "title": "配管工さんの、午後三時"
+        },
+        {
+          "t": "68:05",
+          "title": "今日のまとめ"
+        }
+      ],
       "videos": [],
       "excerpt": null,
       "article_category": null,
@@ -9510,9 +9746,9 @@
       "shelf_url": "https://www.amazon.co.jp/shop/sugiyam/list/RO9UXPEOCPL4?tag=otona_radio-22",
       "shelf_items": [],
       "action_plans": [],
-      "amazon_cover_url": null,
+      "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/B01LX3I15M.jpg",
       "rakuten_url": null,
-      "cover_scan": null,
+      "cover_scan": "/covers/B01LX3I15M.jpg",
       "summary_md": null,
       "chapters": [],
       "videos": [],
@@ -13746,46 +13982,46 @@
       "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/B07T9WWH1V.jpg",
       "rakuten_url": null,
       "cover_scan": "/covers/B07T9WWH1V.jpg",
-      "summary_md": "▼『斎藤一人 令和の成功 もっと望めばもっと幸せがやってくる』斎藤一人 著（学研プラス）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/B07T9WWH1V?tag=otona_radio-22&linkCode=ll1\n\n苦労は美徳と信じて、まじめにやってきたあなたへ。「簡単」「楽しく」「もっと」の3つのこつを、縁側でお茶を飲むような気持ちで聞ける動画です。\n\n目次\n0:00 はじめに\n1:53 苦労を手ばなす\n4:57 自分にとって簡単な事を探す\n8:51 六割の力で働く\n13:03 三つの手を持つ\n15:43 人の目を気にしない\n18:32 得意な人に頼む\n22:27 今ある幸せに気づく\n26:14 もうちょっとだけ、上を目指す\n29:36 今日のまとめ\n\n本の内容を、私たちの言葉で紹介した動画です。成功や神様の話は、著者の考え方としてお伝えしています。お金の助言ではありません。医療の助言ではありません。眠れない日や、気持ちの沈む日が続く時は、医師や相談窓口に話してください。\n\n▶ 本のまとめ棚: https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22\n🎧 本を耳で聴くなら、Audible の無料体験 ▶ https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n※この動画はAI（音声合成・画像生成）を用いて制作しています。\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。本動画は書籍の批評・要約・再構成で、受け取り方には個人差があります。",
+      "summary_md": "▼『斎藤一人 令和の成功 もっと望めばもっと幸せがやってくる』斎藤一人 著（学研プラス）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/B07T9WWH1V?tag=otona_radio-22&linkCode=ll1\n\n苦労は美徳と信じて、まじめにやってきたあなたへ。「簡単」「楽しく」「もっと」の3つのこつを、縁側でお茶を飲むような気持ちで聞ける動画です。\n\n目次\n0:00 はじめに\n1:57 苦労を手ばなす\n5:03 自分にとって簡単な事をさがす\n8:58 六割の力で働く\n13:10 三つの手を持つ\n15:51 人の目を気にしない\n18:50 得意な人に頼む\n22:52 今ある幸せに気づく\n26:47 もうちょっとだけ、上を目指す\n30:09 今日のまとめ\n\n本の内容を、私たちの言葉で紹介した動画です。成功や神様の話は、著者の考え方としてお伝えしています。お金の助言ではありません。医療の助言ではありません。眠れない日や、気持ちの沈む日が続く時は、医師や相談窓口に話してください。\n\n▶ 本のまとめ棚: https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22\n🎧 本を耳で聴くなら、Audible の無料体験 ▶ https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n※この動画はAI（音声合成・画像生成）を用いて制作しています。\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。本動画は書籍の批評・要約・再構成で、受け取り方には個人差があります。",
       "chapters": [
         {
           "t": "0:00",
           "title": "はじめに"
         },
         {
-          "t": "1:53",
+          "t": "1:57",
           "title": "苦労を手ばなす"
         },
         {
-          "t": "4:57",
-          "title": "自分にとって簡単な事を探す"
+          "t": "5:03",
+          "title": "自分にとって簡単な事をさがす"
         },
         {
-          "t": "8:51",
+          "t": "8:58",
           "title": "六割の力で働く"
         },
         {
-          "t": "13:03",
+          "t": "13:10",
           "title": "三つの手を持つ"
         },
         {
-          "t": "15:43",
+          "t": "15:51",
           "title": "人の目を気にしない"
         },
         {
-          "t": "18:32",
+          "t": "18:50",
           "title": "得意な人に頼む"
         },
         {
-          "t": "22:27",
+          "t": "22:52",
           "title": "今ある幸せに気づく"
         },
         {
-          "t": "26:14",
+          "t": "26:47",
           "title": "もうちょっとだけ、上を目指す"
         },
         {
-          "t": "29:36",
+          "t": "30:09",
           "title": "今日のまとめ"
         }
       ],
@@ -13798,6 +14034,15 @@
           "privacy": "private",
           "publish_at": null,
           "uploaded_at": "2026-12-26T07:54:57.302996+00:00"
+        },
+        {
+          "format": "long",
+          "variant": "kaibou",
+          "video_id": "cYGN2kaSpwM",
+          "url": "https://youtu.be/cYGN2kaSpwM",
+          "privacy": "private",
+          "publish_at": "2026-12-30T11:20:00Z",
+          "uploaded_at": "2026-12-27T04:21:03.233305+00:00"
         }
       ],
       "excerpt": null,
@@ -17260,6 +17505,93 @@
       "indexable_withheld": "not_reviewed: review=pending（査読に通るまで審査面へ出さない）"
     },
     {
+      "asin": "B08L4XKJKZ",
+      "slug": "b08l4xkjkz",
+      "title_book": "子どもも自分もラクになる「どならない練習」【電子限定特典付】",
+      "title_video": "子どもも自分もラクになる「どならない練習」｜伊藤徳馬｜どなった日の寝顔に胸が痛むあなたへ、足りなかったのは練習です",
+      "author": "本要約",
+      "publisher": null,
+      "genre": null,
+      "amazon_url": "https://www.amazon.co.jp/dp/B08L4XKJKZ?tag=otona_radio-22&linkCode=ll1",
+      "shelf_name": "本のまとめ棚",
+      "shelf_url": "https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22",
+      "shelf_items": [],
+      "action_plans": [],
+      "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/B08L4XKJKZ.jpg",
+      "rakuten_url": null,
+      "cover_scan": "/covers/B08L4XKJKZ.jpg",
+      "summary_md": "▼『子どもも自分もラクになる「どならない練習」』伊藤徳馬 著（ディスカヴァー・トゥエンティワン）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/B08L4XKJKZ?tag=otona_radio-22&linkCode=ll1\n\nどなりたくないのに、どなってしまう。寝顔を見て、自分を責めてしまう。そんなあなたが、「しないで」を「こうしてね」に替え、近くでしゃがんで話し、五つ数えて待ってみるまでの8つの場面です。\n\n目次\n0:00 はじめに\n1:40 責めるより、練習を始める\n5:26 「こうしてね」と伝える\n8:52 一緒にやってみる\n12:06 気持ちを受け止める\n15:49 話が届く場所をつくる\n19:22 普通の事をほめる\n22:52 先に教えておく\n26:43 五つ数えて待つ\n30:40 今日のまとめ\n\n本の内容を、私たちの言葉で紹介した動画です。医療の助言ではありません。どうしてもうまくいかない時や、つらい時は、お住まいの市区町村の子育て相談などの窓口に話してください。\n\n▶ 本のまとめ棚: https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22\n🎧 本を耳で聴くなら、Audible の無料体験 ▶ https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n📚 Kindle Unlimited（読み放題）の無料体験 ▶ https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=otona_radio-22\n※この動画はAI（音声合成・画像生成）を用いて制作しています。\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。本動画は書籍の批評・要約・再構成で、受け取り方には個人差があります。",
+      "chapters": [
+        {
+          "t": "0:00",
+          "title": "はじめに"
+        },
+        {
+          "t": "1:40",
+          "title": "責めるより、練習を始める"
+        },
+        {
+          "t": "5:26",
+          "title": "「こうしてね」と伝える"
+        },
+        {
+          "t": "8:52",
+          "title": "一緒にやってみる"
+        },
+        {
+          "t": "12:06",
+          "title": "気持ちを受け止める"
+        },
+        {
+          "t": "15:49",
+          "title": "話が届く場所をつくる"
+        },
+        {
+          "t": "19:22",
+          "title": "普通の事をほめる"
+        },
+        {
+          "t": "22:52",
+          "title": "先に教えておく"
+        },
+        {
+          "t": "26:43",
+          "title": "五つ数えて待つ"
+        },
+        {
+          "t": "30:40",
+          "title": "今日のまとめ"
+        }
+      ],
+      "videos": [
+        {
+          "format": "long",
+          "variant": "kaibou",
+          "video_id": "KK5m8FLsSVQ",
+          "url": "https://youtu.be/KK5m8FLsSVQ",
+          "privacy": "public",
+          "publish_at": null,
+          "uploaded_at": "2026-12-27T03:12:11.289593+00:00"
+        }
+      ],
+      "excerpt": null,
+      "article_category": null,
+      "article_tags": null,
+      "article_format": null,
+      "reading_time": null,
+      "article": null,
+      "sources": null,
+      "article_ruleset": null,
+      "article_has_source": true,
+      "article_review_status": null,
+      "article_reviewed_at": null,
+      "goods": [],
+      "indexable": false,
+      "has_raw": true,
+      "raw_type": "ocr",
+      "updated_at": "2026-12-27T03:16:49+00:00"
+    },
+    {
       "asin": "B08LQ1TZNL",
       "slug": "ginko-yushi-kanzen-manual",
       "title_book": "銀行からの融資 完全マニュアル",
@@ -17470,6 +17802,93 @@
       "raw_type": "ocr",
       "updated_at": "2026-06-25T07:19:01.576882+00:00",
       "indexable_withheld": "unverified_against_source: ruleset='legacy'（原著と照合し直すまで審査面へ出さない）"
+    },
+    {
+      "asin": "B08N9WXY18",
+      "slug": "b08n9wxy18",
+      "title_book": "99.9％は幸せの素人",
+      "title_video": "99.9％は幸せの素人｜星渉・前野隆司｜頑張っているのに満たされないあなたへ、足りないのは頑張りではありません",
+      "author": "本要約",
+      "publisher": null,
+      "genre": null,
+      "amazon_url": "https://www.amazon.co.jp/dp/B08N9WXY18?tag=otona_radio-22&linkCode=ll1",
+      "shelf_name": "本のまとめ棚",
+      "shelf_url": "https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22",
+      "shelf_items": [],
+      "action_plans": [],
+      "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/B08N9WXY18.jpg",
+      "rakuten_url": null,
+      "cover_scan": "/covers/B08N9WXY18.jpg",
+      "summary_md": "▼『99.9％は幸せの素人』星渉・前野隆司 著（KADOKAWA）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/B08N9WXY18?tag=otona_radio-22&linkCode=ll1\n\n毎日ちゃんと頑張っているのに、なぜか心が満たされない。そんなあなたが、自分のハードルを下げ、心配を書きとめ、自分だけの幸せの軸をひとつ見つけるまでの8つの話です。\n\n目次\n0:00 はじめに\n2:03 自分のハードルを下げる\n5:18 無理に前向きにならない\n9:03 心配を書きとめる\n13:14 自分をねぎらう\n17:09 お金を思い出に使う\n21:24 人とのつながりを感じる\n24:38 仕事の意味を見つめ直す\n27:29 自分の幸せの軸を見つける\n31:49 今日のまとめ\n\n本の内容を、私たちの言葉で紹介した動画です。本に出てくる調べの数字は、多くが平均の話で、誰にでも当てはまるとは限りません。医療の助言ではありません。眠れない日や、気持ちの沈む日が続く時は、医師や相談窓口に話してください。\n\n▶ 本のまとめ棚: https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22\n🎧 本を耳で聴くなら、Audible の無料体験 ▶ https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n※この動画はAI（音声合成・画像生成）を用いて制作しています。\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。本動画は書籍の批評・要約・再構成で、受け取り方には個人差があります。",
+      "chapters": [
+        {
+          "t": "0:00",
+          "title": "はじめに"
+        },
+        {
+          "t": "2:03",
+          "title": "自分のハードルを下げる"
+        },
+        {
+          "t": "5:18",
+          "title": "無理に前向きにならない"
+        },
+        {
+          "t": "9:03",
+          "title": "心配を書きとめる"
+        },
+        {
+          "t": "13:14",
+          "title": "自分をねぎらう"
+        },
+        {
+          "t": "17:09",
+          "title": "お金を思い出に使う"
+        },
+        {
+          "t": "21:24",
+          "title": "人とのつながりを感じる"
+        },
+        {
+          "t": "24:38",
+          "title": "仕事の意味を見つめ直す"
+        },
+        {
+          "t": "27:29",
+          "title": "自分の幸せの軸を見つける"
+        },
+        {
+          "t": "31:49",
+          "title": "今日のまとめ"
+        }
+      ],
+      "videos": [
+        {
+          "format": "long",
+          "variant": "kaibou",
+          "video_id": "6v7hVxGMwWE",
+          "url": "https://youtu.be/6v7hVxGMwWE",
+          "privacy": "private",
+          "publish_at": "2026-12-31T10:30:00Z",
+          "uploaded_at": "2026-12-27T04:22:14.064214+00:00"
+        }
+      ],
+      "excerpt": null,
+      "article_category": null,
+      "article_tags": null,
+      "article_format": null,
+      "reading_time": null,
+      "article": null,
+      "sources": null,
+      "article_ruleset": null,
+      "article_has_source": true,
+      "article_review_status": null,
+      "article_reviewed_at": null,
+      "goods": [],
+      "indexable": false,
+      "has_raw": true,
+      "raw_type": "ocr",
+      "updated_at": null
     },
     {
       "asin": "B08PYWX2R5",
@@ -19711,46 +20130,46 @@
       "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/B07FMS1PN4.jpg",
       "rakuten_url": null,
       "cover_scan": "/covers/B09P1BKWV6.jpg",
-      "summary_md": "▼『「気がつきすぎて疲れる」が驚くほどなくなる 「繊細さん」の本』武田友紀 著（飛鳥新社）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/B07FMS1PN4?tag=otona_radio-22&linkCode=ll1\n\n鈍くならなくて、だいじょうぶ。明かりと音の減らし方、人の機嫌の返し方、仕事の進め方まで、感じやすいまま楽に暮らす8つの場面です。\n\n目次\n0:00 はじめに\n1:37 鈍くならなくていい\n5:28 まぶしさと音を減らす\n8:33 ひとりの時間を持つ\n12:04 人の機嫌に振り回されない\n16:06 苦手な人から心を守る\n20:02 頼まれてから助ける\n23:54 仕事はひとつずつ\n27:46 自分の本音を聞く\n31:42 今日のまとめ\n\n本の内容を、私たちの言葉で紹介した動画です。「繊細さん」は病気の名前ではありません。診断のための動画でもありません。医療の助言ではありません。眠れない日や、気持ちの沈む日が続く時は、医師や相談窓口に話してください。\n\n▶ 習慣と人づきあいが変わる本: https://www.amazon.co.jp/shop/sugiyam/list/20SHU65Q221H4?tag=otona_radio-22\n🎧 本を耳で聴くなら、Audible の無料体験 ▶ https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n※この動画はAI（音声合成・画像生成）を用いて制作しています。\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。本動画は書籍の批評・要約・再構成で、受け取り方には個人差があります。",
+      "summary_md": "▼『「気がつきすぎて疲れる」が驚くほどなくなる 「繊細さん」の本』武田友紀 著（飛鳥新社）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/B07FMS1PN4?tag=otona_radio-22&linkCode=ll1\n\n鈍くならなくて、だいじょうぶ。明かりと音の減らし方、人の機嫌の返し方、仕事の進め方まで、感じやすいまま楽に暮らす8つの場面です。\n\n目次\n0:00 はじめに\n1:40 鈍くならなくていい\n5:35 まぶしさと音を減らす\n8:46 ひとりの時間を持つ\n12:25 人の機嫌に振り回されない\n16:34 苦手な人から心を守る\n20:39 頼まれてから助ける\n24:38 仕事はひとつずつ\n28:38 自分の本音を聞く\n32:35 今日のまとめ\n\n本の内容を、私たちの言葉で紹介した動画です。「繊細さん」は病気の名前ではありません。診断のための動画でもありません。医療の助言ではありません。眠れない日や、気持ちの沈む日が続く時は、医師や相談窓口に話してください。\n\n▶ 習慣と人づきあいが変わる本: https://www.amazon.co.jp/shop/sugiyam/list/20SHU65Q221H4?tag=otona_radio-22\n🎧 本を耳で聴くなら、Audible の無料体験 ▶ https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n※この動画はAI（音声合成・画像生成）を用いて制作しています。\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。本動画は書籍の批評・要約・再構成で、受け取り方には個人差があります。",
       "chapters": [
         {
           "t": "0:00",
           "title": "はじめに"
         },
         {
-          "t": "1:37",
+          "t": "1:40",
           "title": "鈍くならなくていい"
         },
         {
-          "t": "5:28",
+          "t": "5:35",
           "title": "まぶしさと音を減らす"
         },
         {
-          "t": "8:33",
+          "t": "8:46",
           "title": "ひとりの時間を持つ"
         },
         {
-          "t": "12:04",
+          "t": "12:25",
           "title": "人の機嫌に振り回されない"
         },
         {
-          "t": "16:06",
+          "t": "16:34",
           "title": "苦手な人から心を守る"
         },
         {
-          "t": "20:02",
+          "t": "20:39",
           "title": "頼まれてから助ける"
         },
         {
-          "t": "23:54",
+          "t": "24:38",
           "title": "仕事はひとつずつ"
         },
         {
-          "t": "27:46",
+          "t": "28:38",
           "title": "自分の本音を聞く"
         },
         {
-          "t": "31:42",
+          "t": "32:35",
           "title": "今日のまとめ"
         }
       ],
@@ -19763,6 +20182,15 @@
           "privacy": "private",
           "publish_at": null,
           "uploaded_at": "2026-12-26T07:56:19.715223+00:00"
+        },
+        {
+          "format": "long",
+          "variant": "kaibou",
+          "video_id": "FZofdqkrHkU",
+          "url": "https://youtu.be/FZofdqkrHkU",
+          "privacy": "private",
+          "publish_at": "2026-12-28T09:00:00Z",
+          "uploaded_at": "2026-12-27T04:16:19.097369+00:00"
         }
       ],
       "excerpt": null,
@@ -21006,43 +21434,47 @@
       "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/B09SYKKFFF.jpg",
       "rakuten_url": null,
       "cover_scan": "/covers/B0BNZZ5J8M.jpg",
-      "summary_md": "▼『手放す練習』ミニマリストしぶ 著\n▶ Amazonで見る: https://www.amazon.co.jp/dp/B09SYKKFFF?tag=otona_radio-22&linkCode=ll1\n▶ honyouyaku.com で読む: https://honyouyaku.com/b0bnzz5j8m\n\n『手放す練習』を1冊まるごと徹底解剖。要点だけでなく、実践の手順まで踏み込んで解説します。\n知識を増やすためではなく、明日ひとつ動くための一本です。\n\n▼ チャプター\n0:00 オープニング\n2:01 手放すと、余白が戻る理由\n10:08 何を残すかで、基準を決め直す\n17:32 捨てる前に、試すことがある\n24:48 例外を、先に決めておく\n31:05 選ぶことすら、人に任せる\n39:01 減らし方は、気質で選ぶ\n47:01 孤独は、あえて選び取る\n54:19 情報との距離、自分で引く\n\n▶ 次の一冊は「習慣と人づきあいが変わる本」から: https://www.amazon.co.jp/shop/sugiyam/list/20SHU65Q221H4?tag=otona_radio-22\n※この動画はAI（音声合成・画像生成）を用いて制作しています。\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。本動画は書籍の批評・要約・再構成で、受け取り方には個人差があります。",
+      "summary_md": "▼『手放す練習 ムダに消耗しない取捨選択』ミニマリストしぶ 著（KADOKAWA）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/B09SYKKFFF?tag=otona_radio-22&linkCode=ll1\n\n片付けたいのに、手をつけられないまま一日が終わる。そんなあなたが、残したい物を選び、床と予定を少し空けて、好きな事を迎えるまでの8つの話です。捨てたくない物は、無理に捨てなくて大丈夫です。\n\n目次\n0:00 はじめに\n2:01 余白を作る\n5:42 残したい物から選ぶ\n8:58 床を少し空ける\n12:35 選ぶ数を減らす\n16:15 思い出を小さく残す\n20:21 予定を空ける\n24:17 面倒を減らす\n28:23 好きな事を迎える\n32:26 今日のまとめ\n\n本の内容を、私たちの言葉で紹介した動画です。医療の助言ではありません。気持ちの沈む日や、体のつらい日が続く時は、医師や相談窓口に話してください。\n\n▶ 習慣と人づきあいが変わる本: https://www.amazon.co.jp/shop/sugiyam/list/20SHU65Q221H4?tag=otona_radio-22\n🎧 本を耳で聴くなら、Audible の無料体験 ▶ https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n※この動画はAI（音声合成・画像生成）を用いて制作しています。\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。本動画は書籍の批評・要約・再構成で、受け取り方には個人差があります。",
       "chapters": [
         {
           "t": "0:00",
-          "title": "オープニング"
+          "title": "はじめに"
         },
         {
           "t": "2:01",
-          "title": "手放すと、余白が戻る理由"
+          "title": "余白を作る"
         },
         {
-          "t": "10:08",
-          "title": "何を残すかで、基準を決め直す"
+          "t": "5:42",
+          "title": "残したい物から選ぶ"
         },
         {
-          "t": "17:32",
-          "title": "捨てる前に、試すことがある"
+          "t": "8:58",
+          "title": "床を少し空ける"
         },
         {
-          "t": "24:48",
-          "title": "例外を、先に決めておく"
+          "t": "12:35",
+          "title": "選ぶ数を減らす"
         },
         {
-          "t": "31:05",
-          "title": "選ぶことすら、人に任せる"
+          "t": "16:15",
+          "title": "思い出を小さく残す"
         },
         {
-          "t": "39:01",
-          "title": "減らし方は、気質で選ぶ"
+          "t": "20:21",
+          "title": "予定を空ける"
         },
         {
-          "t": "47:01",
-          "title": "孤独は、あえて選び取る"
+          "t": "24:17",
+          "title": "面倒を減らす"
         },
         {
-          "t": "54:19",
-          "title": "情報との距離、自分で引く"
+          "t": "28:23",
+          "title": "好きな事を迎える"
+        },
+        {
+          "t": "32:26",
+          "title": "今日のまとめ"
         }
       ],
       "videos": [
@@ -21063,6 +21495,15 @@
           "privacy": "deleted",
           "publish_at": "2026-09-21T10:00:00Z",
           "uploaded_at": "2026-09-16T01:56:26.555616+00:00"
+        },
+        {
+          "format": "long",
+          "variant": "kaibou",
+          "video_id": "Q5mhz7JPvnc",
+          "url": "https://youtu.be/Q5mhz7JPvnc",
+          "privacy": "private",
+          "publish_at": "2026-12-29T10:10:00Z",
+          "uploaded_at": "2026-12-27T04:18:27.010454+00:00"
         }
       ],
       "excerpt": null,
@@ -21758,6 +22199,81 @@
       "indexable_withheld": "unverified_against_source: ruleset='2026-08-11'（原著と照合し直すまで審査面へ出さない）"
     },
     {
+      "asin": "B0BZ8J1FWB",
+      "slug": "b0bz8j1fwb",
+      "title_book": "新版　科学がつきとめた「運のいい人」",
+      "title_video": "科学がつきとめた「運のいい人」｜中野信子｜ついてないのは、あなたのせいじゃない。ついてない日にできる4つのこと",
+      "author": "本要約",
+      "publisher": null,
+      "genre": "自己啓発・人間関係・子育て",
+      "amazon_url": "https://www.amazon.co.jp/dp/B0BZ8J1FWB?tag=otona_radio-22&linkCode=ll1",
+      "shelf_name": "習慣と人づきあいが変わる本",
+      "shelf_url": "https://www.amazon.co.jp/shop/sugiyam/list/20SHU65Q221H4?tag=otona_radio-22",
+      "shelf_items": [],
+      "action_plans": [],
+      "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/B0BZ8J1FWB.jpg",
+      "rakuten_url": null,
+      "cover_scan": "/covers/B0BZ8J1FWB.jpg",
+      "summary_md": "▼『新版 科学がつきとめた「運のいい人」』中野信子 著（サンマーク出版）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/B0BZ8J1FWB?tag=otona_radio-22&linkCode=ll1\n\n「どうして、わたしばっかり」。そう感じている人へ。\nこの本の習慣から、ついてない日にできる事だけを、4つに絞って紹介します。\n\n1. 自分を責めるのをやめる\n2. 自分を大切に扱う\n3. 人に親切にする\n4. やめずに続ける\n\n目次\n0:00 はじめに\n2:02 自分を責めるのをやめる\n5:26 自分を大切に扱う\n9:16 人に親切にする\n12:00 やめずに続ける\n15:16 ちょっと運がいい、と言ってみる\n17:43 まとめ\n\n本の内容を、私たちの言葉で紹介した動画です。運の話は、著者の考えとしてお伝えしています。\n途中でふれた研究：Wakelin 2022 10.1002/cpp.2586／Han 2023 10.1007/s12671-023-02148-x／Naclerio 2026 10.1037/emo0001577／Weinstein 2010 10.1037/a0016984／Hamm 2022 10.1007/s11031-022-09941-6／コインの計算は本要約センター\n医療の助言ではありません。つらさが長く続く時は、身近な人や専門の窓口を頼ってください。\n\n▼ 姉妹チャンネル\nhttps://www.youtube.com/@shikaku-koryaku-center\nhttps://www.youtube.com/@kessankaisetsu\n\n▶ 習慣と人づきあいが変わる本: https://www.amazon.co.jp/shop/sugiyam/list/20SHU65Q221H4?tag=otona_radio-22\n🎧 本を耳で聴くなら、Audible の無料体験 ▶ https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n※この動画はAI（音声合成・画像生成）を用いて制作しています。\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。本動画は書籍の批評・要約・再構成で、受け取り方には個人差があります。",
+      "chapters": [
+        {
+          "t": "0:00",
+          "title": "はじめに"
+        },
+        {
+          "t": "2:02",
+          "title": "自分を責めるのをやめる"
+        },
+        {
+          "t": "5:26",
+          "title": "自分を大切に扱う"
+        },
+        {
+          "t": "9:16",
+          "title": "人に親切にする"
+        },
+        {
+          "t": "12:00",
+          "title": "やめずに続ける"
+        },
+        {
+          "t": "15:16",
+          "title": "ちょっと運がいい、と言ってみる"
+        },
+        {
+          "t": "17:43",
+          "title": "まとめ"
+        }
+      ],
+      "videos": [
+        {
+          "format": "long",
+          "variant": "kaibou",
+          "video_id": "dNgSparS0jg",
+          "url": "https://youtu.be/dNgSparS0jg",
+          "privacy": "public",
+          "publish_at": null,
+          "uploaded_at": "2026-12-27T02:46:24.047897+00:00"
+        }
+      ],
+      "excerpt": null,
+      "article_category": null,
+      "article_tags": null,
+      "article_format": null,
+      "reading_time": null,
+      "article": null,
+      "sources": null,
+      "article_ruleset": null,
+      "article_has_source": true,
+      "article_review_status": null,
+      "article_reviewed_at": null,
+      "goods": [],
+      "indexable": false,
+      "has_raw": true,
+      "raw_type": "ocr",
+      "updated_at": "2026-12-27T03:15:15+00:00"
+    },
+    {
       "asin": "B0BZP3T7L5",
       "slug": "asaichi-no-hitori-jikan-ga-jinsei-wo-kaeru",
       "title_book": "朝イチの「ひとり時間」が人生を変える",
@@ -22171,6 +22687,93 @@
       "has_raw": true,
       "raw_type": "ocr",
       "updated_at": "2026-06-23T07:12:30.612330+00:00"
+    },
+    {
+      "asin": "B0BZYV1YCZ",
+      "slug": "b0bzyv1ycz",
+      "title_book": "否定しない習慣",
+      "title_video": "否定しない習慣｜林健太郎｜よかれと思った一言で、相手を黙らせてしまったあなたへ",
+      "author": "本要約",
+      "publisher": null,
+      "genre": null,
+      "amazon_url": "https://www.amazon.co.jp/dp/B0BPBT54VJ?tag=otona_radio-22&linkCode=ll1",
+      "shelf_name": "本のまとめ棚",
+      "shelf_url": "https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22",
+      "shelf_items": [],
+      "action_plans": [],
+      "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/B0BPBT54VJ.jpg",
+      "rakuten_url": null,
+      "cover_scan": "/covers/B0BZYV1YCZ.jpg",
+      "summary_md": "▼『否定しない習慣』林健太郎 著（フォレスト出版）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/B0BPBT54VJ?tag=otona_radio-22&linkCode=ll1\n\n心配して言っただけなのに、相手が黙ってしまった。何を話しても否定されて、話すのがこわくなった。そんなあなたが、相手の椅子に座ってみて、「かもしれない」を付けて、きつい言葉はザルで流し、言い直してみるまでの8つの場面です。\n\n目次\n0:00 はじめに\n2:01 「よかれと思って」に気づく\n5:48 相手の椅子に座ってみる\n9:39 その人なりの精一杯を見る\n12:45 「かもしれない」を付ける\n16:29 最後まで黙って聞く\n20:36 賛成しなくても、受け取る\n25:16 きつい言葉は、ザルで受ける\n29:20 言い直す\n33:13 今日のまとめ\n\n本の内容を、私たちの言葉で紹介した動画です。医療の助言ではありません。ひどい言葉を言われ続けている時や、つらい日が続く時は、離れてかまいません。信頼できる人や、お住まいの市区町村などの相談窓口に話してください。\n\n▶ 本のまとめ棚: https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22\n🎧 本を耳で聴くなら、Audible の無料体験 ▶ https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n※この動画はAI（音声合成・画像生成）を用いて制作しています。\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。本動画は書籍の批評・要約・再構成で、受け取り方には個人差があります。",
+      "chapters": [
+        {
+          "t": "0:00",
+          "title": "はじめに"
+        },
+        {
+          "t": "2:01",
+          "title": "「よかれと思って」に気づく"
+        },
+        {
+          "t": "5:48",
+          "title": "相手の椅子に座ってみる"
+        },
+        {
+          "t": "9:39",
+          "title": "その人なりの精一杯を見る"
+        },
+        {
+          "t": "12:45",
+          "title": "「かもしれない」を付ける"
+        },
+        {
+          "t": "16:29",
+          "title": "最後まで黙って聞く"
+        },
+        {
+          "t": "20:36",
+          "title": "賛成しなくても、受け取る"
+        },
+        {
+          "t": "25:16",
+          "title": "きつい言葉は、ザルで受ける"
+        },
+        {
+          "t": "29:20",
+          "title": "言い直す"
+        },
+        {
+          "t": "33:13",
+          "title": "今日のまとめ"
+        }
+      ],
+      "videos": [
+        {
+          "format": "long",
+          "variant": "kaibou",
+          "video_id": "VMRRqejiMYE",
+          "url": "https://youtu.be/VMRRqejiMYE",
+          "privacy": "private",
+          "publish_at": "2026-12-30T10:20:00Z",
+          "uploaded_at": "2026-12-27T04:20:30.228217+00:00"
+        }
+      ],
+      "excerpt": null,
+      "article_category": null,
+      "article_tags": null,
+      "article_format": null,
+      "reading_time": null,
+      "article": null,
+      "sources": null,
+      "article_ruleset": null,
+      "article_has_source": true,
+      "article_review_status": null,
+      "article_reviewed_at": null,
+      "goods": [],
+      "indexable": false,
+      "has_raw": true,
+      "raw_type": "ocr",
+      "updated_at": null
     },
     {
       "asin": "B0C2TXF6DC",
@@ -22896,6 +23499,93 @@
       "updated_at": "2026-06-24T07:13:31.723941+00:00"
     },
     {
+      "asin": "B0CFY8CDZ8",
+      "slug": "b0cfy8cdz8",
+      "title_book": "自分をよろこばせる習慣",
+      "title_video": "自分をよろこばせる習慣｜田中克成｜人を先にしてきたあなたへ、小さな楽しみの見つけ方",
+      "author": "本要約",
+      "publisher": null,
+      "genre": "自己啓発・人間関係・子育て",
+      "amazon_url": "https://www.amazon.co.jp/dp/4799111027?tag=otona_radio-22&linkCode=ll1",
+      "shelf_name": "習慣と人づきあいが変わる本",
+      "shelf_url": "https://www.amazon.co.jp/shop/sugiyam/list/20SHU65Q221H4?tag=otona_radio-22",
+      "shelf_items": [],
+      "action_plans": [],
+      "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/4799111027.jpg",
+      "rakuten_url": null,
+      "cover_scan": "/covers/B0CFY8CDZ8.jpg",
+      "summary_md": "▼『自分をよろこばせる習慣』田中克成 著（すばる舎）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/4799111027?tag=otona_radio-22&linkCode=ll1\n\nいつも誰かを先にして、自分の楽しみは後回し。そんなあなたが、自分の中から湧くよろこびに気づき、できない事を手放し、子どもの頃の「好き」を思い出すまでの8つの話です。\n\n目次\n0:00 はじめに\n1:29 自分の中から湧くよろこび\n4:12 小さな楽しみを集める\n8:29 「自分のため」と言ってみる\n13:06 できない事を、できないと言う\n16:39 いい所を見つける\n20:01 いい悪いを、決めない\n23:25 行きたい所を、口に出す\n26:29 子どもの頃の「好き」を思い出す\n29:27 今日のまとめ\n\n本の内容を、私たちの言葉で紹介した動画です。医療の助言ではありません。眠れない日や、気持ちの沈む日が続く時は、医師や相談窓口に話してください。\n\n▶ 習慣と人づきあいが変わる本: https://www.amazon.co.jp/shop/sugiyam/list/20SHU65Q221H4?tag=otona_radio-22\n🎧 本を耳で聴くなら、Audible の無料体験 ▶ https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n※この動画はAI（音声合成・画像生成）を用いて制作しています。\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。本動画は書籍の批評・要約・再構成で、受け取り方には個人差があります。",
+      "chapters": [
+        {
+          "t": "0:00",
+          "title": "はじめに"
+        },
+        {
+          "t": "1:29",
+          "title": "自分の中から湧くよろこび"
+        },
+        {
+          "t": "4:12",
+          "title": "小さな楽しみを集める"
+        },
+        {
+          "t": "8:29",
+          "title": "「自分のため」と言ってみる"
+        },
+        {
+          "t": "13:06",
+          "title": "できない事を、できないと言う"
+        },
+        {
+          "t": "16:39",
+          "title": "いい所を見つける"
+        },
+        {
+          "t": "20:01",
+          "title": "いい悪いを、決めない"
+        },
+        {
+          "t": "23:25",
+          "title": "行きたい所を、口に出す"
+        },
+        {
+          "t": "26:29",
+          "title": "子どもの頃の「好き」を思い出す"
+        },
+        {
+          "t": "29:27",
+          "title": "今日のまとめ"
+        }
+      ],
+      "videos": [
+        {
+          "format": "long",
+          "variant": "kaibou",
+          "video_id": "x6wTk0hB7SM",
+          "url": "https://youtu.be/x6wTk0hB7SM",
+          "privacy": "private",
+          "publish_at": "2026-12-28T10:00:00Z",
+          "uploaded_at": "2026-12-27T04:16:54.468936+00:00"
+        }
+      ],
+      "excerpt": null,
+      "article_category": null,
+      "article_tags": null,
+      "article_format": null,
+      "reading_time": null,
+      "article": null,
+      "sources": null,
+      "article_ruleset": null,
+      "article_has_source": true,
+      "article_review_status": null,
+      "article_reviewed_at": null,
+      "goods": [],
+      "indexable": false,
+      "has_raw": true,
+      "raw_type": "ocr",
+      "updated_at": null
+    },
+    {
       "asin": "B0CHJ7B9BZ",
       "slug": "b0chj7b9bz",
       "title_book": "新装版_自分を捨てる仕事術",
@@ -23339,6 +24029,93 @@
       "has_raw": true,
       "raw_type": "ocr",
       "updated_at": "2026-12-26T15:35:28.189129+00:00"
+    },
+    {
+      "asin": "B0CP89LGZX",
+      "slug": "b0cp89lgzx",
+      "title_book": "世界一やさしい 自分を変える方法",
+      "title_video": "世界一やさしい 自分を変える方法｜西剛志｜意志が弱いと自分を責めるあなたへ、頭の中のひとり言をやさしく",
+      "author": "本要約",
+      "publisher": null,
+      "genre": "自己啓発・人間関係・子育て",
+      "amazon_url": "https://www.amazon.co.jp/dp/4776212315?tag=otona_radio-22&linkCode=ll1",
+      "shelf_name": "習慣と人づきあいが変わる本",
+      "shelf_url": "https://www.amazon.co.jp/shop/sugiyam/list/20SHU65Q221H4?tag=otona_radio-22",
+      "shelf_items": [],
+      "action_plans": [],
+      "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/4776212315.jpg",
+      "rakuten_url": null,
+      "cover_scan": "/covers/B0CP89LGZX.jpg",
+      "summary_md": "▼『世界一やさしい 自分を変える方法』西剛志 著（アスコム）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/4776212315?tag=otona_radio-22&linkCode=ll1\n\nやろうと思った事ができなくて、頭の中で、自分にきつい言葉をかけてしまう。そんなあなたが、ひとり言に気づき、「でも」や「まだ」を足し、小さな「できた」を数えてみるまでの8つの話です。\n\n目次\n0:00 はじめに\n1:55 頭の中のひとり言に気づく\n5:52 「でも」を足す\n9:32 自分を名前で呼ぶ\n13:23 頭の中の声を替える\n17:53 「まだ」をつける\n22:11 問いかけを替える\n25:51 「充電中」と言う\n29:43 小さな「できた」を数える\n33:58 今日のまとめ\n\n本の内容を、私たちの言葉で紹介した動画です。医療の助言ではありません。眠れない日や、気持ちの沈む日が続く時は、医師や相談窓口に話してください。\n\n▶ 習慣と人づきあいが変わる本: https://www.amazon.co.jp/shop/sugiyam/list/20SHU65Q221H4?tag=otona_radio-22\n🎧 本を耳で聴くなら、Audible の無料体験 ▶ https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n※この動画はAI（音声合成・画像生成）を用いて制作しています。\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。本動画は書籍の批評・要約・再構成で、受け取り方には個人差があります。",
+      "chapters": [
+        {
+          "t": "0:00",
+          "title": "はじめに"
+        },
+        {
+          "t": "1:55",
+          "title": "頭の中のひとり言に気づく"
+        },
+        {
+          "t": "5:52",
+          "title": "「でも」を足す"
+        },
+        {
+          "t": "9:32",
+          "title": "自分を名前で呼ぶ"
+        },
+        {
+          "t": "13:23",
+          "title": "頭の中の声を替える"
+        },
+        {
+          "t": "17:53",
+          "title": "「まだ」をつける"
+        },
+        {
+          "t": "22:11",
+          "title": "問いかけを替える"
+        },
+        {
+          "t": "25:51",
+          "title": "「充電中」と言う"
+        },
+        {
+          "t": "29:43",
+          "title": "小さな「できた」を数える"
+        },
+        {
+          "t": "33:58",
+          "title": "今日のまとめ"
+        }
+      ],
+      "videos": [
+        {
+          "format": "long",
+          "variant": "kaibou",
+          "video_id": "BcXnmNHZmhM",
+          "url": "https://youtu.be/BcXnmNHZmhM",
+          "privacy": "private",
+          "publish_at": "2026-12-31T09:30:00Z",
+          "uploaded_at": "2026-12-27T04:21:40.294386+00:00"
+        }
+      ],
+      "excerpt": null,
+      "article_category": null,
+      "article_tags": null,
+      "article_format": null,
+      "reading_time": null,
+      "article": null,
+      "sources": null,
+      "article_ruleset": null,
+      "article_has_source": true,
+      "article_review_status": null,
+      "article_reviewed_at": null,
+      "goods": [],
+      "indexable": false,
+      "has_raw": true,
+      "raw_type": "ocr",
+      "updated_at": null
     },
     {
       "asin": "B0CPXZ1NJQ",
@@ -24134,7 +24911,7 @@
       "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/B0CXG8MC1F.jpg",
       "rakuten_url": null,
       "cover_scan": "/covers/B0CXG8MC1F.jpg",
-      "summary_md": "▼『「そのままの自分」を生きてみる 精神科医が教える心がラクになるコツ』藤野智哉 著（ディスカヴァー・トゥエンティワン）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/B0CXG8MC1F?tag=otona_radio-22&linkCode=ll1\n\n自分を変えたくて、変われなくて、がっかりしてきたあなたへ。心の荷物を8つ、ひとつずつ下ろしていく動画です。\n\n目次\n0:00 はじめに\n1:47 「変わらなきゃ」の裏の気持ち\n5:38 悪いほうに見てしまう心のくせ\n9:06 「普通は」という言葉\n12:16 怒っている人がそばにいる時\n15:53 なんでも「私のせい」と思う時\n18:58 自分の幸せの見つけ方\n22:14 やる事を減らす\n25:30 答えを急がない\n29:20 今日のまとめ\n\n本の内容を、私たちの言葉で紹介した動画です。医療の助言ではありません。眠れない日や、気持ちの沈む日が続く時は、医師や相談窓口に話してください。\n\n▶ 本のまとめ棚: https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22\n🎧 本を耳で聴くなら、Audible の無料体験 ▶ https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n📚 Kindle Unlimited（読み放題）の無料体験 ▶ https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=otona_radio-22\n※この動画はAI（音声合成・画像生成）を用いて制作しています。\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。本動画は書籍の批評・要約・再構成で、受け取り方には個人差があります。",
+      "summary_md": "▼『「そのままの自分」を生きてみる 精神科医が教える心がラクになるコツ』藤野智哉 著（ディスカヴァー・トゥエンティワン）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/B0CXG8MC1F?tag=otona_radio-22&linkCode=ll1\n\n自分を変えたくて、変われなくて、がっかりしてきたあなたへ。心の荷物を8つ、ひとつずつ下ろしていく動画です。\n\n目次\n0:00 はじめに\n1:47 「変わらなきゃ」の裏の気持ち\n5:45 悪いほうに見てしまう心のくせ\n9:18 「普通は」という言葉\n12:32 怒っている人がそばにいる時\n16:10 なんでも「私のせい」と思う時\n19:22 自分の幸せの見つけ方\n22:47 やる事を減らす\n26:03 答えを急がない\n29:53 今日のまとめ\n\n本の内容を、私たちの言葉で紹介した動画です。医療の助言ではありません。眠れない日や、気持ちの沈む日が続く時は、医師や相談窓口に話してください。\n\n▶ 本のまとめ棚: https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22\n🎧 本を耳で聴くなら、Audible の無料体験 ▶ https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n📚 Kindle Unlimited（読み放題）の無料体験 ▶ https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=otona_radio-22\n※この動画はAI（音声合成・画像生成）を用いて制作しています。\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。本動画は書籍の批評・要約・再構成で、受け取り方には個人差があります。",
       "chapters": [
         {
           "t": "0:00",
@@ -24145,35 +24922,35 @@
           "title": "「変わらなきゃ」の裏の気持ち"
         },
         {
-          "t": "5:38",
+          "t": "5:45",
           "title": "悪いほうに見てしまう心のくせ"
         },
         {
-          "t": "9:06",
+          "t": "9:18",
           "title": "「普通は」という言葉"
         },
         {
-          "t": "12:16",
+          "t": "12:32",
           "title": "怒っている人がそばにいる時"
         },
         {
-          "t": "15:53",
+          "t": "16:10",
           "title": "なんでも「私のせい」と思う時"
         },
         {
-          "t": "18:58",
+          "t": "19:22",
           "title": "自分の幸せの見つけ方"
         },
         {
-          "t": "22:14",
+          "t": "22:47",
           "title": "やる事を減らす"
         },
         {
-          "t": "25:30",
+          "t": "26:03",
           "title": "答えを急がない"
         },
         {
-          "t": "29:20",
+          "t": "29:53",
           "title": "今日のまとめ"
         }
       ],
@@ -24195,6 +24972,15 @@
           "privacy": "private",
           "publish_at": null,
           "uploaded_at": "2026-12-26T07:56:48.315170+00:00"
+        },
+        {
+          "format": "long",
+          "variant": "kaibou",
+          "video_id": "QrOgedJyQcI",
+          "url": "https://youtu.be/QrOgedJyQcI",
+          "privacy": "public",
+          "publish_at": null,
+          "uploaded_at": "2026-12-27T03:39:40.140803+00:00"
         }
       ],
       "excerpt": null,
@@ -24212,7 +24998,7 @@
       "indexable": false,
       "has_raw": true,
       "raw_type": "ocr",
-      "updated_at": "2026-12-26T08:02:14.574993+00:00"
+      "updated_at": "2026-12-27T03:41:38+00:00"
     },
     {
       "asin": "B0CZKZQ8S1",
@@ -26179,6 +26965,93 @@
       "indexable_withheld": "substance_floor: 具体数値0<6, 検証できる主張0<3"
     },
     {
+      "asin": "B0DHGNJ8VG",
+      "slug": "b0dhgnj8vg",
+      "title_book": "あっという間に人は死ぬから 「時間を食べつくすモンスター」の正体と倒し方",
+      "title_video": "あっという間に人は死ぬから｜佐藤舞（サトマイ）｜だらだらした自分を責めてしまうあなたへ、心を守ってきた時間の話",
+      "author": "本要約",
+      "publisher": null,
+      "genre": "ビジネス・キャリア",
+      "amazon_url": "https://www.amazon.co.jp/dp/4046069333?tag=otona_radio-22&linkCode=ll1",
+      "shelf_name": "仕事の頭の使い方が変わる本",
+      "shelf_url": "https://www.amazon.co.jp/shop/sugiyam/list/2IVBJYILRV51O?tag=otona_radio-22",
+      "shelf_items": [],
+      "action_plans": [],
+      "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/4046069333.jpg",
+      "rakuten_url": null,
+      "cover_scan": "/covers/B0DHGNJ8VG.jpg",
+      "summary_md": "▼『あっという間に人は死ぬから 「時間を食べつくすモンスター」の正体と倒し方』佐藤舞（サトマイ）著（KADOKAWA）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/4046069333?tag=otona_radio-22&linkCode=ll1\n\n気がつけば夕方、気がつけば年の暮れ。だらだらした自分を責めてしまうあなたが、その奥にあった気持ちに気づき、自分の好きな時間を思い出し、よかった事を一行書いてみるまでの8つの場面です。\n\n目次\n0:00 はじめに\n2:04 「あっという間」を責めない\n5:40 だらだらの奥の気持ちに気づく\n9:22 無理に明るくしない\n12:47 心のバスを走らせる\n16:34 変えられる事に手をのばす\n20:21 自分の好きな味を思い出す\n23:26 進む方角を決める\n29:21 よかった事を書きとめる\n34:03 今日のまとめ\n\n本の内容を、私たちの言葉で紹介した動画です。医療の助言ではありません。消えてしまいたいほどつらい時は、ひとりで抱えず、身近な人や相談窓口に話してください。電話やSNSの相談先は、厚生労働省の「まもろうよ こころ」で探せます。\n\n▶ 仕事の頭の使い方が変わる本: https://www.amazon.co.jp/shop/sugiyam/list/2IVBJYILRV51O?tag=otona_radio-22\n🎧 本を耳で聴くなら、Audible の無料体験 ▶ https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n※この動画はAI（音声合成・画像生成）を用いて制作しています。\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。本動画は書籍の批評・要約・再構成で、受け取り方には個人差があります。",
+      "chapters": [
+        {
+          "t": "0:00",
+          "title": "はじめに"
+        },
+        {
+          "t": "2:04",
+          "title": "「あっという間」を責めない"
+        },
+        {
+          "t": "5:40",
+          "title": "だらだらの奥の気持ちに気づく"
+        },
+        {
+          "t": "9:22",
+          "title": "無理に明るくしない"
+        },
+        {
+          "t": "12:47",
+          "title": "心のバスを走らせる"
+        },
+        {
+          "t": "16:34",
+          "title": "変えられる事に手をのばす"
+        },
+        {
+          "t": "20:21",
+          "title": "自分の好きな味を思い出す"
+        },
+        {
+          "t": "23:26",
+          "title": "進む方角を決める"
+        },
+        {
+          "t": "29:21",
+          "title": "よかった事を書きとめる"
+        },
+        {
+          "t": "34:03",
+          "title": "今日のまとめ"
+        }
+      ],
+      "videos": [
+        {
+          "format": "long",
+          "variant": "kaibou",
+          "video_id": "Nfz1OHhBJ5Q",
+          "url": "https://youtu.be/Nfz1OHhBJ5Q",
+          "privacy": "private",
+          "publish_at": "2026-12-30T09:20:00Z",
+          "uploaded_at": "2026-12-27T04:19:56.491036+00:00"
+        }
+      ],
+      "excerpt": null,
+      "article_category": null,
+      "article_tags": null,
+      "article_format": null,
+      "reading_time": null,
+      "article": null,
+      "sources": null,
+      "article_ruleset": null,
+      "article_has_source": true,
+      "article_review_status": null,
+      "article_reviewed_at": null,
+      "goods": [],
+      "indexable": false,
+      "has_raw": true,
+      "raw_type": "ocr",
+      "updated_at": null
+    },
+    {
       "asin": "B0DJ8PNB3Q",
       "slug": "b0dj8pnb3q",
       "title_book": "イシューからはじめよ［改訂版］",
@@ -27367,11 +28240,92 @@
       "shelf_url": "https://www.amazon.co.jp/shop/sugiyam/list/12ACG8I7D5ZFH?tag=otona_radio-22",
       "shelf_items": [],
       "action_plans": [],
-      "amazon_cover_url": null,
+      "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/B0F25DGLR1.jpg",
       "rakuten_url": null,
-      "cover_scan": null,
-      "summary_md": null,
-      "chapters": [],
+      "cover_scan": "/covers/B0F25DGLR1.jpg",
+      "summary_md": "▼『今日のことだけ考える』谷崎玄明 著\n▶ Amazonで見る: https://www.amazon.co.jp/dp/B0F25DGLR1?tag=otona_radio-22&linkCode=ll1\n\n布団に入ると、明日の事やお金の事、ずっと先の事まで、次々に浮かんでくる。そんな夜を過ごしてきたあなたへ。心配の正体を知り、大きすぎる事を今日の大きさに直していく18の話を、ゆっくり聞ける動画です。\n\n目次\n0:00 はじめに\n1:43 不安は、今日の中にはない\n4:46 昨日へ戻ってしまう心\n7:30 爪楊枝と、物干し竿\n10:44 千の知らせより、ひとつ\n13:08 どうにもならない事の置き場所\n15:33 守る土地は、ひとつでいい\n18:02 ベッポのほうき\n20:52 一枚の紙\n23:17 計画が苦手でも\n25:51 忙しさは、どこから来るか\n28:13 忙しさに隠れていた気持ち\n30:38 時計の針と、ひと呼吸\n33:15 「あと少し」の話\n35:44 ふたつの「あっという間」\n38:23 気持ちを注ぐ器\n41:38 心配な、大切な人の事\n44:23 今日の分は、今日のうちに報われる\n47:16 寝たら忘れる人\n49:44 今日のまとめ\n\n本の内容を、私たちの言葉で紹介した動画です。医療の助言ではありません。眠れない日や、気持ちの沈む日が続く時は、医師や相談窓口に話してください。\n\n▶ 世の中の読み方が変わる本: https://www.amazon.co.jp/shop/sugiyam/list/12ACG8I7D5ZFH?tag=otona_radio-22\n🎧 本を耳で聴くなら、Audible の無料体験 ▶ https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n※この動画はAI（音声合成・画像生成）を用いて制作しています。\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。本動画は書籍の批評・要約・再構成で、受け取り方には個人差があります。",
+      "chapters": [
+        {
+          "t": "0:00",
+          "title": "はじめに"
+        },
+        {
+          "t": "1:43",
+          "title": "不安は、今日の中にはない"
+        },
+        {
+          "t": "4:46",
+          "title": "昨日へ戻ってしまう心"
+        },
+        {
+          "t": "7:30",
+          "title": "爪楊枝と、物干し竿"
+        },
+        {
+          "t": "10:44",
+          "title": "千の知らせより、ひとつ"
+        },
+        {
+          "t": "13:08",
+          "title": "どうにもならない事の置き場所"
+        },
+        {
+          "t": "15:33",
+          "title": "守る土地は、ひとつでいい"
+        },
+        {
+          "t": "18:02",
+          "title": "ベッポのほうき"
+        },
+        {
+          "t": "20:52",
+          "title": "一枚の紙"
+        },
+        {
+          "t": "23:17",
+          "title": "計画が苦手でも"
+        },
+        {
+          "t": "25:51",
+          "title": "忙しさは、どこから来るか"
+        },
+        {
+          "t": "28:13",
+          "title": "忙しさに隠れていた気持ち"
+        },
+        {
+          "t": "30:38",
+          "title": "時計の針と、ひと呼吸"
+        },
+        {
+          "t": "33:15",
+          "title": "「あと少し」の話"
+        },
+        {
+          "t": "35:44",
+          "title": "ふたつの「あっという間」"
+        },
+        {
+          "t": "38:23",
+          "title": "気持ちを注ぐ器"
+        },
+        {
+          "t": "41:38",
+          "title": "心配な、大切な人の事"
+        },
+        {
+          "t": "44:23",
+          "title": "今日の分は、今日のうちに報われる"
+        },
+        {
+          "t": "47:16",
+          "title": "寝たら忘れる人"
+        },
+        {
+          "t": "49:44",
+          "title": "今日のまとめ"
+        }
+      ],
       "videos": [],
       "excerpt": null,
       "article_category": null,
@@ -30993,8 +31947,121 @@
       "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/B0FPCB5R9B.jpg",
       "rakuten_url": null,
       "cover_scan": "/covers/B0GQJGQW8B.jpg",
-      "summary_md": null,
-      "chapters": [],
+      "summary_md": "▼『疲労専門医が伝えたい お疲れ日本人の本当の休み方』梶本修身 著\n▶ Amazonで見る: https://www.amazon.co.jp/dp/B0FPCB5R9B?tag=otona_radio-22&linkCode=ll1\n\n寝たはずなのに、体が重い。休むのが下手だと、自分を責めてきたあなたへ。疲れとは何か、昼間の休み方、人とのつきあい、休みの日、そして夜の眠りから朝まで。体が出している合図に気づいて、少しずつ楽になっていく26の話を、ゆっくり聞ける動画です。\n\n目次\n0:00 はじめに\n1:38 疲れは、体からのお知らせ\n4:07 休みなしの番頭さん\n7:01 ライオンは、すぐにあきらめる\n10:06 「飽きた」は、最初の合図\n12:58 昔のようにいかないのは、自然な事\n16:03 目の中の、綱引き\n18:38 二十分の、昼寝\n21:20 明日の自分に、渡していい\n23:48 六割の力で\n26:15 体を、小さくゆらす\n29:07 ひとりになれる場所\n32:14 いらいらは、疲れの顔\n35:04 うなずくだけで、いい\n37:54 悩みを、三つに分ける\n40:37 見ない、という休み方\n43:09 空っぽの、休みの日\n45:55 疲れた日は、シャワーだけ\n48:46 風の、ゆらぎ\n51:43 疲れた日の、やさしいごはん\n54:44 夕焼け色の、明かり\n57:52 頭は涼しく、体は暖かく\n60:37 眠りながら、走っている\n63:29 眠れない夜は、布団を出ていい\n66:01 朝は、光で始める\n69:09 週末の寝坊を、責めない\n72:34 疲れに、数をつける\n75:35 今日のまとめ\n\n本の内容を、私たちの言葉で紹介した動画です。医療の助言ではありません。疲れが長く続く時、いびきが強い時や眠っていて息が苦しい時、気持ちの沈む日が続く時は、医師や相談窓口に話してください。\n\n▶ 体と眠りを整える本: https://www.amazon.co.jp/shop/sugiyam/list/RO9UXPEOCPL4?tag=otona_radio-22\n🎧 本を耳で聴くなら、Audible の無料体験 ▶ https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n※この動画はAI（音声合成・画像生成）を用いて制作しています。\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。本動画は書籍の批評・要約・再構成で、受け取り方には個人差があります。",
+      "chapters": [
+        {
+          "t": "0:00",
+          "title": "はじめに"
+        },
+        {
+          "t": "1:38",
+          "title": "疲れは、体からのお知らせ"
+        },
+        {
+          "t": "4:07",
+          "title": "休みなしの番頭さん"
+        },
+        {
+          "t": "7:01",
+          "title": "ライオンは、すぐにあきらめる"
+        },
+        {
+          "t": "10:06",
+          "title": "「飽きた」は、最初の合図"
+        },
+        {
+          "t": "12:58",
+          "title": "昔のようにいかないのは、自然な事"
+        },
+        {
+          "t": "16:03",
+          "title": "目の中の、綱引き"
+        },
+        {
+          "t": "18:38",
+          "title": "二十分の、昼寝"
+        },
+        {
+          "t": "21:20",
+          "title": "明日の自分に、渡していい"
+        },
+        {
+          "t": "23:48",
+          "title": "六割の力で"
+        },
+        {
+          "t": "26:15",
+          "title": "体を、小さくゆらす"
+        },
+        {
+          "t": "29:07",
+          "title": "ひとりになれる場所"
+        },
+        {
+          "t": "32:14",
+          "title": "いらいらは、疲れの顔"
+        },
+        {
+          "t": "35:04",
+          "title": "うなずくだけで、いい"
+        },
+        {
+          "t": "37:54",
+          "title": "悩みを、三つに分ける"
+        },
+        {
+          "t": "40:37",
+          "title": "見ない、という休み方"
+        },
+        {
+          "t": "43:09",
+          "title": "空っぽの、休みの日"
+        },
+        {
+          "t": "45:55",
+          "title": "疲れた日は、シャワーだけ"
+        },
+        {
+          "t": "48:46",
+          "title": "風の、ゆらぎ"
+        },
+        {
+          "t": "51:43",
+          "title": "疲れた日の、やさしいごはん"
+        },
+        {
+          "t": "54:44",
+          "title": "夕焼け色の、明かり"
+        },
+        {
+          "t": "57:52",
+          "title": "頭は涼しく、体は暖かく"
+        },
+        {
+          "t": "60:37",
+          "title": "眠りながら、走っている"
+        },
+        {
+          "t": "63:29",
+          "title": "眠れない夜は、布団を出ていい"
+        },
+        {
+          "t": "66:01",
+          "title": "朝は、光で始める"
+        },
+        {
+          "t": "69:09",
+          "title": "週末の寝坊を、責めない"
+        },
+        {
+          "t": "72:34",
+          "title": "疲れに、数をつける"
+        },
+        {
+          "t": "75:35",
+          "title": "今日のまとめ"
+        }
+      ],
       "videos": [
         {
           "format": "medium",
@@ -32568,6 +33635,129 @@
       "updated_at": "2026-09-15"
     },
     {
+      "asin": "B0GYDGPPJ9",
+      "slug": "b0gydgppj9",
+      "title_book": "いつもごきげんでいられる人、いつも不機嫌なままの人",
+      "title_video": "いつもごきげんでいられる人、いつも不機嫌なままの人｜辻秀一｜ささいな事でいらいらしてしまうあなたへ、心の戻り方17",
+      "author": "本要約",
+      "publisher": null,
+      "genre": "自己啓発・人間関係・子育て",
+      "amazon_url": "https://www.amazon.co.jp/dp/B0FXLZW6YF?tag=otona_radio-22&linkCode=ll1",
+      "shelf_name": "習慣と人づきあいが変わる本",
+      "shelf_url": "https://www.amazon.co.jp/shop/sugiyam/list/20SHU65Q221H4?tag=otona_radio-22",
+      "shelf_items": [],
+      "action_plans": [],
+      "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/B0FXLZW6YF.jpg",
+      "rakuten_url": null,
+      "cover_scan": "/covers/B0GYDGPPJ9.jpg",
+      "summary_md": "▼『いつもごきげんでいられる人、いつも不機嫌なままの人』辻秀一 著（サンマーク出版）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/B0FXLZW6YF?tag=otona_radio-22&linkCode=ll1\n\n大切な人に、ついきつく当たってしまう。そんな自分を責めてきたあなたへ。朝、昼、夕方、夜と一日をたどりながら、機嫌の波から戻ってくる17の話を、ゆっくり聞ける動画です。\n\n目次\n0:00 はじめに\n1:15 雨の日の、ふたりの朝\n3:25 雨は、ただの雨\n6:29 動く前に、心の電波を見る\n9:30 ごきげんの、いい所を数える\n11:57 「最悪」の代わりの言葉\n14:33 「気にしない」の代わりに、好きな物を思う\n17:28 心より先に、顔を動かす\n20:10 結果より先に、心を見る\n23:27 一生懸命は、本当は楽しい\n26:26 おしゅうとめさんの電球\n29:54 期待を、応援に変える\n33:23 自分で決めている、と思ってみる\n35:53 気持ちに名前をつける\n38:28 遠くへ行った心の、帰り道\n41:51 理由のいらない「ありがとう」\n44:14 どんな自分でいたいか\n47:03 少しずつ\n50:54 今日のまとめ\n\n本の内容を、私たちの言葉で紹介した動画です。医療の助言ではありません。眠れない日や、気持ちの沈む日が続く時は、医師や相談窓口に話してください。\n\n▶ 習慣と人づきあいが変わる本: https://www.amazon.co.jp/shop/sugiyam/list/20SHU65Q221H4?tag=otona_radio-22\n🎧 本を耳で聴くなら、Audible の無料体験 ▶ https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n※この動画はAI（音声合成・画像生成）を用いて制作しています。\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。本動画は書籍の批評・要約・再構成で、受け取り方には個人差があります。",
+      "chapters": [
+        {
+          "t": "0:00",
+          "title": "はじめに"
+        },
+        {
+          "t": "1:15",
+          "title": "雨の日の、ふたりの朝"
+        },
+        {
+          "t": "3:25",
+          "title": "雨は、ただの雨"
+        },
+        {
+          "t": "6:29",
+          "title": "動く前に、心の電波を見る"
+        },
+        {
+          "t": "9:30",
+          "title": "ごきげんの、いい所を数える"
+        },
+        {
+          "t": "11:57",
+          "title": "「最悪」の代わりの言葉"
+        },
+        {
+          "t": "14:33",
+          "title": "「気にしない」の代わりに、好きな物を思う"
+        },
+        {
+          "t": "17:28",
+          "title": "心より先に、顔を動かす"
+        },
+        {
+          "t": "20:10",
+          "title": "結果より先に、心を見る"
+        },
+        {
+          "t": "23:27",
+          "title": "一生懸命は、本当は楽しい"
+        },
+        {
+          "t": "26:26",
+          "title": "おしゅうとめさんの電球"
+        },
+        {
+          "t": "29:54",
+          "title": "期待を、応援に変える"
+        },
+        {
+          "t": "33:23",
+          "title": "自分で決めている、と思ってみる"
+        },
+        {
+          "t": "35:53",
+          "title": "気持ちに名前をつける"
+        },
+        {
+          "t": "38:28",
+          "title": "遠くへ行った心の、帰り道"
+        },
+        {
+          "t": "41:51",
+          "title": "理由のいらない「ありがとう」"
+        },
+        {
+          "t": "44:14",
+          "title": "どんな自分でいたいか"
+        },
+        {
+          "t": "47:03",
+          "title": "少しずつ"
+        },
+        {
+          "t": "50:54",
+          "title": "今日のまとめ"
+        }
+      ],
+      "videos": [
+        {
+          "format": "long",
+          "variant": "kaibou",
+          "video_id": "cC9wq-DFxms",
+          "url": "https://youtu.be/cC9wq-DFxms",
+          "privacy": "public",
+          "publish_at": null,
+          "uploaded_at": "2026-12-27T07:02:50.900797+00:00"
+        }
+      ],
+      "excerpt": null,
+      "article_category": null,
+      "article_tags": null,
+      "article_format": null,
+      "reading_time": null,
+      "article": null,
+      "sources": null,
+      "article_ruleset": null,
+      "article_has_source": true,
+      "article_review_status": null,
+      "article_reviewed_at": null,
+      "goods": [],
+      "indexable": false,
+      "has_raw": true,
+      "raw_type": "ocr",
+      "updated_at": "2026-12-27T08:04:10.403289+00:00"
+    },
+    {
       "asin": "B0GYVBNLY1",
       "slug": "uchu-mikata-hasekura",
       "title_book": "宇宙を味方につける リッチマネーの秘密",
@@ -32951,6 +34141,93 @@
       "indexable_withheld": "unverified_against_source: ruleset='2026-08-18'（原著と照合し直すまで審査面へ出さない）"
     },
     {
+      "asin": "B0GZ6VVW6X",
+      "slug": "b0gz6vvw6x",
+      "title_book": "やさしいままで強くなる",
+      "title_video": "やさしいままで強くなる｜斎藤一人｜言い返せずに落ち込むあなたへ、やさしさは直さなくていい",
+      "author": "本要約",
+      "publisher": null,
+      "genre": null,
+      "amazon_url": "https://www.amazon.co.jp/dp/B0GMDHFKVX?tag=otona_radio-22&linkCode=ll1",
+      "shelf_name": "本のまとめ棚",
+      "shelf_url": "https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22",
+      "shelf_items": [],
+      "action_plans": [],
+      "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/B0GMDHFKVX.jpg",
+      "rakuten_url": null,
+      "cover_scan": "/covers/B0GZ6VVW6X.jpg",
+      "summary_md": "▼『やさしいままで強くなる』斎藤一人 著（サンマーク出版）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/B0GMDHFKVX?tag=otona_radio-22&linkCode=ll1\n\n軽く見られても笑って流し、家に帰ってから落ち込んでしまう。そんなあなたが、自分のぶんを大事にし、笑顔でひと言返し、合わない場所からは離れていいと思えるまでの8つの話です。\n\n目次\n0:00 はじめに\n2:23 「私さえ我慢すれば」をやめてみる\n7:04 威張る人の心の中を知る\n11:07 自分にやさしい言葉をかける\n14:35 自信があるふりをする\n18:13 笑顔で言い返す\n22:26 相手をよく見る\n25:37 合わない場所から離れる\n28:34 心の荷物をおろす\n33:42 今日のまとめ\n\n本の内容を、私たちの言葉で紹介した動画です。言葉の力や神様の話は、著者の考え方としてお伝えしています。医療の助言ではありません。眠れない日や、気持ちの沈む日が続く時は、医師や相談窓口に話してください。暴力やいじめを受けている時は、我慢せずにその場を離れ、信頼できる人や相談窓口、警察を頼ってください。\n\n▶ 本のまとめ棚: https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22\n🎧 本を耳で聴くなら、Audible の無料体験 ▶ https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n※この動画はAI（音声合成・画像生成）を用いて制作しています。\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。本動画は書籍の批評・要約・再構成で、受け取り方には個人差があります。",
+      "chapters": [
+        {
+          "t": "0:00",
+          "title": "はじめに"
+        },
+        {
+          "t": "2:23",
+          "title": "「私さえ我慢すれば」をやめてみる"
+        },
+        {
+          "t": "7:04",
+          "title": "威張る人の心の中を知る"
+        },
+        {
+          "t": "11:07",
+          "title": "自分にやさしい言葉をかける"
+        },
+        {
+          "t": "14:35",
+          "title": "自信があるふりをする"
+        },
+        {
+          "t": "18:13",
+          "title": "笑顔で言い返す"
+        },
+        {
+          "t": "22:26",
+          "title": "相手をよく見る"
+        },
+        {
+          "t": "25:37",
+          "title": "合わない場所から離れる"
+        },
+        {
+          "t": "28:34",
+          "title": "心の荷物をおろす"
+        },
+        {
+          "t": "33:42",
+          "title": "今日のまとめ"
+        }
+      ],
+      "videos": [
+        {
+          "format": "long",
+          "variant": "kaibou",
+          "video_id": "bg-5it5zU8w",
+          "url": "https://youtu.be/bg-5it5zU8w",
+          "privacy": "private",
+          "publish_at": "2026-12-29T11:10:00Z",
+          "uploaded_at": "2026-12-27T04:19:20.457202+00:00"
+        }
+      ],
+      "excerpt": null,
+      "article_category": null,
+      "article_tags": null,
+      "article_format": null,
+      "reading_time": null,
+      "article": null,
+      "sources": null,
+      "article_ruleset": null,
+      "article_has_source": true,
+      "article_review_status": null,
+      "article_reviewed_at": null,
+      "goods": [],
+      "indexable": false,
+      "has_raw": true,
+      "raw_type": "ocr",
+      "updated_at": null
+    },
+    {
       "asin": "B0GZWQBVM5",
       "slug": "b0gzwqbvm5",
       "title_book": "ちゃんと生きてきたのに_なぜかしんどい",
@@ -32963,12 +34240,188 @@
       "shelf_url": "https://www.amazon.co.jp/shop/sugiyam/list/RO9UXPEOCPL4?tag=otona_radio-22",
       "shelf_items": [],
       "action_plans": [],
-      "amazon_cover_url": null,
+      "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/B0GZWQBVM5.jpg",
       "rakuten_url": null,
-      "cover_scan": null,
-      "summary_md": null,
-      "chapters": [],
+      "cover_scan": "/covers/B0GZWQBVM5.jpg",
+      "summary_md": "▼『ちゃんと生きてきたのに、なぜかしんどい:会社を辞めても、終わりじゃなかった話』コムたろ 著（Kindle版）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/B0GZWQBVM5?tag=otona_radio-22&linkCode=ll1\n\nまじめに働いてきたのに、なぜか、ずっとしんどい。そんな自分を責めてきたあなたへ。会社を辞める事をすすめる動画でも、辞めない人を責める動画でもありません。辞める、休む、続ける、どれを選んでも人生は終わらない。そう思えるようになる20の話を、ゆっくり聞ける動画です。\n\n目次\n0:00 はじめに\n1:32 恵まれているのに、しんどい\n4:24 「のに」ではなく、「から」\n7:23 お正月の、スーパーの話\n10:07 決まりにも、賞味期限がある\n12:52 何のために、がんばっていたんだっけ\n15:39 改装中の札を出す\n18:20 手ぶらの散歩\n20:31 お風呂に、スマホを持ちこまない\n22:49 予定を入れない、お休み\n25:21 「いいかも」で、選んでみる\n28:30 体のほうが、先に知っている\n31:22 「休んでいい」と、言ってもらう\n33:53 番号札を、にぎった日\n36:09 水たまりの底\n38:57 同じ席に、選んで座る\n41:36 自由が、合わない人もいる\n43:49 正直に書いた、返事\n46:01 分かってもらわなくても、いい\n48:30 遠回りが、楽しかった\n51:04 あの夜の、電車の自分へ\n53:45 今日のまとめ\n\n本の内容を、私たちの言葉で紹介した動画です。医療やお金の助言ではありません。つらい日が続く時は、医師や相談窓口、身近な人に話してください。制度の事は、役所やお勤め先の窓口で確かめてください。\n\n▶ 体と眠りを整える本: https://www.amazon.co.jp/shop/sugiyam/list/RO9UXPEOCPL4?tag=otona_radio-22\n🎧 本を耳で聴くなら、Audible の無料体験 ▶ https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n※この動画はAI（音声合成・画像生成）を用いて制作しています。\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。本動画は書籍の批評・要約・再構成で、受け取り方には個人差があります。",
+      "chapters": [
+        {
+          "t": "0:00",
+          "title": "はじめに"
+        },
+        {
+          "t": "1:32",
+          "title": "恵まれているのに、しんどい"
+        },
+        {
+          "t": "4:24",
+          "title": "「のに」ではなく、「から」"
+        },
+        {
+          "t": "7:23",
+          "title": "お正月の、スーパーの話"
+        },
+        {
+          "t": "10:07",
+          "title": "決まりにも、賞味期限がある"
+        },
+        {
+          "t": "12:52",
+          "title": "何のために、がんばっていたんだっけ"
+        },
+        {
+          "t": "15:39",
+          "title": "改装中の札を出す"
+        },
+        {
+          "t": "18:20",
+          "title": "手ぶらの散歩"
+        },
+        {
+          "t": "20:31",
+          "title": "お風呂に、スマホを持ちこまない"
+        },
+        {
+          "t": "22:49",
+          "title": "予定を入れない、お休み"
+        },
+        {
+          "t": "25:21",
+          "title": "「いいかも」で、選んでみる"
+        },
+        {
+          "t": "28:30",
+          "title": "体のほうが、先に知っている"
+        },
+        {
+          "t": "31:22",
+          "title": "「休んでいい」と、言ってもらう"
+        },
+        {
+          "t": "33:53",
+          "title": "番号札を、にぎった日"
+        },
+        {
+          "t": "36:09",
+          "title": "水たまりの底"
+        },
+        {
+          "t": "38:57",
+          "title": "同じ席に、選んで座る"
+        },
+        {
+          "t": "41:36",
+          "title": "自由が、合わない人もいる"
+        },
+        {
+          "t": "43:49",
+          "title": "正直に書いた、返事"
+        },
+        {
+          "t": "46:01",
+          "title": "分かってもらわなくても、いい"
+        },
+        {
+          "t": "48:30",
+          "title": "遠回りが、楽しかった"
+        },
+        {
+          "t": "51:04",
+          "title": "あの夜の、電車の自分へ"
+        },
+        {
+          "t": "53:45",
+          "title": "今日のまとめ"
+        }
+      ],
       "videos": [],
+      "excerpt": null,
+      "article_category": null,
+      "article_tags": null,
+      "article_format": null,
+      "reading_time": null,
+      "article": null,
+      "sources": null,
+      "article_ruleset": null,
+      "article_has_source": true,
+      "article_review_status": null,
+      "article_reviewed_at": null,
+      "goods": [],
+      "indexable": false,
+      "has_raw": true,
+      "raw_type": "ocr",
+      "updated_at": null
+    },
+    {
+      "asin": "B0H111YY48",
+      "slug": "b0h111yy48",
+      "title_book": "多忙感",
+      "title_video": "多忙感｜菅原洋平｜一日動いたのに、何も終わっていない気がするあなたへ",
+      "author": "本要約",
+      "publisher": null,
+      "genre": null,
+      "amazon_url": "https://www.amazon.co.jp/dp/B0G23MN9QD?tag=otona_radio-22&linkCode=ll1",
+      "shelf_name": "本のまとめ棚",
+      "shelf_url": "https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22",
+      "shelf_items": [],
+      "action_plans": [],
+      "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/B0G23MN9QD.jpg",
+      "rakuten_url": null,
+      "cover_scan": "/covers/B0H111YY48.jpg",
+      "summary_md": "▼『多忙感』菅原洋平 著（サンマーク出版）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/B0G23MN9QD?tag=otona_radio-22&linkCode=ll1\n\n朝からずっと動いていたのに、夜になると、何もできなかった気がする。そんなあなたが、頭の中の忙しさに気づき、「やらなきゃ」を言い換えて、自分のペースを少し取り戻すまでの8つの話です。\n\n目次\n0:00 はじめに\n2:00 忙しさには、ふたつある\n5:31 頭の疲れに気づく\n9:19 自分から始める\n12:39 「やらなきゃ」を言い換える\n16:24 ひとつずつにする\n20:09 手を動かして休む\n23:47 自分のペースを守る\n26:56 一日に点数をつけない\n30:37 今日のまとめ\n\n本の内容を、私たちの言葉で紹介した動画です。医療の助言ではありません。眠れない日や、つらい日が続く時は、医師や相談窓口に話してください。\n\n▶ 本のまとめ棚: https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22\n🎧 本を耳で聴くなら、Audible の無料体験 ▶ https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n※この動画はAI（音声合成・画像生成）を用いて制作しています。\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。本動画は書籍の批評・要約・再構成で、受け取り方には個人差があります。",
+      "chapters": [
+        {
+          "t": "0:00",
+          "title": "はじめに"
+        },
+        {
+          "t": "2:00",
+          "title": "忙しさには、ふたつある"
+        },
+        {
+          "t": "5:31",
+          "title": "頭の疲れに気づく"
+        },
+        {
+          "t": "9:19",
+          "title": "自分から始める"
+        },
+        {
+          "t": "12:39",
+          "title": "「やらなきゃ」を言い換える"
+        },
+        {
+          "t": "16:24",
+          "title": "ひとつずつにする"
+        },
+        {
+          "t": "20:09",
+          "title": "手を動かして休む"
+        },
+        {
+          "t": "23:47",
+          "title": "自分のペースを守る"
+        },
+        {
+          "t": "26:56",
+          "title": "一日に点数をつけない"
+        },
+        {
+          "t": "30:37",
+          "title": "今日のまとめ"
+        }
+      ],
+      "videos": [
+        {
+          "format": "long",
+          "variant": "kaibou",
+          "video_id": "1pE09Fj_pMY",
+          "url": "https://youtu.be/1pE09Fj_pMY",
+          "privacy": "private",
+          "publish_at": "2026-12-28T11:00:00Z",
+          "uploaded_at": "2026-12-27T04:17:33.476800+00:00"
+        }
+      ],
       "excerpt": null,
       "article_category": null,
       "article_tags": null,
@@ -33860,6 +35313,153 @@
           "privacy": "deleted",
           "publish_at": null,
           "uploaded_at": "2026-07-07T08:31:38.677023+00:00"
+        }
+      ],
+      "excerpt": null,
+      "article_category": null,
+      "article_tags": null,
+      "article_format": null,
+      "reading_time": null,
+      "article": null,
+      "sources": null,
+      "article_ruleset": null,
+      "article_has_source": true,
+      "article_review_status": null,
+      "article_reviewed_at": null,
+      "goods": [],
+      "indexable": false,
+      "has_raw": true,
+      "raw_type": "ocr",
+      "updated_at": null
+    },
+    {
+      "asin": "B0H4ZL5Q2F",
+      "slug": "b0h4zl5q2f",
+      "title_book": "あなたの部屋は、あなた自身です。 「人生」と「空間」の相関法則",
+      "title_video": "あなたの部屋は、あなた自身です。｜舛田光洋｜散らかった部屋を見て自分を責めてしまうあなたへ、部屋と仲直りする23の話",
+      "author": "本要約",
+      "publisher": null,
+      "genre": "ホーム・ガーデン",
+      "amazon_url": "https://www.amazon.co.jp/dp/B0GH1HFLGY?tag=otona_radio-22&linkCode=ll1",
+      "shelf_name": "習慣と人づきあいが変わる本",
+      "shelf_url": "https://www.amazon.co.jp/shop/sugiyam/list/20SHU65Q221H4?tag=otona_radio-22",
+      "shelf_items": [],
+      "action_plans": [],
+      "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/B0GH1HFLGY.jpg",
+      "rakuten_url": null,
+      "cover_scan": "/covers/B0H4ZL5Q2F.jpg",
+      "summary_md": "▼『あなたの部屋は、あなた自身です。 「人生」と「空間」の相関法則』舛田光洋 著（サンマーク出版）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/B0GH1HFLGY?tag=otona_radio-22&linkCode=ll1\n\n散らかった部屋を見るたびに、自分を責めてきたあなたへ。玄関から寝室まで、家の中をゆっくり歩きながら、がんばってきた部屋と自分を受け止める23の話を、ゆっくり聞ける動画です。\n\n目次\n0:00 はじめに\n1:51 散らかった部屋は、勲章\n5:23 部屋は、暮らしの足あと\n8:11 片付ける前に、目を休ませる\n10:38 蛇口を、ひとつだけ磨く\n13:09 いつものコップを、そっと磨く\n15:38 玄関は、外の自分を脱ぐ場所\n18:19 リビングは、気配が集まる場所\n20:55 台所は、命がめぐる場所\n23:27 トイレは、受け止めてくれる場所\n25:52 洗面所は、そのままの顔に会う場所\n28:51 お風呂は、一日を流す場所\n31:22 服と本棚に、今の自分が出る\n35:21 寝室は、明日の力をためる場所\n37:36 殻を脱ぐ時は、自分で選ぶ\n39:43 くり返す手が、心のくせをほどく\n43:27 力まかせに、こすらない\n46:46 しまう前に、したい事を決める\n50:02 天使の絵に会った日\n53:32 自分の場所は、畳の半分で\n56:35 線を引いて、入れる物を選ぶ\n59:10 十年後の自分に会う\n62:20 元に戻るのは、弱いからではない\n65:08 一日休んでも、消えない\n68:03 今日のまとめ\n\n本の内容を、私たちの言葉で紹介した動画です。運や暮らしの変化についての話は、著者の考え方です。医療の助言ではありません。眠れない日や、気持ちの沈む日が続く時は、医師や相談窓口に話してください。\n\n▶ 習慣と人づきあいが変わる本: https://www.amazon.co.jp/shop/sugiyam/list/20SHU65Q221H4?tag=otona_radio-22\n🎧 本を耳で聴くなら、Audible の無料体験 ▶ https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n※この動画はAI（音声合成・画像生成）を用いて制作しています。\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。本動画は書籍の批評・要約・再構成で、受け取り方には個人差があります。",
+      "chapters": [
+        {
+          "t": "0:00",
+          "title": "はじめに"
+        },
+        {
+          "t": "1:51",
+          "title": "散らかった部屋は、勲章"
+        },
+        {
+          "t": "5:23",
+          "title": "部屋は、暮らしの足あと"
+        },
+        {
+          "t": "8:11",
+          "title": "片付ける前に、目を休ませる"
+        },
+        {
+          "t": "10:38",
+          "title": "蛇口を、ひとつだけ磨く"
+        },
+        {
+          "t": "13:09",
+          "title": "いつものコップを、そっと磨く"
+        },
+        {
+          "t": "15:38",
+          "title": "玄関は、外の自分を脱ぐ場所"
+        },
+        {
+          "t": "18:19",
+          "title": "リビングは、気配が集まる場所"
+        },
+        {
+          "t": "20:55",
+          "title": "台所は、命がめぐる場所"
+        },
+        {
+          "t": "23:27",
+          "title": "トイレは、受け止めてくれる場所"
+        },
+        {
+          "t": "25:52",
+          "title": "洗面所は、そのままの顔に会う場所"
+        },
+        {
+          "t": "28:51",
+          "title": "お風呂は、一日を流す場所"
+        },
+        {
+          "t": "31:22",
+          "title": "服と本棚に、今の自分が出る"
+        },
+        {
+          "t": "35:21",
+          "title": "寝室は、明日の力をためる場所"
+        },
+        {
+          "t": "37:36",
+          "title": "殻を脱ぐ時は、自分で選ぶ"
+        },
+        {
+          "t": "39:43",
+          "title": "くり返す手が、心のくせをほどく"
+        },
+        {
+          "t": "43:27",
+          "title": "力まかせに、こすらない"
+        },
+        {
+          "t": "46:46",
+          "title": "しまう前に、したい事を決める"
+        },
+        {
+          "t": "50:02",
+          "title": "天使の絵に会った日"
+        },
+        {
+          "t": "53:32",
+          "title": "自分の場所は、畳の半分で"
+        },
+        {
+          "t": "56:35",
+          "title": "線を引いて、入れる物を選ぶ"
+        },
+        {
+          "t": "59:10",
+          "title": "十年後の自分に会う"
+        },
+        {
+          "t": "62:20",
+          "title": "元に戻るのは、弱いからではない"
+        },
+        {
+          "t": "65:08",
+          "title": "一日休んでも、消えない"
+        },
+        {
+          "t": "68:03",
+          "title": "今日のまとめ"
+        }
+      ],
+      "videos": [
+        {
+          "format": "long",
+          "variant": "kaibou",
+          "video_id": "Lk33TzOE-PY",
+          "url": "https://youtu.be/Lk33TzOE-PY",
+          "privacy": "private",
+          "publish_at": "2026-12-31T20:30:00+09:00",
+          "uploaded_at": "2026-12-27T11:23:02.430247+00:00"
         }
       ],
       "excerpt": null,
