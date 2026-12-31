@@ -1,10 +1,113 @@
 {
-  "generated_at": "2026-12-30T21:02:05.034995+00:00",
+  "generated_at": "2026-12-31T21:05:43.994171+00:00",
   "schema_version": 1,
-  "count": 455,
+  "count": 498,
   "affiliate_amazon_tag": "otona_radio-22",
   "notes": "summary_md=description.md散文(Web掲載可)。生OCR全文は非出力(著作権)。publisher/ISBN13/読了時間はパイプラインに無し。cover_scan=/covers/<asin>.jpg(ルート相対・源=assets/covers=サムネと同一クリーン書影・honyouyaku-webが/covers/でCDN配信)。契約=docs/web_data_handoff.md。",
   "books": [
+    {
+      "asin": "1469084864",
+      "slug": "1469084864",
+      "title_book": "大富豪になる人の小さな習慣術",
+      "title_video": "大富豪になる人の小さな習慣術｜ブライアン・トレーシー｜仕事やお金を変えたいのに、何をしても続かない人へ。良い習慣を一つず",
+      "author": "本要約",
+      "publisher": null,
+      "genre": null,
+      "amazon_url": "https://www.amazon.co.jp/dp/4198620954?tag=otona_radio-22&linkCode=ll1",
+      "shelf_name": "本のまとめ棚",
+      "shelf_url": "https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22",
+      "shelf_items": [],
+      "action_plans": [],
+      "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/4198620954.jpg",
+      "rakuten_url": null,
+      "cover_scan": "/covers/1469084864.jpg",
+      "summary_md": "▼『大富豪になる人の小さな習慣術』ブライアン・トレーシー 著／金森重樹 監訳、大須賀典子 訳（徳間書店）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/4198620954?tag=otona_radio-22&linkCode=ll1\n🎧 Audible（聴く読書）の無料体験: https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n📖 Kindle+（読み放題）の無料体験: https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=otona_radio-22\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。体験の対象の本は時期によって変わります。\n\n家を一軒ずつ訪ねても、売れない日が半年ほど続く。一間だけの部屋に住んだこともある若者は、売れている人に「自分と何が違うのか」と尋ね、教わったとおりにやってみました。のちにこの本を書く、ブライアン・トレーシーです。人の行いのほとんどは習慣から生まれ、その習慣はあとから学び直せる。そう語る著者の、新しい習慣を身につける七つの手順、目標の書き方、お金の貯め方、人の話の聞き方までをたどります。毎日を少し変えたい方に、ゆっくり聞ける動画です。\n\n目次\n0:00 著者と本の紹介\n4:05 あなたの行動があなたをつくる\n17:46 習慣はどこから始まるのか\n36:34 成功のマスタープログラム\n51:55 価値ある人間になる\n1:00:17 成功するために必要な習慣\n1:18:36 ミリオネアになる人々の習慣\n1:31:52 より高い報酬とより早い昇進を得る習慣\n1:44:26 トップ・ビジネスパーソンの習慣\n2:03:13 マーケティングと販売成功の習慣\n2:15:25 個人の効果性を高める習慣\n2:32:02 素晴らしい人間関係を築く習慣\n2:44:51 健康と幸福のための習慣\n2:59:41 人格とリーダーシップの習慣\n\n本の内容を、私たちの言葉で紹介した動画です。食事や健康の話には根拠が確かでないものもあるため、体や心に不安のある方は、医師など専門の窓口にご相談ください。貯蓄や投資は、ご自身の判断でお願いします。\n\n▶ 本のまとめ棚: https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22\n\nこの動画はAIで制作しております。\n人名や地名の読み方や表記に誤りが含まれる場合があります。あらかじめご了承ください。",
+      "chapters": [
+        {
+          "t": "0:00",
+          "title": "著者と本の紹介"
+        },
+        {
+          "t": "4:05",
+          "title": "あなたの行動があなたをつくる"
+        },
+        {
+          "t": "17:46",
+          "title": "習慣はどこから始まるのか"
+        },
+        {
+          "t": "36:34",
+          "title": "成功のマスタープログラム"
+        },
+        {
+          "t": "51:55",
+          "title": "価値ある人間になる"
+        },
+        {
+          "t": "1:00:17",
+          "title": "成功するために必要な習慣"
+        },
+        {
+          "t": "1:18:36",
+          "title": "ミリオネアになる人々の習慣"
+        },
+        {
+          "t": "1:31:52",
+          "title": "より高い報酬とより早い昇進を得る習慣"
+        },
+        {
+          "t": "1:44:26",
+          "title": "トップ・ビジネスパーソンの習慣"
+        },
+        {
+          "t": "2:03:13",
+          "title": "マーケティングと販売成功の習慣"
+        },
+        {
+          "t": "2:15:25",
+          "title": "個人の効果性を高める習慣"
+        },
+        {
+          "t": "2:32:02",
+          "title": "素晴らしい人間関係を築く習慣"
+        },
+        {
+          "t": "2:44:51",
+          "title": "健康と幸福のための習慣"
+        },
+        {
+          "t": "2:59:41",
+          "title": "人格とリーダーシップの習慣"
+        }
+      ],
+      "videos": [
+        {
+          "format": "long",
+          "variant": "kaibou",
+          "video_id": "WPS1j_ocSCI",
+          "url": "https://youtu.be/WPS1j_ocSCI",
+          "privacy": "public",
+          "publish_at": "2026-12-31T19:28:00+09:00",
+          "uploaded_at": "2026-12-31T09:08:24.663544+00:00"
+        }
+      ],
+      "excerpt": null,
+      "article_category": null,
+      "article_tags": null,
+      "article_format": null,
+      "reading_time": null,
+      "article": null,
+      "sources": null,
+      "article_ruleset": null,
+      "article_has_source": false,
+      "article_review_status": null,
+      "article_reviewed_at": null,
+      "goods": [],
+      "indexable": false,
+      "has_raw": false,
+      "raw_type": null,
+      "updated_at": null
+    },
     {
       "asin": "4054069843",
       "slug": "yamazaki-sensei-okane",
@@ -7852,6 +7955,129 @@
       "updated_at": null
     },
     {
+      "asin": "B00QKD6LI6",
+      "slug": "b00qkd6li6",
+      "title_book": "富を「引き寄せる」科学的法則",
+      "title_video": "富を「引き寄せる」科学的法則｜ウォレス・ワトルズ｜働いても楽にならないと感じる人へ。奪い合わずに豊かになる考え方と、今の",
+      "author": "本要約",
+      "publisher": null,
+      "genre": null,
+      "amazon_url": "https://www.amazon.co.jp/dp/B00QKD6LI6?tag=otona_radio-22&linkCode=ll1",
+      "shelf_name": "本のまとめ棚",
+      "shelf_url": "https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22",
+      "shelf_items": [],
+      "action_plans": [],
+      "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/B00QKD6LI6.jpg",
+      "rakuten_url": null,
+      "cover_scan": "/covers/B00QKD6LI6.jpg",
+      "summary_md": "▼『富を「引き寄せる」科学的法則』ウォレス・ワトルズ 著／山川紘矢・山川亜希子 訳（KADOKAWA・角川文庫）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/B00QKD6LI6?tag=otona_radio-22&linkCode=ll1\n🎧 Audible（聴く読書）の無料体験: https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n📖 Kindle+（読み放題）の無料体験: https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=otona_radio-22\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。体験の対象の本は時期によって変わります。\n\n教会を追われ、選挙に二度落ちた人が、お金と豊かさの手引書を書きました。百年あまり前のアメリカの、ウォレス・ワトルズです。働いても暮らしが楽にならない。そんな人に、ワトルズは何をしなさいと言ったのでしょうか。人と奪い合わず、受け取る金額より役に立つものを渡すこと。欲しいものをはっきり思い描き、感謝しながら、今いる職場でその日の仕事をやりきること。『ザ・シークレット』の元になった一冊を、著者の歩みから順にたどります。ゆっくり聞ける動画です。\n\n目次\n0:00 著者と本の紹介\n4:51 はじめに\n8:17 お金持ちになる権利\n14:47 お金持ちになるための科学\n18:22 すべての人にチャンスはある\n21:03 お金持ちになるための基本原則\n24:55 もっと豊かに、もっと幸せに\n29:42 富はどこからやってくるのか\n35:16 感謝の気持\n37:56 確実な方法で考える\n40:11 意志の力の正しい使い方\n42:07 意志の力を強くする方法\n44:10 「確実な方法」に従って行動する\n46:26 効率よく行動する\n50:54 最適な仕事を見つける\n53:46 繁栄の法則\n56:17 前向きな人になる\n59:22 いくつかの注意点\n1:03:54 まとめと時代を超えたメッセージ\n\n本の内容を、私たちの言葉で紹介した動画です。百年あまり前の著者の考えであり、豊かになることを約束するものではありません。お金や仕事の大事な決めごとは、ご自分の判断で、必要なときは専門の窓口に相談してください。\n\n▶ 本のまとめ棚: https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22\n\nこの動画はAIで制作しております。\n人名や地名の読み方や表記に誤りが含まれる場合があります。あらかじめご了承ください。",
+      "chapters": [
+        {
+          "t": "0:00",
+          "title": "著者と本の紹介"
+        },
+        {
+          "t": "4:51",
+          "title": "はじめに"
+        },
+        {
+          "t": "8:17",
+          "title": "お金持ちになる権利"
+        },
+        {
+          "t": "14:47",
+          "title": "お金持ちになるための科学"
+        },
+        {
+          "t": "18:22",
+          "title": "すべての人にチャンスはある"
+        },
+        {
+          "t": "21:03",
+          "title": "お金持ちになるための基本原則"
+        },
+        {
+          "t": "24:55",
+          "title": "もっと豊かに、もっと幸せに"
+        },
+        {
+          "t": "29:42",
+          "title": "富はどこからやってくるのか"
+        },
+        {
+          "t": "35:16",
+          "title": "感謝の気持"
+        },
+        {
+          "t": "37:56",
+          "title": "確実な方法で考える"
+        },
+        {
+          "t": "40:11",
+          "title": "意志の力の正しい使い方"
+        },
+        {
+          "t": "42:07",
+          "title": "意志の力を強くする方法"
+        },
+        {
+          "t": "44:10",
+          "title": "「確実な方法」に従って行動する"
+        },
+        {
+          "t": "46:26",
+          "title": "効率よく行動する"
+        },
+        {
+          "t": "50:54",
+          "title": "最適な仕事を見つける"
+        },
+        {
+          "t": "53:46",
+          "title": "繁栄の法則"
+        },
+        {
+          "t": "56:17",
+          "title": "前向きな人になる"
+        },
+        {
+          "t": "59:22",
+          "title": "いくつかの注意点"
+        },
+        {
+          "t": "1:03:54",
+          "title": "まとめと時代を超えたメッセージ"
+        }
+      ],
+      "videos": [
+        {
+          "format": "long",
+          "variant": "kaibou",
+          "video_id": "e8oyjPWHrUo",
+          "url": "https://youtu.be/e8oyjPWHrUo",
+          "privacy": "public",
+          "publish_at": "2026-12-31T18:13:00+09:00",
+          "uploaded_at": "2026-12-31T08:28:29.445003+00:00"
+        }
+      ],
+      "excerpt": null,
+      "article_category": null,
+      "article_tags": null,
+      "article_format": null,
+      "reading_time": null,
+      "article": null,
+      "sources": null,
+      "article_ruleset": null,
+      "article_has_source": true,
+      "article_review_status": null,
+      "article_reviewed_at": null,
+      "goods": [],
+      "indexable": false,
+      "has_raw": true,
+      "raw_type": "ocr",
+      "updated_at": null
+    },
+    {
       "asin": "B00QQKCV6E",
       "slug": "b00qqkcv6e",
       "title_book": "エッセンシャル思考 最少の時間で成果を最大にする",
@@ -8245,6 +8471,164 @@
       "updated_at": "2026-07-28"
     },
     {
+      "asin": "B00WFKL25K",
+      "slug": "b00wfkl25k",
+      "title_book": "「そうじ力」であなたが輝く!",
+      "title_video": "「そうじ力」であなたが輝く!｜舛田光洋｜片づけが苦手な人へ。部屋と心を整える掃除の手順と、続け方が分かります",
+      "author": "本要約",
+      "publisher": null,
+      "genre": null,
+      "amazon_url": "https://www.amazon.co.jp/dp/4893469452?tag=otona_radio-22&linkCode=ll1",
+      "shelf_name": "本のまとめ棚",
+      "shelf_url": "https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22",
+      "shelf_items": [],
+      "action_plans": [],
+      "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/4893469452.jpg",
+      "rakuten_url": null,
+      "cover_scan": "/covers/B00WFKL25K.jpg",
+      "summary_md": "▼『「そうじ力」であなたが輝く!』舛田光洋 著（総合法令出版）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/4893469452?tag=otona_radio-22&linkCode=ll1\n🎧 Audible（聴く読書）の無料体験: https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n📖 Kindle+（読み放題）の無料体験: https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=otona_radio-22\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。体験の対象の本は時期によって変わります。\n\n朝起きても疲れが残り、「何かいいことないかな」が口癖になっている。そんな時、あなたの部屋はどんな様子でしょうか。著者の舛田光洋さんも、かつては掃除が嫌いで、早く辞めたいと思いながら掃除の仕事をしていました。多くの家を訪ねるうちに気づいたのは、部屋は住む人の人生を表している、ということ。換気から始まる5つの手順、捨てるか迷った時の基準、玄関やキッチンなど場所ごとの見方、三日坊主を生かした続け方までお話しします。ゆっくり聞ける動画です。\n\n目次\n0:00 著者と本の紹介\n4:03 プロローグ：あなたを輝かせる魔法\n7:47 部屋はあなた自身を映す鏡\n17:19 マイナスを取り除く五つの手順\n25:12 部屋の汚れが教える人生の課題\n37:32 身なりと持ち物を磨く掃除力\n43:12 体と心の汚れを落とす習慣\n47:30 三日坊主から始める継続の秘訣\n56:40 疑問を解く掃除力一問一答\n1:02:47 エピローグ：あなたの輝きを世界へ\n\n本の内容を、私たちの言葉で紹介した動画です。体や心の不調、お金や家族の問題が掃除で良くなるという話は、著者の考えや体験談で、効果を約束するものではありません。つらい症状や悩みが続く時は、医療機関や専門の窓口に相談してください。\n\n▶ 本のまとめ棚: https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22\n\nこの動画はAIで制作しております。\n人名や地名の読み方や表記に誤りが含まれる場合があります。あらかじめご了承ください。",
+      "chapters": [
+        {
+          "t": "0:00",
+          "title": "著者と本の紹介"
+        },
+        {
+          "t": "4:03",
+          "title": "プロローグ：あなたを輝かせる魔法"
+        },
+        {
+          "t": "7:47",
+          "title": "部屋はあなた自身を映す鏡"
+        },
+        {
+          "t": "17:19",
+          "title": "マイナスを取り除く五つの手順"
+        },
+        {
+          "t": "25:12",
+          "title": "部屋の汚れが教える人生の課題"
+        },
+        {
+          "t": "37:32",
+          "title": "身なりと持ち物を磨く掃除力"
+        },
+        {
+          "t": "43:12",
+          "title": "体と心の汚れを落とす習慣"
+        },
+        {
+          "t": "47:30",
+          "title": "三日坊主から始める継続の秘訣"
+        },
+        {
+          "t": "56:40",
+          "title": "疑問を解く掃除力一問一答"
+        },
+        {
+          "t": "1:02:47",
+          "title": "エピローグ：あなたの輝きを世界へ"
+        }
+      ],
+      "videos": [
+        {
+          "format": "long",
+          "variant": "kaibou",
+          "video_id": "d5rTT4A8mnA",
+          "url": "https://youtu.be/d5rTT4A8mnA",
+          "privacy": "public",
+          "publish_at": "2027-01-01T02:49:00+09:00",
+          "uploaded_at": "2026-12-31T17:40:07.998527+00:00"
+        }
+      ],
+      "excerpt": null,
+      "article_category": null,
+      "article_tags": null,
+      "article_format": null,
+      "reading_time": null,
+      "article": null,
+      "sources": null,
+      "article_ruleset": null,
+      "article_has_source": false,
+      "article_review_status": null,
+      "article_reviewed_at": null,
+      "goods": [],
+      "indexable": false,
+      "has_raw": false,
+      "raw_type": null,
+      "updated_at": null
+    },
+    {
+      "asin": "B00WFKLTRG",
+      "slug": "b00wfkltrg",
+      "title_book": "たった1分で人生が変わる　片づけの習慣",
+      "title_video": "たった1分で人生が変わる 片づけの習慣｜小松 易｜片づけてもまた散らかる人へ。物の減らし方と、毎日少しずつ続けるコツが分",
+      "author": "本要約",
+      "publisher": null,
+      "genre": null,
+      "amazon_url": "https://www.amazon.co.jp/dp/4046028203?tag=otona_radio-22&linkCode=ll1",
+      "shelf_name": "本のまとめ棚",
+      "shelf_url": "https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22",
+      "shelf_items": [],
+      "action_plans": [],
+      "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/4046028203.jpg",
+      "rakuten_url": null,
+      "cover_scan": "/covers/B00WFKLTRG.jpg",
+      "summary_md": "▼『たった1分で人生が変わる 片づけの習慣』小松 易 著（中経出版）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/4046028203?tag=otona_radio-22&linkCode=ll1\n🎧 Audible（聴く読書）の無料体験: https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n📖 Kindle+（読み放題）の無料体験: https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=otona_radio-22\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。体験の対象の本は時期によって変わります。\n\n「なんだかうまくいかないな」と感じる時、身の回りが散らかってはいませんか。物であふれた部屋から出てきた、1枚のプレスリーのポスター。それを見たある主婦の方は、長年行きたかったお墓参りに行くことを決めました。この動画では、かたづけ士の小松易さんがトランク1つの留学で気づいたことから、「出す、分ける、減らす、しまう」の4つの手順、捨てるか迷った時の基準、きれいな状態を習慣にするコツまでを紹介します。片づけが苦手な方も、ゆっくり聞ける動画です。\n\n目次\n0:00 著者と本の紹介\n3:59 はじめに\n6:37 レッスン1 人生が変わる、片付けの計り知れないパワー\n20:19 レッスン2 意外と知らない、片付けの基本とコツ\n30:18 レッスン3 もうリバウンド知らず、片付けを習慣化する方法\n39:18 終わりに\n\n本の内容を、私たちの言葉で紹介した動画です。\n\n▶ 本のまとめ棚: https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22\n\nこの動画はAIで制作しております。\n人名や地名の読み方や表記に誤りが含まれる場合があります。あらかじめご了承ください。",
+      "chapters": [
+        {
+          "t": "0:00",
+          "title": "著者と本の紹介"
+        },
+        {
+          "t": "3:59",
+          "title": "はじめに"
+        },
+        {
+          "t": "6:37",
+          "title": "レッスン1 人生が変わる、片付けの計り知れないパワー"
+        },
+        {
+          "t": "20:19",
+          "title": "レッスン2 意外と知らない、片付けの基本とコツ"
+        },
+        {
+          "t": "30:18",
+          "title": "レッスン3 もうリバウンド知らず、片付けを習慣化する方法"
+        },
+        {
+          "t": "39:18",
+          "title": "終わりに"
+        }
+      ],
+      "videos": [
+        {
+          "format": "long",
+          "variant": "kaibou",
+          "video_id": "p_ou5m5vZW0",
+          "url": "https://youtu.be/p_ou5m5vZW0",
+          "privacy": "public",
+          "publish_at": "2026-12-31T20:06:00+09:00",
+          "uploaded_at": "2026-12-31T10:56:17.862269+00:00"
+        }
+      ],
+      "excerpt": null,
+      "article_category": null,
+      "article_tags": null,
+      "article_format": null,
+      "reading_time": null,
+      "article": null,
+      "sources": null,
+      "article_ruleset": null,
+      "article_has_source": false,
+      "article_review_status": null,
+      "article_reviewed_at": null,
+      "goods": [],
+      "indexable": false,
+      "has_raw": false,
+      "raw_type": null,
+      "updated_at": null
+    },
+    {
       "asin": "B00WHUP7UE",
       "slug": "hajimeyou-youken-teigi-habu",
       "title_book": "はじめよう！ 要件定義 ～ビギナーからベテランまで",
@@ -8409,6 +8793,117 @@
       "raw_type": "ocr",
       "updated_at": "2026-07-28",
       "indexable_withheld": "substance_floor: 具体数値4<6, 検証できる主張2<3"
+    },
+    {
+      "asin": "B00YTC9REA",
+      "slug": "b00ytc9rea",
+      "title_book": "成功への秘密の扉",
+      "title_video": "成功への秘密の扉｜フローレンス・スコヴェル・シン｜人をうらやむ気持ちや先の不安に疲れた方へ。口にする言葉の選び方と、望み",
+      "author": "本要約",
+      "publisher": null,
+      "genre": null,
+      "amazon_url": "https://www.amazon.co.jp/dp/B00YTC9REA?tag=otona_radio-22&linkCode=ll1",
+      "shelf_name": "本のまとめ棚",
+      "shelf_url": "https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22",
+      "shelf_items": [],
+      "action_plans": [],
+      "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/B00YTC9REA.jpg",
+      "rakuten_url": null,
+      "cover_scan": "/covers/B00YTC9REA.jpg",
+      "summary_md": "▼『成功への秘密の扉』フローレンス・スコヴェル・シン 著／関岡孝平 訳（パンローリング）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/B00YTC9REA?tag=otona_radio-22&linkCode=ll1\n🎧 Audible（聴く読書）の無料体験: https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n📖 Kindle+（読み放題）の無料体験: https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=otona_radio-22\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。体験の対象の本は時期によって変わります。\n\nいつもの場所を取られた、と不機嫌な顔をしたリンゴ売りがいました。「もっと楽しそうな顔をしていれば、ここでも十分売れるよ」。著者がそう伝えた翌日、その顔には笑みが浮かび、リンゴは飛ぶように売れていたといいます。この本は、聖書の物語や身近な出来事を例に、妬みや不安との向き合い方、口にする言葉の選び方、望みに備えることの大切さを語ります。映画『白雪姫』に隠された意味の話や、著者の歩み、本に寄せられた賛否の声も紹介します。ゆっくり聞ける動画です。\n\n目次\n0:00 著者と本の紹介\n5:45 序文　著者フローレンス・スコーベル・シンの歩みと本書の魅力\n8:23 成功への秘密の扉\n13:24 藁なしでレンガを作る\n19:26 そのうちの5人は賢かった\n23:49 あなたは何を期待しますか？\n27:06 神の長い腕\n31:21 分かれ道で正しい道を選ぶ\n34:23 あなたの紅海を分ける\n37:09 思考の見張り番\n40:03 裕福への道を歩む\n42:51 私は決して不足することがない\n45:34 驚嘆の目で見る\n48:45 あなたの良いことに追いつこう\n52:53 砂漠の中の大河\n54:54 白雪姫と7人の小人の隠された意味\n\n本の内容を、私たちの言葉で紹介した動画です。病気や心の不調、お金の困りごとは、医療機関や専門の窓口にご相談ください。体験談は教えを伝えるための話で、効果を約束するものではないため、大切なことはご自身の判断でお決めください。\n\n▶ 本のまとめ棚: https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22\n\nこの動画はAIで制作しております。\n人名や地名の読み方や表記に誤りが含まれる場合があります。あらかじめご了承ください。",
+      "chapters": [
+        {
+          "t": "0:00",
+          "title": "著者と本の紹介"
+        },
+        {
+          "t": "5:45",
+          "title": "序文　著者フローレンス・スコーベル・シンの歩みと本書の魅力"
+        },
+        {
+          "t": "8:23",
+          "title": "成功への秘密の扉"
+        },
+        {
+          "t": "13:24",
+          "title": "藁なしでレンガを作る"
+        },
+        {
+          "t": "19:26",
+          "title": "そのうちの5人は賢かった"
+        },
+        {
+          "t": "23:49",
+          "title": "あなたは何を期待しますか？"
+        },
+        {
+          "t": "27:06",
+          "title": "神の長い腕"
+        },
+        {
+          "t": "31:21",
+          "title": "分かれ道で正しい道を選ぶ"
+        },
+        {
+          "t": "34:23",
+          "title": "あなたの紅海を分ける"
+        },
+        {
+          "t": "37:09",
+          "title": "思考の見張り番"
+        },
+        {
+          "t": "40:03",
+          "title": "裕福への道を歩む"
+        },
+        {
+          "t": "42:51",
+          "title": "私は決して不足することがない"
+        },
+        {
+          "t": "45:34",
+          "title": "驚嘆の目で見る"
+        },
+        {
+          "t": "48:45",
+          "title": "あなたの良いことに追いつこう"
+        },
+        {
+          "t": "52:53",
+          "title": "砂漠の中の大河"
+        },
+        {
+          "t": "54:54",
+          "title": "白雪姫と7人の小人の隠された意味"
+        }
+      ],
+      "videos": [
+        {
+          "format": "long",
+          "variant": "kaibou",
+          "video_id": "0nvV76gZ-jM",
+          "url": "https://youtu.be/0nvV76gZ-jM",
+          "privacy": "public",
+          "publish_at": "2026-12-31T19:58:00+09:00",
+          "uploaded_at": "2026-12-31T10:48:44.415336+00:00"
+        }
+      ],
+      "excerpt": null,
+      "article_category": null,
+      "article_tags": null,
+      "article_format": null,
+      "reading_time": null,
+      "article": null,
+      "sources": null,
+      "article_ruleset": null,
+      "article_has_source": false,
+      "article_review_status": null,
+      "article_reviewed_at": null,
+      "goods": [],
+      "indexable": false,
+      "has_raw": false,
+      "raw_type": null,
+      "updated_at": null
     },
     {
       "asin": "B00YTCAECO",
@@ -8682,7 +9177,7 @@
           "variant": "kaibou",
           "video_id": "mtBfPqjtWHY",
           "url": "https://youtu.be/mtBfPqjtWHY",
-          "privacy": "private",
+          "privacy": "public",
           "publish_at": "2026-12-31T07:10:00+09:00",
           "uploaded_at": "2026-12-30T16:30:35.087762+00:00"
         }
@@ -8708,7 +9203,7 @@
       "asin": "B00ZBQCU0Q",
       "slug": "jinsei-wa-omoidori-ni-naru",
       "title_book": "人生は、思い通りになる",
-      "title_video": "人生は、思い通りになる！ 豊かさを引き寄せる簡単な法則",
+      "title_video": "人生は、思い通りになる！｜水谷友紀子｜お金の不安が消えない人へ。豊かさの意味と、お金への思い込みのほどき方が分かります",
       "author": "水谷友紀子",
       "publisher": "PHP研究所",
       "genre": "ビジネス・キャリア",
@@ -8720,9 +9215,48 @@
       "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/B00ZBQCU0Q.jpg",
       "rakuten_url": null,
       "cover_scan": "/covers/B00ZBQCU0Q.jpg",
-      "summary_md": null,
-      "chapters": [],
-      "videos": [],
+      "summary_md": "▼『人生は、思い通りになる！ 豊かさを引き寄せる簡単な法則』水谷友紀子 著（PHP研究所）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/B00ZBQCU0Q?tag=otona_radio-22&linkCode=ll1\n🎧 Audible（聴く読書）の無料体験: https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n📖 Kindle+（読み放題）の無料体験: https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=otona_radio-22\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。体験の対象の本は時期によって変わります。\n\nアメリカで暮らした最後の二年ほど、水谷友紀子さんは月五万円で生活していました。家賃を払うと、残りは二万五千円。そこから何をきっかけに、豊かさを取り戻したのでしょうか。この本が語る豊かさは、お金の多さだけではなく、思う通りに生きられる自由のことです。車で世界を回り続ける一家の話、願いを思い描く方法、お金を恨んでいた頃の気づき、自分を大切に扱う習慣まで、著者の体験と読者の体験談をたどりながら紹介します。お金のことを考えると心が重くなる方にも、ゆっくり聞ける動画です。\n\n目次\n0:00 著者と本の紹介\n4:01 プロローグ：人生は「自分の思い通りになるもの」なのです！\n8:50 「豊かさ」って何？\n18:00 豊かさは自分で引き寄せられる！\n31:01 「豊かさ意識」を徹底的に身につける\n39:33 あなたの「豊かさ」を阻んでいるもの\n50:27 自分の「豊かさ」のレベルをさらにUPさせる\n\n本の内容を、私たちの言葉で紹介した動画です。株やFXの話は著者の体験で、投資をすすめるものではありませんので、お金の判断はご自身でなさってください。病気や心の不調、借金などでお困りのときは、医療機関や専門の窓口にご相談ください。\n\n▶ 仕事の頭の使い方が変わる本: https://www.amazon.co.jp/shop/sugiyam/list/2IVBJYILRV51O?tag=otona_radio-22\n\nこの動画はAIで制作しております。\n人名や地名の読み方や表記に誤りが含まれる場合があります。あらかじめご了承ください。",
+      "chapters": [
+        {
+          "t": "0:00",
+          "title": "著者と本の紹介"
+        },
+        {
+          "t": "4:01",
+          "title": "プロローグ：人生は「自分の思い通りになるもの」なのです！"
+        },
+        {
+          "t": "8:50",
+          "title": "「豊かさ」って何？"
+        },
+        {
+          "t": "18:00",
+          "title": "豊かさは自分で引き寄せられる！"
+        },
+        {
+          "t": "31:01",
+          "title": "「豊かさ意識」を徹底的に身につける"
+        },
+        {
+          "t": "39:33",
+          "title": "あなたの「豊かさ」を阻んでいるもの"
+        },
+        {
+          "t": "50:27",
+          "title": "自分の「豊かさ」のレベルをさらにUPさせる"
+        }
+      ],
+      "videos": [
+        {
+          "format": "long",
+          "variant": "kaibou",
+          "video_id": "t02T65cJ-DQ",
+          "url": "https://youtu.be/t02T65cJ-DQ",
+          "privacy": "public",
+          "publish_at": "2026-12-31T18:05:00+09:00",
+          "uploaded_at": "2026-12-31T08:25:23.284268+00:00"
+        }
+      ],
       "excerpt": "思考が現実を創るメカニズムを脳科学と実例から徹底解剖。水谷友紀子著『人生は、思い通りになる！ 豊かさを引き寄せる簡単な法則』の核心である引き寄せの法則を読み解きます。",
       "article_category": "自己啓発",
       "article_tags": [
@@ -9743,7 +10277,7 @@
           "variant": "kaibou",
           "video_id": "hKt3QqcYrlo",
           "url": "https://youtu.be/hKt3QqcYrlo",
-          "privacy": "private",
+          "privacy": "public",
           "publish_at": "2026-12-31T08:20:00+09:00",
           "uploaded_at": "2026-12-30T19:38:11.774104+00:00"
         }
@@ -10768,6 +11302,117 @@
       "raw_type": "ocr",
       "updated_at": "2026-07-31",
       "indexable_withheld": "unverified_against_source: ruleset='2026-07-31'（原著と照合し直すまで審査面へ出さない）"
+    },
+    {
+      "asin": "B01B44LE14",
+      "slug": "b01b44le14",
+      "title_book": "あなたの人生をプラスの結果に導く マスターの教え ~新訳版~",
+      "title_video": "『あなたの人生をプラスの結果に導く マスターの教え』｜ジョン・マクドナルド｜目標を立てても続かない人へ。心の向け方と、目",
+      "author": "本要約",
+      "publisher": null,
+      "genre": null,
+      "amazon_url": "https://www.amazon.co.jp/dp/4775982508?tag=otona_radio-22&linkCode=ll1",
+      "shelf_name": "本のまとめ棚",
+      "shelf_url": "https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22",
+      "shelf_items": [],
+      "action_plans": [],
+      "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/4775982508.jpg",
+      "rakuten_url": null,
+      "cover_scan": "/covers/B01B44LE14.jpg",
+      "summary_md": "▼『あなたの人生をプラスの結果に導く マスターの教え ~新訳版~』ジョン・マクドナルド 著／関岡 孝平 訳（パンローリング）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/4775982508?tag=otona_radio-22&linkCode=ll1\n🎧 Audible（聴く読書）の無料体験: https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n📖 Kindle+（読み放題）の無料体験: https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=otona_radio-22\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。体験の対象の本は時期によって変わります。\n\n商売が行きづまり、ひとりオフィスで突破口を探していたトムに、電話が入ります。ひと月前、すっかり落ち込んで旅立った友人が、耳を疑うほど元気な声で話し出しました。友人を変えたのは、「マスター」と呼ばれる人との出会いでした。1929年にアメリカで出て、著者のことは名前しか分からない一冊です。前半はトムがマスターを探しあてるまでの物語、後半は、目標の決め方、心の絵の描き方、目標を人に話さない理由、抵抗や怒りとの向き合い方をたどります。ゆっくり聞ける動画です。\n\n目次\n0:00 著者と本の紹介\n6:17 はじめに　謎に包まれた名著と、その物語\n7:42 第1章　地獄から帰ってきた男\n10:29 第2章　救世主との出会い\n14:07 第3章　船の上のレクチャーと「秘密」の約束\n18:57 第4章　必死の探索とマスターの家\n22:19 第1章　素直な気持ちと、心の家の片付け\n23:51 第2章　心に描いたイメージと「精神の火種」\n25:35 第3章　人間の本質は心である\n26:51 第4章　「深い心」「内なる心」「外なる心」\n28:12 第5章　明確な目標を持たなければならない3つの理由\n30:04 第6章　「私は」の力と、秘密を保つ意味\n31:46 第7章　心の絵の描き方と、生命力の補給\n33:16 第8章　パワーのある言葉による栄養補給\n34:51 第9章　種を蒔き、抵抗を味方につける\n36:44 第10章　服従せよ。ここでは私が主人だ\n\n本の内容を、私たちの言葉で紹介した動画です。心や体の不調がつらい時は、医療機関や専門の窓口にご相談ください。お金や事業に関わることは、ご自身の判断でお決めください。\n\n▶ 本のまとめ棚: https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22\n\nこの動画はAIで制作しております。\n人名や地名の読み方や表記に誤りが含まれる場合があります。あらかじめご了承ください。",
+      "chapters": [
+        {
+          "t": "0:00",
+          "title": "著者と本の紹介"
+        },
+        {
+          "t": "6:17",
+          "title": "はじめに　謎に包まれた名著と、その物語"
+        },
+        {
+          "t": "7:42",
+          "title": "第1章　地獄から帰ってきた男"
+        },
+        {
+          "t": "10:29",
+          "title": "第2章　救世主との出会い"
+        },
+        {
+          "t": "14:07",
+          "title": "第3章　船の上のレクチャーと「秘密」の約束"
+        },
+        {
+          "t": "18:57",
+          "title": "第4章　必死の探索とマスターの家"
+        },
+        {
+          "t": "22:19",
+          "title": "第1章　素直な気持ちと、心の家の片付け"
+        },
+        {
+          "t": "23:51",
+          "title": "第2章　心に描いたイメージと「精神の火種」"
+        },
+        {
+          "t": "25:35",
+          "title": "第3章　人間の本質は心である"
+        },
+        {
+          "t": "26:51",
+          "title": "第4章　「深い心」「内なる心」「外なる心」"
+        },
+        {
+          "t": "28:12",
+          "title": "第5章　明確な目標を持たなければならない3つの理由"
+        },
+        {
+          "t": "30:04",
+          "title": "第6章　「私は」の力と、秘密を保つ意味"
+        },
+        {
+          "t": "31:46",
+          "title": "第7章　心の絵の描き方と、生命力の補給"
+        },
+        {
+          "t": "33:16",
+          "title": "第8章　パワーのある言葉による栄養補給"
+        },
+        {
+          "t": "34:51",
+          "title": "第9章　種を蒔き、抵抗を味方につける"
+        },
+        {
+          "t": "36:44",
+          "title": "第10章　服従せよ。ここでは私が主人だ"
+        }
+      ],
+      "videos": [
+        {
+          "format": "long",
+          "variant": "kaibou",
+          "video_id": "VmwvE6WaPSY",
+          "url": "https://youtu.be/VmwvE6WaPSY",
+          "privacy": "public",
+          "publish_at": "2026-12-31T17:43:00+09:00",
+          "uploaded_at": "2026-12-31T08:12:58.266147+00:00"
+        }
+      ],
+      "excerpt": null,
+      "article_category": null,
+      "article_tags": null,
+      "article_format": null,
+      "reading_time": null,
+      "article": null,
+      "sources": null,
+      "article_ruleset": null,
+      "article_has_source": false,
+      "article_review_status": null,
+      "article_reviewed_at": null,
+      "goods": [],
+      "indexable": false,
+      "has_raw": false,
+      "raw_type": null,
+      "updated_at": null
     },
     {
       "asin": "B01BF10ZL6",
@@ -12045,6 +12690,133 @@
       "indexable_withheld": "unverified_against_source: ruleset=None（原著と照合し直すまで審査面へ出さない）"
     },
     {
+      "asin": "B01MXXLTY0",
+      "slug": "b01mxxlty0",
+      "title_book": "引き寄せの法則 ～完全新訳版～",
+      "title_video": "引き寄せの法則｜ウィリアム・ウォーカー・アトキンソン｜不安や恐れに引きずられやすい人へ。心の向きを整える考え方と、毎日で",
+      "author": "本要約",
+      "publisher": null,
+      "genre": null,
+      "amazon_url": "https://www.amazon.co.jp/dp/4198625174?tag=otona_radio-22&linkCode=ll1",
+      "shelf_name": "本のまとめ棚",
+      "shelf_url": "https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22",
+      "shelf_items": [],
+      "action_plans": [],
+      "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/4198625174.jpg",
+      "rakuten_url": null,
+      "cover_scan": "/covers/B01MXXLTY0.jpg",
+      "summary_md": "▼『引き寄せの法則 ～完全新訳版～』ウィリアム・ウォーカー・アトキンソン 著／関岡孝平 訳（パンローリング）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/4198625174?tag=otona_radio-22&linkCode=ll1\n🎧 Audible（聴く読書）の無料体験: https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n📖 Kindle+（読み放題）の無料体験: https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=otona_radio-22\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。体験の対象の本は時期によって変わります。\n\n「私は先生の忠実な弟子です」。読者から届いた、うれしいはずの手紙に、アトキンソンはげんなりしたと書きました。人に頼らず、自分の頭で考えてほしかったからです。働きすぎで心も体も壊し、そこから立ち直った著者が、百年以上前に書いた一冊を紹介します。恐れの代わりに勇気を口に出すこと、不安な時は目の前の明るいことに集中すること、紙に折り目をつけるように習慣を作ることなど、日々の練習の話が聞けます。この本への厳しい声にも触れながら、ゆっくり聞ける動画です。\n\n目次\n0:00 著者と本の紹介\n3:53 100年の時を超えて蘇る「引き寄せの法則」と著者の物語\n7:32 巻頭言　月のようにではなく、太陽のように生きる\n17:33 引き寄せの法則とは？\n22:17 思考の波と連鎖のプロセス\n27:44 心について話そう\n34:00 心を改造する\n38:47 意志力とは何か\n43:06 有害な思考の引き寄せに負けない方法　恐怖に負けない心を作る\n46:37 ネガティブ思考を変える\n51:58 メンタルコントロールの法則\n54:25 生命力を注ぎ込む\n56:07 正しい心の折り目・習慣を作る\n59:44 感情をコントロールする\n1:04:02 脳細胞を作り替える　好ましい思考習慣を育てる\n1:07:33 引き寄せる力・願望力\n1:10:32 強くダイナミックな力　行動力と決意\n1:13:16 自分のものは自分のものだと言う\n1:18:21 偶然ではない、法則だ\n1:20:38 私の信条と、幸せと成功を引き寄せる17のキーワード\n\n本の内容を、私たちの言葉で紹介した動画です。心や体の不調の治療に代わるものではありません。つらさが続く時は、医療機関や専門の相談窓口に相談してください。\n\n▶ 本のまとめ棚: https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22\n\nこの動画はAIで制作しております。\n人名や地名の読み方や表記に誤りが含まれる場合があります。あらかじめご了承ください。",
+      "chapters": [
+        {
+          "t": "0:00",
+          "title": "著者と本の紹介"
+        },
+        {
+          "t": "3:53",
+          "title": "100年の時を超えて蘇る「引き寄せの法則」と著者の物語"
+        },
+        {
+          "t": "7:32",
+          "title": "巻頭言　月のようにではなく、太陽のように生きる"
+        },
+        {
+          "t": "17:33",
+          "title": "引き寄せの法則とは？"
+        },
+        {
+          "t": "22:17",
+          "title": "思考の波と連鎖のプロセス"
+        },
+        {
+          "t": "27:44",
+          "title": "心について話そう"
+        },
+        {
+          "t": "34:00",
+          "title": "心を改造する"
+        },
+        {
+          "t": "38:47",
+          "title": "意志力とは何か"
+        },
+        {
+          "t": "43:06",
+          "title": "有害な思考の引き寄せに負けない方法　恐怖に負けない心を作る"
+        },
+        {
+          "t": "46:37",
+          "title": "ネガティブ思考を変える"
+        },
+        {
+          "t": "51:58",
+          "title": "メンタルコントロールの法則"
+        },
+        {
+          "t": "54:25",
+          "title": "生命力を注ぎ込む"
+        },
+        {
+          "t": "56:07",
+          "title": "正しい心の折り目・習慣を作る"
+        },
+        {
+          "t": "59:44",
+          "title": "感情をコントロールする"
+        },
+        {
+          "t": "1:04:02",
+          "title": "脳細胞を作り替える　好ましい思考習慣を育てる"
+        },
+        {
+          "t": "1:07:33",
+          "title": "引き寄せる力・願望力"
+        },
+        {
+          "t": "1:10:32",
+          "title": "強くダイナミックな力　行動力と決意"
+        },
+        {
+          "t": "1:13:16",
+          "title": "自分のものは自分のものだと言う"
+        },
+        {
+          "t": "1:18:21",
+          "title": "偶然ではない、法則だ"
+        },
+        {
+          "t": "1:20:38",
+          "title": "私の信条と、幸せと成功を引き寄せる17のキーワード"
+        }
+      ],
+      "videos": [
+        {
+          "format": "long",
+          "variant": "kaibou",
+          "video_id": "Qxv5RZ6mrR8",
+          "url": "https://youtu.be/Qxv5RZ6mrR8",
+          "privacy": "public",
+          "publish_at": "2026-12-31T17:55:00+09:00",
+          "uploaded_at": "2026-12-31T08:19:12.470708+00:00"
+        }
+      ],
+      "excerpt": null,
+      "article_category": null,
+      "article_tags": null,
+      "article_format": null,
+      "reading_time": null,
+      "article": null,
+      "sources": null,
+      "article_ruleset": null,
+      "article_has_source": false,
+      "article_review_status": null,
+      "article_reviewed_at": null,
+      "goods": [],
+      "indexable": false,
+      "has_raw": false,
+      "raw_type": null,
+      "updated_at": null
+    },
+    {
       "asin": "B01MZD40LQ",
       "slug": "brain-optimization",
       "title_book": "脳を最適化すれば能力は2倍になる",
@@ -12057,9 +12829,9 @@
       "shelf_url": "https://www.amazon.co.jp/shop/sugiyam/list/2IVBJYILRV51O?tag=otona_radio-22",
       "shelf_items": [],
       "action_plans": [],
-      "amazon_cover_url": null,
+      "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/B01MZD40LQ.jpg",
       "rakuten_url": null,
-      "cover_scan": null,
+      "cover_scan": "/covers/B01MZD40LQ.jpg",
       "summary_md": null,
       "chapters": [],
       "videos": [],
@@ -12313,6 +13085,97 @@
       "updated_at": null
     },
     {
+      "asin": "B01N3B43ZO",
+      "slug": "b01n3b43zo",
+      "title_book": "プレンティス・マルフォードの「思いは実現する」",
+      "title_video": "プレンティス・マルフォードの思いは実現する｜プレンティス・マルフォード｜不安や後悔で心が急く人へ。毎日の小さな動作から勇",
+      "author": "本要約",
+      "publisher": null,
+      "genre": null,
+      "amazon_url": "https://www.amazon.co.jp/dp/4775984004?tag=otona_radio-22&linkCode=ll1",
+      "shelf_name": "本のまとめ棚",
+      "shelf_url": "https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22",
+      "shelf_items": [],
+      "action_plans": [],
+      "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/4775984004.jpg",
+      "rakuten_url": null,
+      "cover_scan": "/covers/B01N3B43ZO.jpg",
+      "summary_md": "▼『プレンティス・マルフォードの思いは実現する』プレンティス・マルフォード 著／関岡孝平 訳（パンローリング）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/4775984004?tag=otona_radio-22&linkCode=ll1\n🎧 Audible（聴く読書）の無料体験: https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n📖 Kindle+（読み放題）の無料体験: https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=otona_radio-22\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。体験の対象の本は時期によって変わります。\n\n電車に乗り遅れそうな時、落としたハサミを拾う時。ほんの数分を惜しんで、心が急いてしまう事はありませんか。百年以上前のアメリカの書き手マルフォードは、日々のささいな動作を丁寧にする事が、勇気を養う第一歩だと説きました。船乗りに向かないと言われ、選挙に落ち、森の小屋で一人で暮らした著者の歩みから、思考の流れ、親と子の距離、過去との向き合い方、自然から受け取る力まで、随筆集の考えを順にたどります。考え方への批判や、聞いた人の分かれる感想にも触れます。ゆっくり聞ける動画です。\n\n目次\n0:00 著者と本の紹介\n4:52 心のありようが現実を形づくる\n6:54 肉体の心と魂の心\n16:12 親子のあるべき姿\n25:40 思考の引き寄せの法則\n34:38 勇気をつける一つの方法\n41:34 後ろを向くな、前を見ろ\n46:22 神は木々に宿る\n50:08 健康と美の法則\n54:09 自分を高める\n57:46 心に新しい風を吹き込む\n\n本の内容を、私たちの言葉で紹介した動画です。病気や心の不調についての話は著者の考えで、治療に代わるものではありません。つらい時は医療機関や専門の窓口に相談し、お金や仕事の事はご自身の判断でお決めください。\n\n▶ 本のまとめ棚: https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22\n\nこの動画はAIで制作しております。\n人名や地名の読み方や表記に誤りが含まれる場合があります。あらかじめご了承ください。",
+      "chapters": [
+        {
+          "t": "0:00",
+          "title": "著者と本の紹介"
+        },
+        {
+          "t": "4:52",
+          "title": "心のありようが現実を形づくる"
+        },
+        {
+          "t": "6:54",
+          "title": "肉体の心と魂の心"
+        },
+        {
+          "t": "16:12",
+          "title": "親子のあるべき姿"
+        },
+        {
+          "t": "25:40",
+          "title": "思考の引き寄せの法則"
+        },
+        {
+          "t": "34:38",
+          "title": "勇気をつける一つの方法"
+        },
+        {
+          "t": "41:34",
+          "title": "後ろを向くな、前を見ろ"
+        },
+        {
+          "t": "46:22",
+          "title": "神は木々に宿る"
+        },
+        {
+          "t": "50:08",
+          "title": "健康と美の法則"
+        },
+        {
+          "t": "54:09",
+          "title": "自分を高める"
+        },
+        {
+          "t": "57:46",
+          "title": "心に新しい風を吹き込む"
+        }
+      ],
+      "videos": [
+        {
+          "format": "long",
+          "variant": "kaibou",
+          "video_id": "ZNkvzVBHRnw",
+          "url": "https://youtu.be/ZNkvzVBHRnw",
+          "privacy": "public",
+          "publish_at": "2026-12-31T19:43:00+09:00",
+          "uploaded_at": "2026-12-31T10:33:16.464765+00:00"
+        }
+      ],
+      "excerpt": null,
+      "article_category": null,
+      "article_tags": null,
+      "article_format": null,
+      "reading_time": null,
+      "article": null,
+      "sources": null,
+      "article_ruleset": null,
+      "article_has_source": false,
+      "article_review_status": null,
+      "article_reviewed_at": null,
+      "goods": [],
+      "indexable": false,
+      "has_raw": false,
+      "raw_type": null,
+      "updated_at": null
+    },
+    {
       "asin": "B01N3ONG34",
       "slug": "b01n3ong34",
       "title_book": "世界最高の人生哲学 老子",
@@ -12369,7 +13232,7 @@
           "variant": "kaibou",
           "video_id": "la6cRxeHJPo",
           "url": "https://youtu.be/la6cRxeHJPo",
-          "privacy": "private",
+          "privacy": "public",
           "publish_at": "2026-12-31T01:48:00+09:00",
           "uploaded_at": "2026-12-30T16:08:12.876174+00:00"
         }
@@ -12696,6 +13559,93 @@
       "updated_at": null
     },
     {
+      "asin": "B06XY4HKJN",
+      "slug": "b06xy4hkjn",
+      "title_book": "あるがままに生きる",
+      "title_video": "あるがままに生きる｜足立幸子｜良い子でいることに疲れた方へ。「わがまま」との違いと、閃きを行動に移す生き方が分かります",
+      "author": "足立幸子",
+      "publisher": null,
+      "genre": null,
+      "amazon_url": "https://www.amazon.co.jp/dp/B06XY4HKJN?tag=otona_radio-22&linkCode=ll1",
+      "shelf_name": "本のまとめ棚",
+      "shelf_url": "https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22",
+      "shelf_items": [],
+      "action_plans": [],
+      "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/B06XY4HKJN.jpg",
+      "rakuten_url": null,
+      "cover_scan": "/covers/B06XY4HKJN.jpg",
+      "summary_md": "▼『あるがままに生きる』足立幸子 著（ナチュラルスピリット）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/B06XY4HKJN?tag=otona_radio-22&linkCode=ll1\n🎧 Audible（聴く読書）の無料体験: https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n📖 Kindle+（読み放題）の無料体験: https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=otona_radio-22\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。体験の対象の本は時期によって変わります。\n\nあるがままに生きたい。でも、それではわがままになりそうで、つい良い子でいてしまう。そんな方に届けたい一冊です。一九九二年の十二月、画家の足立幸子さんは、何も用意せずに大阪の会場に立ち、閃いた言葉をそのまま話しました。半年ほどあとに亡くなり、講演をまとめたこの本を、本人は手に取っていません。あるがままとわがままの違い、閃いたら動くこと、欲との付き合い方、会場からの質問への答えまで。講演の席に座っている気持ちで、ゆっくり聞ける動画です。\n\n目次\n0:00 著者と本の紹介\n3:54 時代を超えて届けられた「実践」の書\n6:21 地球の波動があがり、全員がつながる「宇宙意識」へ\n15:36 波動をあげる三つの条件と、本当の自分を見つける道\n26:04 すべての現象は波動に同調し、「あるがまま」のドラマが始まる\n31:04 直観の時代――〔愛〕と〔愛情〕、そして〔尊徳〕と〔損得〕\n39:36 「宇宙との調和度」が示す進化のステップ\n42:35 新しい時代の教育、調和度の高い夫婦、そして進化したセックス\n51:59 「こうあるべきだ」を外し、自立して原点に戻る\n1:01:29 自分の枠をはずし、無限の可能性を求めて\n\n本の内容を、私たちの言葉で紹介した動画です。波動や病気、食事、お金についての話は著者の体験にもとづく考えで、効果を保証するものではありません。体や心の不調は医療機関など専門の窓口に相談し、暮らしやお金のことはご自身の判断でお決めください。\n\n▶ 本のまとめ棚: https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22\n\nこの動画はAIで制作しております。\n人名や地名の読み方や表記に誤りが含まれる場合があります。あらかじめご了承ください。",
+      "chapters": [
+        {
+          "t": "0:00",
+          "title": "著者と本の紹介"
+        },
+        {
+          "t": "3:54",
+          "title": "時代を超えて届けられた「実践」の書"
+        },
+        {
+          "t": "6:21",
+          "title": "地球の波動があがり、全員がつながる「宇宙意識」へ"
+        },
+        {
+          "t": "15:36",
+          "title": "波動をあげる三つの条件と、本当の自分を見つける道"
+        },
+        {
+          "t": "26:04",
+          "title": "すべての現象は波動に同調し、「あるがまま」のドラマが始まる"
+        },
+        {
+          "t": "31:04",
+          "title": "直観の時代――〔愛〕と〔愛情〕、そして〔尊徳〕と〔損得〕"
+        },
+        {
+          "t": "39:36",
+          "title": "「宇宙との調和度」が示す進化のステップ"
+        },
+        {
+          "t": "42:35",
+          "title": "新しい時代の教育、調和度の高い夫婦、そして進化したセックス"
+        },
+        {
+          "t": "51:59",
+          "title": "「こうあるべきだ」を外し、自立して原点に戻る"
+        },
+        {
+          "t": "1:01:29",
+          "title": "自分の枠をはずし、無限の可能性を求めて"
+        }
+      ],
+      "videos": [
+        {
+          "format": "long",
+          "variant": "kaibou",
+          "video_id": "6qdzSbLv9Yg",
+          "url": "https://youtu.be/6qdzSbLv9Yg",
+          "privacy": "public",
+          "publish_at": "2026-12-31T17:37:00+09:00",
+          "uploaded_at": "2026-12-31T08:06:24.120768+00:00"
+        }
+      ],
+      "excerpt": null,
+      "article_category": null,
+      "article_tags": null,
+      "article_format": null,
+      "reading_time": null,
+      "article": null,
+      "sources": null,
+      "article_ruleset": null,
+      "article_has_source": true,
+      "article_review_status": null,
+      "article_reviewed_at": null,
+      "goods": [],
+      "indexable": false,
+      "has_raw": true,
+      "raw_type": "ocr",
+      "updated_at": null
+    },
+    {
       "asin": "B0716CF4Q9",
       "slug": "b0716cf4q9",
       "title_book": "図太くなれる禅思考",
@@ -12963,6 +13913,81 @@
       "raw_type": "ocr",
       "updated_at": "2026-06-23T07:13:49.257808+00:00",
       "indexable_withheld": "unverified_against_source: ruleset=None（原著と照合し直すまで審査面へ出さない）"
+    },
+    {
+      "asin": "B071PCXBWV",
+      "slug": "b071pcxbwv",
+      "title_book": "1週間で8割捨てる技術",
+      "title_video": "1週間で8割捨てる技術｜筆子｜片づけても、また物が増えてしまう人へ。手放す手順と、元に戻さない暮らし方が分かります",
+      "author": "本要約",
+      "publisher": null,
+      "genre": "ホーム・ガーデン",
+      "amazon_url": "https://www.amazon.co.jp/dp/B01CZALA24?tag=otona_radio-22&linkCode=ll1",
+      "shelf_name": "本のまとめ棚",
+      "shelf_url": "https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22",
+      "shelf_items": [],
+      "action_plans": [],
+      "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/B01CZALA24.jpg",
+      "rakuten_url": null,
+      "cover_scan": "/covers/B071PCXBWV.jpg",
+      "summary_md": "▼『1週間で8割捨てる技術』筆子 著（KADOKAWA）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/B01CZALA24?tag=otona_radio-22&linkCode=ll1\n🎧 Audible（聴く読書）の無料体験: https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n📖 Kindle+（読み放題）の無料体験: https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=otona_radio-22\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。体験の対象の本は時期によって変わります。\n\nボストンバッグ一つで日本からカナダへ渡ったのに、暮らすうちに、家はまた物でいっぱいになっていました。著者の筆子さんは、捨てては増やす繰り返しを30年続けた人です。「いつか使うかもしれない」と手が止まる理由、15分で27個捨てる準備運動、服から思い出の品まで1日ずつ進める1週間の手順、そして物を増やさない買い方までをお話しします。片づけてもすぐ元に戻ってしまう方に、ゆっくり聞ける動画です。\n\n目次\n0:00 著者と本の紹介\n4:16 はじめに　8割捨てて2割残す、なぜ捨てるべきなのか\n8:08 今度こそ捨てる――捨てたいのに捨てられない本当の理由とは？\n21:38 捨て方にも技術があった――1週間で8割捨てるためのウォーミングアップ\n33:02 いよいよ開始！ 1週間で8割捨てるプラン\n45:52 一生リバウンドしない方法\n52:19 ミニマリストの生きる知恵――どんな時代も小さな暮らしで乗り切る\n\n本の内容を、私たちの言葉で紹介した動画です。\n\n▶ 本のまとめ棚: https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22\n\nこの動画はAIで制作しております。\n人名や地名の読み方や表記に誤りが含まれる場合があります。あらかじめご了承ください。",
+      "chapters": [
+        {
+          "t": "0:00",
+          "title": "著者と本の紹介"
+        },
+        {
+          "t": "4:16",
+          "title": "はじめに　8割捨てて2割残す、なぜ捨てるべきなのか"
+        },
+        {
+          "t": "8:08",
+          "title": "今度こそ捨てる――捨てたいのに捨てられない本当の理由とは？"
+        },
+        {
+          "t": "21:38",
+          "title": "捨て方にも技術があった――1週間で8割捨てるためのウォーミングアップ"
+        },
+        {
+          "t": "33:02",
+          "title": "いよいよ開始！ 1週間で8割捨てるプラン"
+        },
+        {
+          "t": "45:52",
+          "title": "一生リバウンドしない方法"
+        },
+        {
+          "t": "52:19",
+          "title": "ミニマリストの生きる知恵――どんな時代も小さな暮らしで乗り切る"
+        }
+      ],
+      "videos": [
+        {
+          "format": "long",
+          "variant": "kaibou",
+          "video_id": "aOecj5SVwAU",
+          "url": "https://youtu.be/aOecj5SVwAU",
+          "privacy": "public",
+          "publish_at": "2027-01-01T00:19:00+09:00",
+          "uploaded_at": "2026-12-31T15:10:04.709900+00:00"
+        }
+      ],
+      "excerpt": null,
+      "article_category": null,
+      "article_tags": null,
+      "article_format": null,
+      "reading_time": null,
+      "article": null,
+      "sources": null,
+      "article_ruleset": null,
+      "article_has_source": true,
+      "article_review_status": null,
+      "article_reviewed_at": null,
+      "goods": [],
+      "indexable": false,
+      "has_raw": true,
+      "raw_type": "ocr",
+      "updated_at": null
     },
     {
       "asin": "B071WR7XMH",
@@ -14405,7 +15430,7 @@
           "variant": "kaibou",
           "video_id": "sCUDqe0xcQA",
           "url": "https://youtu.be/sCUDqe0xcQA",
-          "privacy": "private",
+          "privacy": "public",
           "publish_at": "2026-12-31T18:00:00+09:00",
           "uploaded_at": "2026-12-30T14:45:11.960326+00:00"
         }
@@ -14425,6 +15450,85 @@
       "indexable": false,
       "has_raw": false,
       "raw_type": null,
+      "updated_at": null
+    },
+    {
+      "asin": "B07GGPFNFH",
+      "slug": "b07ggpfnfh",
+      "title_book": "成功している人は、なぜ神社に行くのか_",
+      "title_video": "成功している人は、なぜ神社に行くのか？｜八木龍平｜神社が気になる人へ。祈り方と、お参りの仕組みが分かる",
+      "author": "本要約",
+      "publisher": null,
+      "genre": "ビジネス・キャリア",
+      "amazon_url": "https://www.amazon.co.jp/dp/B01ICM8LKS?tag=otona_radio-22&linkCode=ll1",
+      "shelf_name": "会社を回す人の本",
+      "shelf_url": "https://www.amazon.co.jp/shop/sugiyam/list/37JC09694DI5Y?tag=otona_radio-22",
+      "shelf_items": [],
+      "action_plans": [],
+      "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/B01ICM8LKS.jpg",
+      "rakuten_url": null,
+      "cover_scan": "/covers/B07GGPFNFH.jpg",
+      "summary_md": "▼『成功している人は、なぜ神社に行くのか？』八木龍平 著（サンマーク出版）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/B01ICM8LKS?tag=otona_radio-22&linkCode=ll1\n🎧 Audible（聴く読書）の無料体験: https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n📖 Kindle+（読み放題）の無料体験: https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=otona_radio-22\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。体験の対象の本は時期によって変わります。\n\nお願い事で頭をいっぱいにして、肩に力を入れて拝み続ける人。その隣で、日頃の感謝だけを伝える人。風が吹いたのは、感謝を伝えた人の側だけだったと、著者は語ります。データを扱う研究者で、霊能者とも名乗る八木龍平さんが、統計と肌の感覚の両方から神社を見つめた一冊です。祈り方の3つの要素、年3回のお参りのすすめ、徳川家康と織田信長の明暗、挫折から生まれた神様の徳の話まで。「ほんまかいな」というくらいの気持ちで、ゆっくり聞ける動画です。\n\n目次\n0:00 著者と本の紹介\n4:07 プロローグ　科学者が商売上がったりになっても伝えたい神社の真実\n9:26 神社に仕組まれた秘密の力\n30:37 知らなきゃもったいない！神様とご縁が深まる祈り方のルール\n53:51 世界を動かす見えない仕組み「神社インターネット」\n1:03:39 神社式コミュニケーションで仕事も人間関係もうまくいく\n1:14:34 人生を加速させる「次元上昇」を起こそう\n1:24:48 エピローグ　日本に隠された神様の秘密\n\n本の内容を、私たちの言葉で紹介した動画です。神様や祈りの力、年収や幸福度についての話は著者の体験と見方によるもので、効果を約束するものではありません。体や心の不調は医療機関や専門の窓口に相談し、お金に関わる事はご自身の判断でお決めください。\n\n▶ 会社を回す人の本: https://www.amazon.co.jp/shop/sugiyam/list/37JC09694DI5Y?tag=otona_radio-22\n\nこの動画はAIで制作しております。\n人名や地名の読み方や表記に誤りが含まれる場合があります。あらかじめご了承ください。",
+      "chapters": [
+        {
+          "t": "0:00",
+          "title": "著者と本の紹介"
+        },
+        {
+          "t": "4:07",
+          "title": "プロローグ　科学者が商売上がったりになっても伝えたい神社の真実"
+        },
+        {
+          "t": "9:26",
+          "title": "神社に仕組まれた秘密の力"
+        },
+        {
+          "t": "30:37",
+          "title": "知らなきゃもったいない！神様とご縁が深まる祈り方のルール"
+        },
+        {
+          "t": "53:51",
+          "title": "世界を動かす見えない仕組み「神社インターネット」"
+        },
+        {
+          "t": "1:03:39",
+          "title": "神社式コミュニケーションで仕事も人間関係もうまくいく"
+        },
+        {
+          "t": "1:14:34",
+          "title": "人生を加速させる「次元上昇」を起こそう"
+        },
+        {
+          "t": "1:24:48",
+          "title": "エピローグ　日本に隠された神様の秘密"
+        }
+      ],
+      "videos": [
+        {
+          "format": "long",
+          "variant": "kaibou",
+          "video_id": "rk9plwe9ejk",
+          "url": "https://youtu.be/rk9plwe9ejk",
+          "privacy": "public",
+          "publish_at": "2026-12-31T17:32:00+09:00",
+          "uploaded_at": "2026-12-31T08:08:28.780631+00:00"
+        }
+      ],
+      "excerpt": null,
+      "article_category": null,
+      "article_tags": null,
+      "article_format": null,
+      "reading_time": null,
+      "article": null,
+      "sources": null,
+      "article_ruleset": null,
+      "article_has_source": true,
+      "article_review_status": null,
+      "article_reviewed_at": null,
+      "goods": [],
+      "indexable": false,
+      "has_raw": true,
+      "raw_type": "ocr",
       "updated_at": null
     },
     {
@@ -14635,7 +15739,7 @@
           "variant": "kaibou",
           "video_id": "4Ta-gvFxRz4",
           "url": "https://youtu.be/4Ta-gvFxRz4",
-          "privacy": "private",
+          "privacy": "public",
           "publish_at": "2026-12-31T01:41:00+09:00",
           "uploaded_at": "2026-12-30T16:16:15.429750+00:00"
         }
@@ -15702,7 +16806,7 @@
           "variant": "kaibou",
           "video_id": "mEpmtlOy_t8",
           "url": "https://youtu.be/mEpmtlOy_t8",
-          "privacy": "private",
+          "privacy": "public",
           "publish_at": "2026-12-31T08:00:00+09:00",
           "uploaded_at": "2026-12-30T17:43:14.591276+00:00"
         }
@@ -16145,7 +17249,7 @@
           "variant": "kaibou",
           "video_id": "FrVzz8n5Ihw",
           "url": "https://youtu.be/FrVzz8n5Ihw",
-          "privacy": "private",
+          "privacy": "public",
           "publish_at": "2026-12-31T08:30:00+09:00",
           "uploaded_at": "2026-12-30T20:16:53.411472+00:00"
         }
@@ -16186,6 +17290,81 @@
       "summary_md": null,
       "chapters": [],
       "videos": [],
+      "excerpt": null,
+      "article_category": null,
+      "article_tags": null,
+      "article_format": null,
+      "reading_time": null,
+      "article": null,
+      "sources": null,
+      "article_ruleset": null,
+      "article_has_source": false,
+      "article_review_status": null,
+      "article_reviewed_at": null,
+      "goods": [],
+      "indexable": false,
+      "has_raw": false,
+      "raw_type": null,
+      "updated_at": null
+    },
+    {
+      "asin": "B07QCLVBGQ",
+      "slug": "b07qclvbgq",
+      "title_book": "人生がときめく片づけの魔法2 改訂版",
+      "title_video": "人生がときめく片づけの魔法2 改訂版｜近藤麻理恵｜片づけが途中で止まっている方へ。残す物の選び方と、捨て終えた後の暮らし",
+      "author": "本要約",
+      "publisher": null,
+      "genre": null,
+      "amazon_url": "https://www.amazon.co.jp/dp/B07QCLVBGQ?tag=otona_radio-22&linkCode=ll1",
+      "shelf_name": "本のまとめ棚",
+      "shelf_url": "https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22",
+      "shelf_items": [],
+      "action_plans": [],
+      "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/B07QCLVBGQ.jpg",
+      "rakuten_url": null,
+      "cover_scan": "/covers/B07QCLVBGQ.jpg",
+      "summary_md": "▼『人生がときめく片づけの魔法2 改訂版』近藤麻理恵 著（河出書房新社）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/B07QCLVBGQ?tag=otona_radio-22&linkCode=ll1\n🎧 Audible（聴く読書）の無料体験: https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n📖 Kindle+（読み放題）の無料体験: https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=otona_radio-22\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。体験の対象の本は時期によって変わります。\n\n高校生の時、片づけのしすぎで倒れた近藤麻理恵さん。目を覚まして気づいたのは、捨てる物ばかり探していた、という事でした。この本は、捨て終えた後、残した物とどう暮らしていくかを書いた、シリーズの二冊目です。ときめくかどうか迷った時の選び方、散らかっても元に戻せる定位置の考え方、服のたたみ方や台所の整え方、片づけない家族との向き合い方まで、お客さんの家での出来事を交えてお話しします。片づけが途中で止まっている方にも、ゆっくり聞ける動画です。\n\n目次\n0:00 著者と本の紹介\n3:43 本当の人生は、片付けた後に始まる\n7:00 ときめく感覚を身につける\n23:56 ときめくお家の作り方\n35:33 物別・ときめき収納法の全て\n52:33 キッチンはこうして片付ける\n1:00:57 人生にケリをつけるということ\n\n本の内容を、私たちの言葉で紹介した動画です。\n\n▶ 本のまとめ棚: https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22\n\nこの動画はAIで制作しております。\n人名や地名の読み方や表記に誤りが含まれる場合があります。あらかじめご了承ください。",
+      "chapters": [
+        {
+          "t": "0:00",
+          "title": "著者と本の紹介"
+        },
+        {
+          "t": "3:43",
+          "title": "本当の人生は、片付けた後に始まる"
+        },
+        {
+          "t": "7:00",
+          "title": "ときめく感覚を身につける"
+        },
+        {
+          "t": "23:56",
+          "title": "ときめくお家の作り方"
+        },
+        {
+          "t": "35:33",
+          "title": "物別・ときめき収納法の全て"
+        },
+        {
+          "t": "52:33",
+          "title": "キッチンはこうして片付ける"
+        },
+        {
+          "t": "1:00:57",
+          "title": "人生にケリをつけるということ"
+        }
+      ],
+      "videos": [
+        {
+          "format": "long",
+          "variant": "kaibou",
+          "video_id": "k3Eg0rdQPko",
+          "url": "https://youtu.be/k3Eg0rdQPko",
+          "privacy": "public",
+          "publish_at": "2027-01-01T01:21:00+09:00",
+          "uploaded_at": "2026-12-31T16:12:04.353631+00:00"
+        }
+      ],
       "excerpt": null,
       "article_category": null,
       "article_tags": null,
@@ -18214,6 +19393,77 @@
       "updated_at": null
     },
     {
+      "asin": "B084GH4NYB",
+      "slug": "b084gh4nyb",
+      "title_book": "宇宙のパワーと自由にアクセスする方法 【実践編】",
+      "title_video": "宇宙のパワーと自由にアクセスする方法 実践編｜ディーパック・チョプラ｜瞑想を毎日の暮らしに取り入れてみたい方へ",
+      "author": "本要約",
+      "publisher": null,
+      "genre": null,
+      "amazon_url": "https://www.amazon.co.jp/dp/B07FTHMQYX?tag=otona_radio-22&linkCode=ll1",
+      "shelf_name": "本のまとめ棚",
+      "shelf_url": "https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22",
+      "shelf_items": [],
+      "action_plans": [],
+      "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/B07FTHMQYX.jpg",
+      "rakuten_url": null,
+      "cover_scan": "/covers/B084GH4NYB.jpg",
+      "summary_md": "▼『宇宙のパワーと自由にアクセスする方法 実践編』ディーパック・チョプラ 著／渡邊愛子 訳・解説（フォレスト出版）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/B07FTHMQYX?tag=otona_radio-22&linkCode=ll1\n🎧 Audible（聴く読書）の無料体験: https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n📖 Kindle+（読み放題）の無料体験: https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=otona_radio-22\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。体験の対象の本は時期によって変わります。\n\n薬を出すばかりの医療に幻滅し、かつての自分を薬の売人のようだったと語った医師、ディーパック・チョプラ。その人が、のちに幼い孫娘へ「君の体は光からできているんだ」と話します。この動画では、著者が説く「パワー」「自由」「恩寵」の考え方と、訳者の渡邊愛子さんが手順から教える瞑想や呼吸法、一日の過ごし方を紹介します。宇宙や意識の話は、科学の定説ではなく著者の考えとしてお聞きください。静かな時間に、ゆっくり聞ける動画です。\n\n目次\n0:00 著者と本の紹介\n5:46 はじめに ―― 理論から実践へ、宇宙のパワーとつながる旅の始まり\n9:13 すべてのパワーの源は、あなたの中にある\n23:59 過去と未来の刑務所を抜け出し、自由を獲得する\n40:03 宇宙のリズムと同調し、恩寵の中で生きる\n50:36 あなたの幸せの見つけ方 ―― 宇宙は自分自身を見たがっている\n\n本の内容を、私たちの言葉で紹介した動画です。病気や依存症、心と体についての話は著者の考えで、治療の代わりになるものではありません。不調や不安のあるときは、治療や薬を自分だけの判断でやめず、医師や専門の窓口に相談してください。\n\n▶ 本のまとめ棚: https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22\n\nこの動画はAIで制作しております。\n人名や地名の読み方や表記に誤りが含まれる場合があります。あらかじめご了承ください。",
+      "chapters": [
+        {
+          "t": "0:00",
+          "title": "著者と本の紹介"
+        },
+        {
+          "t": "5:46",
+          "title": "はじめに ―― 理論から実践へ、宇宙のパワーとつながる旅の始まり"
+        },
+        {
+          "t": "9:13",
+          "title": "すべてのパワーの源は、あなたの中にある"
+        },
+        {
+          "t": "23:59",
+          "title": "過去と未来の刑務所を抜け出し、自由を獲得する"
+        },
+        {
+          "t": "40:03",
+          "title": "宇宙のリズムと同調し、恩寵の中で生きる"
+        },
+        {
+          "t": "50:36",
+          "title": "あなたの幸せの見つけ方 ―― 宇宙は自分自身を見たがっている"
+        }
+      ],
+      "videos": [
+        {
+          "format": "long",
+          "variant": "kaibou",
+          "video_id": "QtC26MqNOyk",
+          "url": "https://youtu.be/QtC26MqNOyk",
+          "privacy": "public",
+          "publish_at": "2026-12-31T20:41:00+09:00",
+          "uploaded_at": "2026-12-31T11:31:06.553909+00:00"
+        }
+      ],
+      "excerpt": null,
+      "article_category": null,
+      "article_tags": null,
+      "article_format": null,
+      "reading_time": null,
+      "article": null,
+      "sources": null,
+      "article_ruleset": null,
+      "article_has_source": false,
+      "article_review_status": null,
+      "article_reviewed_at": null,
+      "goods": [],
+      "indexable": false,
+      "has_raw": false,
+      "raw_type": null,
+      "updated_at": null
+    },
+    {
       "asin": "B084ZKJXNY",
       "slug": "b084zkjxny",
       "title_book": "同じ勉強をしていて、なぜ差がつくのか？ 「自分の頭で考える子」になる10のマジッ",
@@ -20069,6 +21319,85 @@
       "updated_at": null
     },
     {
+      "asin": "B08FC51G2F",
+      "slug": "b08fc51g2f",
+      "title_book": "「原因」と「結果」の法則",
+      "title_video": "「原因」と「結果」の法則｜ジェームズ・アレン｜うまくいかない日が続く人へ。考え方と環境のつながりと、まず見直すところが分",
+      "author": "本要約",
+      "publisher": null,
+      "genre": null,
+      "amazon_url": "https://www.amazon.co.jp/dp/4763195093?tag=otona_radio-22&linkCode=ll1",
+      "shelf_name": "本のまとめ棚",
+      "shelf_url": "https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22",
+      "shelf_items": [],
+      "action_plans": [],
+      "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/4763195093.jpg",
+      "rakuten_url": null,
+      "cover_scan": "/covers/B08FC51G2F.jpg",
+      "summary_md": "▼『「原因」と「結果」の法則』ジェームズ・アレン 著／坂本貢一 訳（サンマーク出版）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/4763195093?tag=otona_radio-22&linkCode=ll1\n🎧 Audible（聴く読書）の無料体験: https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n📖 Kindle+（読み放題）の無料体験: https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=otona_radio-22\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。体験の対象の本は時期によって変わります。\n\nうまくいかないのは、ぜんぶ自分のせいだ。そう言われそうで、この題に身構えた方もいるかもしれません。書いたのは、15歳で父を失い、学校をやめて、働きながら学んだジェームズ・アレンです。アレンはこの本を、完璧な解説書ではなく、ひとつの提案だと記しました。心を庭にたとえた話、環境を変えたい時に見直すこと、目標の持ち方、穏やかな心の話。妻の説得で世に出たいきさつや、訳者が老婦人から本を手渡された日のことも紹介します。ゆっくり聞ける動画です。\n\n目次\n0:00 著者と本の紹介\n4:03 プロローグ　一冊の本との出会いと、謎の哲学者\n7:02 思いと人格――心の庭に何を植えるのか\n15:24 思いと環境――あなたの周囲は心を映す万華鏡\n19:38 思いと健康――心は肉体にも刻まれる\n21:50 思いと目標・成功――漂流をやめ、自己犠牲を払う\n24:12 ビジョンと穏やかな心――理想を描き、嵐を静める\n27:05 エピローグ　ジェームズ・アレンという生き方\n\n本の内容を、私たちの言葉で紹介した動画です。病気や貧しさを心の持ち方と結びつける話が出てきますが、百年以上前に書かれた著者の考えで、医学的な助言ではありません。体や心の不調、暮らしの困りごとは、ひとりで抱えず、医療機関や公的な相談窓口にご相談ください。\n\n▶ 本のまとめ棚: https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22\n\nこの動画はAIで制作しております。\n人名や地名の読み方や表記に誤りが含まれる場合があります。あらかじめご了承ください。",
+      "chapters": [
+        {
+          "t": "0:00",
+          "title": "著者と本の紹介"
+        },
+        {
+          "t": "4:03",
+          "title": "プロローグ　一冊の本との出会いと、謎の哲学者"
+        },
+        {
+          "t": "7:02",
+          "title": "思いと人格――心の庭に何を植えるのか"
+        },
+        {
+          "t": "15:24",
+          "title": "思いと環境――あなたの周囲は心を映す万華鏡"
+        },
+        {
+          "t": "19:38",
+          "title": "思いと健康――心は肉体にも刻まれる"
+        },
+        {
+          "t": "21:50",
+          "title": "思いと目標・成功――漂流をやめ、自己犠牲を払う"
+        },
+        {
+          "t": "24:12",
+          "title": "ビジョンと穏やかな心――理想を描き、嵐を静める"
+        },
+        {
+          "t": "27:05",
+          "title": "エピローグ　ジェームズ・アレンという生き方"
+        }
+      ],
+      "videos": [
+        {
+          "format": "long",
+          "variant": "kaibou",
+          "video_id": "MRZRADWVR-s",
+          "url": "https://youtu.be/MRZRADWVR-s",
+          "privacy": "public",
+          "publish_at": "2026-12-31T17:27:00+09:00",
+          "uploaded_at": "2026-12-31T08:10:35.029290+00:00"
+        }
+      ],
+      "excerpt": null,
+      "article_category": null,
+      "article_tags": null,
+      "article_format": null,
+      "reading_time": null,
+      "article": null,
+      "sources": null,
+      "article_ruleset": null,
+      "article_has_source": false,
+      "article_review_status": null,
+      "article_reviewed_at": null,
+      "goods": [],
+      "indexable": false,
+      "has_raw": false,
+      "raw_type": null,
+      "updated_at": null
+    },
+    {
       "asin": "B08GP5TN8W",
       "slug": "b08gp5tn8w",
       "title_book": "覚悟の磨き方 超訳吉田松陰",
@@ -21182,6 +22511,85 @@
       "indexable_withheld": "unverified_against_source: ruleset=None（原著と照合し直すまで審査面へ出さない）"
     },
     {
+      "asin": "B08MVW9WHR",
+      "slug": "b08mvw9whr",
+      "title_book": "いつも心に余裕のある人は実践している　1日1分片付け習慣術",
+      "title_video": "いつも心に余裕のある人は実践している　1日1分片付け習慣術｜佐々木翔｜片付けが続かない人へ。物を増やさず、元の場所に戻す",
+      "author": "本要約",
+      "publisher": null,
+      "genre": null,
+      "amazon_url": "https://www.amazon.co.jp/dp/B08MVW9WHR?tag=otona_radio-22&linkCode=ll1",
+      "shelf_name": "本のまとめ棚",
+      "shelf_url": "https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22",
+      "shelf_items": [],
+      "action_plans": [],
+      "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/B08MVW9WHR.jpg",
+      "rakuten_url": null,
+      "cover_scan": "/covers/B08MVW9WHR.jpg",
+      "summary_md": "▼『いつも心に余裕のある人は実践している　1日1分片付け習慣術』佐々木翔 著（SMART GATE Inc.）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/B08MVW9WHR?tag=otona_radio-22&linkCode=ll1\n🎧 Audible（聴く読書）の無料体験: https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n📖 Kindle+（読み放題）の無料体験: https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=otona_radio-22\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。体験の対象の本は時期によって変わります。\n\n「1日1分では、無理だ」。この本を読んだ人が、そんな感想を残しています。それでも、やる気が湧いた、と続きます。著者も、片付けを習慣にするのは楽ではない、と認めています。毎日1分で済むのは、習慣になった、その先の話です。動画では、6畳一間で暮らした江戸の町人の話から、物を増やさない買い方、捨てる時の5つの手順、リバウンドしない収納まで、順にたどります。最後に行き着くのは、物よりも厄介な、感情の片付けです。部屋を見回しながら、ゆっくり聞ける動画です。\n\n目次\n0:00 著者と本の紹介\n3:40 プロローグ：江戸の長屋に学ぶ片付けの本質\n5:09 片付けが人生を変える理由\n13:39 物を増やさないためのルール\n23:00 片付けられない3つのタイプ\n24:26 物を捨てる5ステップと基準\n27:54 アイテム別の捨てる実践術\n38:21 リバウンドしない収納の習慣\n\n本の内容を、私たちの言葉で紹介した動画です。\n\n▶ 本のまとめ棚: https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22\n\nこの動画はAIで制作しております。\n人名や地名の読み方や表記に誤りが含まれる場合があります。あらかじめご了承ください。",
+      "chapters": [
+        {
+          "t": "0:00",
+          "title": "著者と本の紹介"
+        },
+        {
+          "t": "3:40",
+          "title": "プロローグ：江戸の長屋に学ぶ片付けの本質"
+        },
+        {
+          "t": "5:09",
+          "title": "片付けが人生を変える理由"
+        },
+        {
+          "t": "13:39",
+          "title": "物を増やさないためのルール"
+        },
+        {
+          "t": "23:00",
+          "title": "片付けられない3つのタイプ"
+        },
+        {
+          "t": "24:26",
+          "title": "物を捨てる5ステップと基準"
+        },
+        {
+          "t": "27:54",
+          "title": "アイテム別の捨てる実践術"
+        },
+        {
+          "t": "38:21",
+          "title": "リバウンドしない収納の習慣"
+        }
+      ],
+      "videos": [
+        {
+          "format": "long",
+          "variant": "kaibou",
+          "video_id": "nsR2mDcD_FI",
+          "url": "https://youtu.be/nsR2mDcD_FI",
+          "privacy": "public",
+          "publish_at": "2027-01-01T02:02:00+09:00",
+          "uploaded_at": "2026-12-31T16:51:12.543081+00:00"
+        }
+      ],
+      "excerpt": null,
+      "article_category": null,
+      "article_tags": null,
+      "article_format": null,
+      "reading_time": null,
+      "article": null,
+      "sources": null,
+      "article_ruleset": null,
+      "article_has_source": false,
+      "article_review_status": null,
+      "article_reviewed_at": null,
+      "goods": [],
+      "indexable": false,
+      "has_raw": false,
+      "raw_type": null,
+      "updated_at": null
+    },
+    {
       "asin": "B08N3Y1YFB",
       "slug": "b08n3y1yfb",
       "title_book": "スタートアップファイナンス 起業で失敗しない「おカネ」とのつき合い方",
@@ -21293,6 +22701,117 @@
       "raw_type": "ocr",
       "updated_at": "2026-06-25T07:19:01.576882+00:00",
       "indexable_withheld": "unverified_against_source: ruleset='legacy'（原著と照合し直すまで審査面へ出さない）"
+    },
+    {
+      "asin": "B08N5TVWHP",
+      "slug": "b08n5tvwhp",
+      "title_book": "運命を拓く",
+      "title_video": "運命を拓く｜中村天風｜思うようにいかず、心が沈みがちな人へ。毎日の言葉と心の持ち方を見直す手がかりが分かります",
+      "author": "本要約",
+      "publisher": null,
+      "genre": "政治学・社会科学",
+      "amazon_url": "https://www.amazon.co.jp/dp/B08N5TVWHP?tag=otona_radio-22&linkCode=ll1",
+      "shelf_name": "世の中の読み方が変わる本",
+      "shelf_url": "https://www.amazon.co.jp/shop/sugiyam/list/12ACG8I7D5ZFH?tag=otona_radio-22",
+      "shelf_items": [],
+      "action_plans": [],
+      "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/B08N5TVWHP.jpg",
+      "rakuten_url": null,
+      "cover_scan": "/covers/B08N5TVWHP.jpg",
+      "summary_md": "▼『運命を拓く 天風瞑想録』中村天風 著（講談社）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/B08N5TVWHP?tag=otona_radio-22&linkCode=ll1\n🎧 Audible（聴く読書）の無料体験: https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n📖 Kindle+（読み放題）の無料体験: https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=otona_radio-22\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。体験の対象の本は時期によって変わります。\n\n「ハロー、世界一の幸福者よ」。熱があり、血を吐くこともあった頃の朝、中村天風はインドの師にそう言われ、腹を立てます。けれど師は、生きていることをなぜ感謝しないのかと諭しました。『運命を拓く』は、重い結核に苦しんだ天風が、のちに人々の前で語った話をまとめた一冊です。変えられない天命と、自分の力で開ける宿命の違い。何気ない言葉が心に与える影響。怒りや悲しみを握りしめずに手放すこと。恐れとの向き合い方や理想の描き方まで、章に沿ってたどります。ゆっくり聞ける動画です。\n\n目次\n0:00 著者と本の紹介\n3:41 まえがきにかえて\n19:56 早朝談話\n27:00 生命の力\n32:02 人生を支配する法則\n39:33 潜在意識とその性能\n44:00 言葉と人生\n51:20 大いなる悟り\n56:40 人生と運命\n1:10:57 人間の生命の本来の面目\n1:19:53 人生の羅針盤\n1:24:38 第一義的な生き方\n1:32:13 恐怖への戒め\n1:37:07 勇気と不幸福撃退\n1:49:00 理想と想像\n1:57:22 一念不動\n\n本の内容を、私たちの言葉で紹介した動画です。病気や薬についての話は著者の体験と考えによるもので、治療に代わるものではありません。体や心の不調が続くときは、医師や専門の窓口にご相談ください。\n\n▶ 世の中の読み方が変わる本: https://www.amazon.co.jp/shop/sugiyam/list/12ACG8I7D5ZFH?tag=otona_radio-22\n\nこの動画はAIで制作しております。\n人名や地名の読み方や表記に誤りが含まれる場合があります。あらかじめご了承ください。",
+      "chapters": [
+        {
+          "t": "0:00",
+          "title": "著者と本の紹介"
+        },
+        {
+          "t": "3:41",
+          "title": "まえがきにかえて"
+        },
+        {
+          "t": "19:56",
+          "title": "早朝談話"
+        },
+        {
+          "t": "27:00",
+          "title": "生命の力"
+        },
+        {
+          "t": "32:02",
+          "title": "人生を支配する法則"
+        },
+        {
+          "t": "39:33",
+          "title": "潜在意識とその性能"
+        },
+        {
+          "t": "44:00",
+          "title": "言葉と人生"
+        },
+        {
+          "t": "51:20",
+          "title": "大いなる悟り"
+        },
+        {
+          "t": "56:40",
+          "title": "人生と運命"
+        },
+        {
+          "t": "1:10:57",
+          "title": "人間の生命の本来の面目"
+        },
+        {
+          "t": "1:19:53",
+          "title": "人生の羅針盤"
+        },
+        {
+          "t": "1:24:38",
+          "title": "第一義的な生き方"
+        },
+        {
+          "t": "1:32:13",
+          "title": "恐怖への戒め"
+        },
+        {
+          "t": "1:37:07",
+          "title": "勇気と不幸福撃退"
+        },
+        {
+          "t": "1:49:00",
+          "title": "理想と想像"
+        },
+        {
+          "t": "1:57:22",
+          "title": "一念不動"
+        }
+      ],
+      "videos": [
+        {
+          "format": "long",
+          "variant": "kaibou",
+          "video_id": "qK3LIqVvi_4",
+          "url": "https://youtu.be/qK3LIqVvi_4",
+          "privacy": "public",
+          "publish_at": "2026-12-31T17:22:00+09:00",
+          "uploaded_at": "2026-12-31T08:06:53.566221+00:00"
+        }
+      ],
+      "excerpt": null,
+      "article_category": null,
+      "article_tags": null,
+      "article_format": null,
+      "reading_time": null,
+      "article": null,
+      "sources": null,
+      "article_ruleset": null,
+      "article_has_source": true,
+      "article_review_status": null,
+      "article_reviewed_at": null,
+      "goods": [],
+      "indexable": false,
+      "has_raw": true,
+      "raw_type": "ocr",
+      "updated_at": null
     },
     {
       "asin": "B08N9WXY18",
@@ -21647,6 +23166,89 @@
       "indexable": false,
       "has_raw": true,
       "raw_type": "ocr",
+      "updated_at": null
+    },
+    {
+      "asin": "B08R8CMPQ8",
+      "slug": "b08r8cmpq8",
+      "title_book": "完全版　鏡の法則",
+      "title_video": "完全版 鏡の法則｜野口嘉則｜親をゆるせずに苦しんでいる人へ。ゆるす前にする二つの事と、ゆるすための八つのステップが分かり",
+      "author": "本要約",
+      "publisher": null,
+      "genre": null,
+      "amazon_url": "https://www.amazon.co.jp/dp/4763135023?tag=otona_radio-22&linkCode=ll1",
+      "shelf_name": "本のまとめ棚",
+      "shelf_url": "https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22",
+      "shelf_items": [],
+      "action_plans": [],
+      "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/4763135023.jpg",
+      "rakuten_url": null,
+      "cover_scan": "/covers/B08R8CMPQ8.jpg",
+      "summary_md": "▼『完全版 鏡の法則』野口嘉則 著（サンマーク出版）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/4763135023?tag=otona_radio-22&linkCode=ll1\n🎧 Audible（聴く読書）の無料体験: https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n📖 Kindle+（読み放題）の無料体験: https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=otona_radio-22\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。体験の対象の本は時期によって変わります。\n\n親をゆるそうとすればするほど、苦しくなる。『完全版 鏡の法則』の著者・野口嘉則さんのもとには、そんな声がたくさん届いたそうです。動画では、息子のいじめに悩む母親が、長く避けてきた父に電話をかける物語をたどります。そのうえで、ゆるす前にする二つの事、親との間に線を引く方法、ゆるすための八つのステップを紹介します。本に寄せられた厳しい声にも触れています。ゆるせない人の顔が浮かんだままでも、ゆっくり聞ける動画です。\n\n目次\n0:00 著者と本の紹介\n5:24 はじめに：人生の現実は心を映し出す鏡\n6:19 息子のいじめと、開かれない心\n12:54 矢口氏の仮説と、父への感情の吐き出し\n16:27 人生で一番の勇気と、父との和解\n19:30 心の世界のつながりと、日常に起きた変化\n26:21 『鏡の法則』と「許す」ことの本質\n30:19 親との境界線と、反抗期のやり直し\n35:04 許すための8つのステップと、幸せへのメッセージ\n\n本の内容を、私たちの言葉で紹介した動画です。心の感じ方や家族の事情は人それぞれですので、合わないと感じる所は無理に試さないでください。つらさが続くときや、傷つけられる状況にあるときは、医療機関や心理カウンセラー、公的な相談窓口にご相談ください。\n\n▶ 本のまとめ棚: https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22\n\nこの動画はAIで制作しております。\n人名や地名の読み方や表記に誤りが含まれる場合があります。あらかじめご了承ください。",
+      "chapters": [
+        {
+          "t": "0:00",
+          "title": "著者と本の紹介"
+        },
+        {
+          "t": "5:24",
+          "title": "はじめに：人生の現実は心を映し出す鏡"
+        },
+        {
+          "t": "6:19",
+          "title": "息子のいじめと、開かれない心"
+        },
+        {
+          "t": "12:54",
+          "title": "矢口氏の仮説と、父への感情の吐き出し"
+        },
+        {
+          "t": "16:27",
+          "title": "人生で一番の勇気と、父との和解"
+        },
+        {
+          "t": "19:30",
+          "title": "心の世界のつながりと、日常に起きた変化"
+        },
+        {
+          "t": "26:21",
+          "title": "『鏡の法則』と「許す」ことの本質"
+        },
+        {
+          "t": "30:19",
+          "title": "親との境界線と、反抗期のやり直し"
+        },
+        {
+          "t": "35:04",
+          "title": "許すための8つのステップと、幸せへのメッセージ"
+        }
+      ],
+      "videos": [
+        {
+          "format": "long",
+          "variant": "kaibou",
+          "video_id": "h0RpjXXj72E",
+          "url": "https://youtu.be/h0RpjXXj72E",
+          "privacy": "public",
+          "publish_at": "2026-12-31T19:01:00+09:00",
+          "uploaded_at": "2026-12-31T08:46:28.403516+00:00"
+        }
+      ],
+      "excerpt": null,
+      "article_category": null,
+      "article_tags": null,
+      "article_format": null,
+      "reading_time": null,
+      "article": null,
+      "sources": null,
+      "article_ruleset": null,
+      "article_has_source": false,
+      "article_review_status": null,
+      "article_reviewed_at": null,
+      "goods": [],
+      "indexable": false,
+      "has_raw": false,
+      "raw_type": null,
       "updated_at": null
     },
     {
@@ -22090,6 +23692,93 @@
       "indexable": false,
       "has_raw": true,
       "raw_type": "ocr",
+      "updated_at": null
+    },
+    {
+      "asin": "B08XBCWML6",
+      "slug": "b08xbcwml6",
+      "title_book": "人生を思い通りに操る 片づけの心理法則",
+      "title_video": "人生を思い通りに操る 片づけの心理法則｜メンタリストDaiGo｜物を捨てられず、時間が足りないと感じる人へ。迷わず手放す",
+      "author": "本要約",
+      "publisher": null,
+      "genre": null,
+      "amazon_url": "https://www.amazon.co.jp/dp/4054065996?tag=otona_radio-22&linkCode=ll1",
+      "shelf_name": "本のまとめ棚",
+      "shelf_url": "https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22",
+      "shelf_items": [],
+      "action_plans": [],
+      "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/4054065996.jpg",
+      "rakuten_url": null,
+      "cover_scan": "/covers/B08XBCWML6.jpg",
+      "summary_md": "▼『人生を思い通りに操る 片づけの心理法則』メンタリストDaiGo 著（Gakken）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/4054065996?tag=otona_radio-22&linkCode=ll1\n🎧 Audible（聴く読書）の無料体験: https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n📖 Kindle+（読み放題）の無料体験: https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=otona_radio-22\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。体験の対象の本は時期によって変わります。\n\n仕事から帰ると、足の踏み場もない床と、物置のようになったデスク。見ているだけでぐったりして、勉強は明日からにしよう、と思ってしまう。そんな夜に心当たりのある方へ向けた、片づけの本の紹介です。目ざすのは、きれいな部屋そのものではなく、やりたい事に使える時間を増やすこと。捨てるか迷った時の7つの質問、散らからないための7つの習慣、予定の片づけ方、そして何もない島で石を積んだ夏の話まで、順にお話しします。ゆっくり聞ける動画です。\n\n目次\n0:00 著者と本の紹介\n3:34 はじめに　片付けの心理法則で人生の大逆転が起こる\n6:38 自由な時間が増える 片付けの基本・三原則\n15:50 心理的片付けで得られる5つのメリット\n25:21 迷わずに捨てる 物が勝手に減っていく7つの質問\n32:25 これで二度と散らからない 毎日の片付け習慣7\n42:58 理想の部屋を作る エリア別・片付けの鉄則5\n54:49 スケジュールの片付け 時間を最大活用する7つのテクニック\n1:02:54 迷わない人生を生き、人生を最大化する8週間プログラム\n1:05:04 おわりに　何もない場所で感じ、考え、楽しむことの大切さ\n\n本の内容を、私たちの言葉で紹介した動画です。\n\n▶ 本のまとめ棚: https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22\n\nこの動画はAIで制作しております。\n人名や地名の読み方や表記に誤りが含まれる場合があります。あらかじめご了承ください。",
+      "chapters": [
+        {
+          "t": "0:00",
+          "title": "著者と本の紹介"
+        },
+        {
+          "t": "3:34",
+          "title": "はじめに　片付けの心理法則で人生の大逆転が起こる"
+        },
+        {
+          "t": "6:38",
+          "title": "自由な時間が増える 片付けの基本・三原則"
+        },
+        {
+          "t": "15:50",
+          "title": "心理的片付けで得られる5つのメリット"
+        },
+        {
+          "t": "25:21",
+          "title": "迷わずに捨てる 物が勝手に減っていく7つの質問"
+        },
+        {
+          "t": "32:25",
+          "title": "これで二度と散らからない 毎日の片付け習慣7"
+        },
+        {
+          "t": "42:58",
+          "title": "理想の部屋を作る エリア別・片付けの鉄則5"
+        },
+        {
+          "t": "54:49",
+          "title": "スケジュールの片付け 時間を最大活用する7つのテクニック"
+        },
+        {
+          "t": "1:02:54",
+          "title": "迷わない人生を生き、人生を最大化する8週間プログラム"
+        },
+        {
+          "t": "1:05:04",
+          "title": "おわりに　何もない場所で感じ、考え、楽しむことの大切さ"
+        }
+      ],
+      "videos": [
+        {
+          "format": "long",
+          "variant": "kaibou",
+          "video_id": "Abyng1X75UQ",
+          "url": "https://youtu.be/Abyng1X75UQ",
+          "privacy": "public",
+          "publish_at": "2027-01-01T00:31:00+09:00",
+          "uploaded_at": "2026-12-31T15:20:39.414224+00:00"
+        }
+      ],
+      "excerpt": null,
+      "article_category": null,
+      "article_tags": null,
+      "article_format": null,
+      "reading_time": null,
+      "article": null,
+      "sources": null,
+      "article_ruleset": null,
+      "article_has_source": false,
+      "article_review_status": null,
+      "article_reviewed_at": null,
+      "goods": [],
+      "indexable": false,
+      "has_raw": false,
+      "raw_type": null,
       "updated_at": null
     },
     {
@@ -23211,6 +24900,81 @@
       "updated_at": null
     },
     {
+      "asin": "B097SZS76B",
+      "slug": "b097szs76b",
+      "title_book": "生命の暗号",
+      "title_video": "生命の暗号｜村上和雄｜行き詰まりを感じている人へ。眠っている遺伝子が目を覚ます仕組みと、環境や心の持ち方の話",
+      "author": "本要約",
+      "publisher": null,
+      "genre": null,
+      "amazon_url": "https://www.amazon.co.jp/dp/B008BCCASO?tag=otona_radio-22&linkCode=ll1",
+      "shelf_name": "本のまとめ棚",
+      "shelf_url": "https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22",
+      "shelf_items": [],
+      "action_plans": [],
+      "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/B008BCCASO.jpg",
+      "rakuten_url": null,
+      "cover_scan": "/covers/B097SZS76B.jpg",
+      "summary_md": "▼『生命の暗号 あなたの遺伝子が目覚めるとき』村上和雄 著（サンマーク出版）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/B008BCCASO?tag=otona_radio-22&linkCode=ll1\n🎧 Audible（聴く読書）の無料体験: https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n📖 Kindle+（読み放題）の無料体験: https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=otona_radio-22\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。体験の対象の本は時期によって変わります。\n\n「もう、だめか」。研究の競争で遅れを取り、ハイデルベルクの酒場で暗い気持ちでビールを飲んでいた科学者に、思いがけない出会いが訪れます。高血圧に関わる酵素レニンを追い続けた村上和雄さんが、眠っていた遺伝子が目を覚ます仕組み、環境を変えて人が伸びた話、牛3万5千頭分の材料と向き合った日々を語った一冊です。心と遺伝子の関わりはまだ仮説だとことわりながら、命の設計図を書いたのは誰なのかを問いかけます。行き詰まりを感じる夜にも、ゆっくり聞ける動画です。\n\n目次\n0:00 著者と本の紹介\n3:43 はじめに\n13:11 遺伝子が目覚める時\n28:16 環境で遺伝子が変わる\n35:44 遺伝子オンにして生きる\n48:52 この生命設計図の不思議\n59:04 誰が命の暗号を書いたか\n\n本の内容を、私たちの言葉で紹介した動画です。心の働きが遺伝子に影響するという話は、著者自身が仮説とことわっています。病気や薬、治療のことは、この動画だけで判断せず、医師など専門の窓口にご相談ください。\n\n▶ 本のまとめ棚: https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22\n\nこの動画はAIで制作しております。\n人名や地名の読み方や表記に誤りが含まれる場合があります。あらかじめご了承ください。",
+      "chapters": [
+        {
+          "t": "0:00",
+          "title": "著者と本の紹介"
+        },
+        {
+          "t": "3:43",
+          "title": "はじめに"
+        },
+        {
+          "t": "13:11",
+          "title": "遺伝子が目覚める時"
+        },
+        {
+          "t": "28:16",
+          "title": "環境で遺伝子が変わる"
+        },
+        {
+          "t": "35:44",
+          "title": "遺伝子オンにして生きる"
+        },
+        {
+          "t": "48:52",
+          "title": "この生命設計図の不思議"
+        },
+        {
+          "t": "59:04",
+          "title": "誰が命の暗号を書いたか"
+        }
+      ],
+      "videos": [
+        {
+          "format": "long",
+          "variant": "kaibou",
+          "video_id": "4cHMFWdGQr4",
+          "url": "https://youtu.be/4cHMFWdGQr4",
+          "privacy": "public",
+          "publish_at": "2026-12-31T19:15:00+09:00",
+          "uploaded_at": "2026-12-31T08:50:29.919460+00:00"
+        }
+      ],
+      "excerpt": null,
+      "article_category": null,
+      "article_tags": null,
+      "article_format": null,
+      "reading_time": null,
+      "article": null,
+      "sources": null,
+      "article_ruleset": null,
+      "article_has_source": false,
+      "article_review_status": null,
+      "article_reviewed_at": null,
+      "goods": [],
+      "indexable": false,
+      "has_raw": false,
+      "raw_type": null,
+      "updated_at": null
+    },
+    {
       "asin": "B0986VZS7C",
       "slug": "b0986vzs7c",
       "title_book": "非常識な成功法則【新装版】",
@@ -23279,7 +25043,7 @@
           "variant": "kaibou",
           "video_id": "-YTJwL-mPao",
           "url": "https://youtu.be/-YTJwL-mPao",
-          "privacy": "private",
+          "privacy": "public",
           "publish_at": "2026-12-31T12:00:00+09:00",
           "uploaded_at": "2026-12-30T13:05:13.511546+00:00"
         }
@@ -23375,6 +25139,89 @@
       "has_raw": true,
       "raw_type": "ocr",
       "updated_at": "2026-08-17"
+    },
+    {
+      "asin": "B09BF9M387",
+      "slug": "b09bf9m387",
+      "title_book": "時間と空間を操る「量子力学的」習慣術",
+      "title_video": "時間と空間を操る「量子力学的」習慣術｜村松大輔｜努力しても結果が出ないと感じている人へ。時間・空間・心の整え方が分かりま",
+      "author": "本要約",
+      "publisher": null,
+      "genre": "自己啓発・人間関係・子育て",
+      "amazon_url": "https://www.amazon.co.jp/dp/B0924KC74X?tag=otona_radio-22&linkCode=ll1",
+      "shelf_name": "習慣と人づきあいが変わる本",
+      "shelf_url": "https://www.amazon.co.jp/shop/sugiyam/list/20SHU65Q221H4?tag=otona_radio-22",
+      "shelf_items": [],
+      "action_plans": [],
+      "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/B0924KC74X.jpg",
+      "rakuten_url": null,
+      "cover_scan": "/covers/B09BF9M387.jpg",
+      "summary_md": "▼『時間と空間を操る「量子力学的」習慣術』村松大輔 著（サンマーク出版）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/B0924KC74X?tag=otona_radio-22&linkCode=ll1\n🎧 Audible（聴く読書）の無料体験: https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n📖 Kindle+（読み放題）の無料体験: https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=otona_radio-22\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。体験の対象の本は時期によって変わります。\n\n父の会社に勤めて十三年を超えたころ、村松大輔さんはうつ病になりました。「まだダメだ」と、自分を否定し続けていたといいます。そこから抜け出すきっかけになったのは、自分の良いところを書く「自分褒め日記」でした。この動画では、塾で子どもたちに量子力学の話をしてきた村松さんが、時間の使い方、部屋や職場の整え方、心の持ち方をどう習慣にしているのかを紹介します。物理の教科書としてではなく、体験からたどり着いたひとつの考え方として、ゆっくり聞ける動画です。\n\n目次\n0:00 著者と本の紹介\n3:42 はじめに\n5:26 15分でわかる量子力学の不思議な世界 なぜ思考が現実化するのか\n12:11 ゼロポイントフィールドとつながる方法 なぜ能力が高まるのか\n19:11 振動数を上げると、思いが現実化する パラレルワールドの移動法\n28:38 時間の流れを加速させて成果を上げる習慣 時間をずらす量子力学の方法\n38:36 空間を味方にする習慣 環境を変えて能力を最大化させる\n45:51 量子力学的メンタルの習慣 最高の結果を出し続ける方法\n55:32 終わりに\n\n本の内容を、私たちの言葉で紹介した動画です。病気が良くなった話や祈りの話は、本に書かれた体験や著者の考えで、治療の効果を示すものではありません。心や体の不調がつづくときは、医療機関や専門の窓口に相談してください。\n\n▶ 習慣と人づきあいが変わる本: https://www.amazon.co.jp/shop/sugiyam/list/20SHU65Q221H4?tag=otona_radio-22\n\nこの動画はAIで制作しております。\n人名や地名の読み方や表記に誤りが含まれる場合があります。あらかじめご了承ください。",
+      "chapters": [
+        {
+          "t": "0:00",
+          "title": "著者と本の紹介"
+        },
+        {
+          "t": "3:42",
+          "title": "はじめに"
+        },
+        {
+          "t": "5:26",
+          "title": "15分でわかる量子力学の不思議な世界 なぜ思考が現実化するのか"
+        },
+        {
+          "t": "12:11",
+          "title": "ゼロポイントフィールドとつながる方法 なぜ能力が高まるのか"
+        },
+        {
+          "t": "19:11",
+          "title": "振動数を上げると、思いが現実化する パラレルワールドの移動法"
+        },
+        {
+          "t": "28:38",
+          "title": "時間の流れを加速させて成果を上げる習慣 時間をずらす量子力学の方法"
+        },
+        {
+          "t": "38:36",
+          "title": "空間を味方にする習慣 環境を変えて能力を最大化させる"
+        },
+        {
+          "t": "45:51",
+          "title": "量子力学的メンタルの習慣 最高の結果を出し続ける方法"
+        },
+        {
+          "t": "55:32",
+          "title": "終わりに"
+        }
+      ],
+      "videos": [
+        {
+          "format": "long",
+          "variant": "kaibou",
+          "video_id": "-qFPVu_oqyk",
+          "url": "https://youtu.be/-qFPVu_oqyk",
+          "privacy": "public",
+          "publish_at": "2026-12-31T18:47:00+09:00",
+          "uploaded_at": "2026-12-31T08:42:28.889311+00:00"
+        }
+      ],
+      "excerpt": null,
+      "article_category": null,
+      "article_tags": null,
+      "article_format": null,
+      "reading_time": null,
+      "article": null,
+      "sources": null,
+      "article_ruleset": null,
+      "article_has_source": true,
+      "article_review_status": null,
+      "article_reviewed_at": null,
+      "goods": [],
+      "indexable": false,
+      "has_raw": true,
+      "raw_type": "ocr",
+      "updated_at": null
     },
     {
       "asin": "B09BG3GZVG",
@@ -23581,6 +25428,216 @@
       "raw_type": "ocr",
       "updated_at": "2026-08-09T00:29:36.360248+00:00",
       "indexable_withheld": "not_reviewed: review=(記録なし)（査読に通るまで審査面へ出さない）"
+    },
+    {
+      "asin": "B09D6TKL3Y",
+      "slug": "b09d6tkl3y",
+      "title_book": "心の中がグチャグチャで捨てられないあなたへ",
+      "title_video": "心の中がグチャグチャで捨てられないあなたへ｜ブルックス・パーマー｜片づけたいのに手が止まる人へ。物の奥にある気持ちと、手",
+      "author": "本要約",
+      "publisher": null,
+      "genre": null,
+      "amazon_url": "https://www.amazon.co.jp/dp/4799310038?tag=otona_radio-22&linkCode=ll1",
+      "shelf_name": "本のまとめ棚",
+      "shelf_url": "https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22",
+      "shelf_items": [],
+      "action_plans": [],
+      "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/4799310038.jpg",
+      "rakuten_url": null,
+      "cover_scan": "/covers/B09D6TKL3Y.jpg",
+      "summary_md": "眠る前に。家事や作業をしながら。\n画面を見なくても、耳だけでゆっくりたどれる、名著の聴き流しです。\n\n▼『心の中がグチャグチャで捨てられないあなたへ 改装版』ブルックス・パーマー 著／弓場 隆 訳（ディスカヴァー・トゥエンティワン）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/4799310038?tag=otona_radio-22&linkCode=ll1\n🎧 Audible（聴く読書）の無料体験: https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n📖 Kindle+（読み放題）の無料体験: https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=otona_radio-22\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。体験の対象の本は時期によって変わります。\n\n散らかったキッチンの床に二人で座り、引き出しを一つずつ空にしていきます。その奥にあったのは、家族への不満でした。家々の片づけを手伝ってきた著者の、静かな問いかけの本です。はじめは、無精者だった著者の若い頃の話。それから、つい物を買ってしまう気持ち、捨てられない思い出の品、寝室やベッドの下へと進みます。後半は、心にたまった心配や愚痴を見つめ、物を手放すときの目安で終わります。今は何も捨てなくて大丈夫ですので、横になったまま、手を動かしたまま、楽な気持ちでお聴きください。\n\n目次\n0:00 著者と本の紹介\n4:44 はじめに　ゴミ箱から抜け出す時\n10:28 捨てるかは自分で決める\n20:07 大切なのは物ではなくあなた\n27:09 ガラクタ中毒の正体\n42:08 過去にしがみつかない\n52:45 捨てれば部屋も心も晴れる\n1:06:23 内面のガラクタと向き合う\n1:11:03 罰するために溜め込まない\n1:13:48 8つの心のガラクタ\n1:18:11 終わりに　処分の基本方針と新生活\n\n本の内容を、私たちの言葉で紹介した動画です。病気や心の不調、依存症、家庭での暴力に触れる場面がありますが、片づけは治療の代わりになるものではありません。つらい症状や心配事がある時は、医療機関や専門の窓口にご相談ください。\n\n▶ 本のまとめ棚: https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22\n\nこの動画はAIで制作しております。\n人名や地名の読み方や表記に誤りが含まれる場合があります。あらかじめご了承ください。",
+      "chapters": [
+        {
+          "t": "0:00",
+          "title": "著者と本の紹介"
+        },
+        {
+          "t": "4:44",
+          "title": "はじめに　ゴミ箱から抜け出す時"
+        },
+        {
+          "t": "10:28",
+          "title": "捨てるかは自分で決める"
+        },
+        {
+          "t": "20:07",
+          "title": "大切なのは物ではなくあなた"
+        },
+        {
+          "t": "27:09",
+          "title": "ガラクタ中毒の正体"
+        },
+        {
+          "t": "42:08",
+          "title": "過去にしがみつかない"
+        },
+        {
+          "t": "52:45",
+          "title": "捨てれば部屋も心も晴れる"
+        },
+        {
+          "t": "1:06:23",
+          "title": "内面のガラクタと向き合う"
+        },
+        {
+          "t": "1:11:03",
+          "title": "罰するために溜め込まない"
+        },
+        {
+          "t": "1:13:48",
+          "title": "8つの心のガラクタ"
+        },
+        {
+          "t": "1:18:11",
+          "title": "終わりに　処分の基本方針と新生活"
+        }
+      ],
+      "videos": [
+        {
+          "format": "long",
+          "variant": "kaibou",
+          "video_id": "GlsZGxFsAXg",
+          "url": "https://youtu.be/GlsZGxFsAXg",
+          "privacy": "public",
+          "publish_at": "2027-01-01T05:51:00+09:00",
+          "uploaded_at": "2026-12-31T20:40:41.379934+00:00"
+        }
+      ],
+      "excerpt": null,
+      "article_category": null,
+      "article_tags": null,
+      "article_format": null,
+      "reading_time": null,
+      "article": null,
+      "sources": null,
+      "article_ruleset": null,
+      "article_has_source": false,
+      "article_review_status": null,
+      "article_reviewed_at": null,
+      "goods": [],
+      "indexable": false,
+      "has_raw": false,
+      "raw_type": null,
+      "updated_at": null
+    },
+    {
+      "asin": "B09DTK4V9X",
+      "slug": "b09dtk4v9x",
+      "title_book": "魔法のハイタッチ",
+      "title_video": "魔法のハイタッチ｜メル・ロビンズ｜鏡を見るたび自分を責めてしまう人へ。朝いちばんに自分を応援する、小さな習慣が分かります",
+      "author": "本要約",
+      "publisher": null,
+      "genre": null,
+      "amazon_url": "https://www.amazon.co.jp/dp/4041138361?tag=otona_radio-22&linkCode=ll1",
+      "shelf_name": "本のまとめ棚",
+      "shelf_url": "https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22",
+      "shelf_items": [],
+      "action_plans": [],
+      "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/4041138361.jpg",
+      "rakuten_url": null,
+      "cover_scan": "/covers/B09DTK4V9X.jpg",
+      "summary_md": "▼『魔法のハイタッチ』メル・ロビンズ 著／野口孝行 訳（KADOKAWA）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/4041138361?tag=otona_radio-22&linkCode=ll1\n🎧 Audible（聴く読書）の無料体験: https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n📖 Kindle+（読み放題）の無料体験: https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=otona_radio-22\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。体験の対象の本は時期によって変わります。\n\n朝、洗面所の鏡に映る疲れた顔。大勢の人を励ましてきた講演家のメル・ロビンズは、自分にかける言葉が一つも思いつかず、代わりに片手を上げて、鏡の自分にハイタッチをしました。この動画では、その朝に生まれた小さな習慣と、つい自分を責めてしまう理由、嫉妬や罪悪感との付き合い方、不安な朝に胸に手を当てる方法、先延ばしから抜け出す工夫までを、著者自身の失敗談とともに紹介します。自分のことを後回しにしてきた人に、ゆっくり聞ける動画です。\n\n目次\n0:00 著者と本の紹介\n4:13 はじめに\n4:43 ハイタッチに値する人生\n14:27 科学が証明する効果\n23:49 よくある疑問への答え\n35:56 なぜ自分をいじめてしまうのか\n44:47 私は壊れているのか？\n51:26 ネガティブな思考はどこから来るのか\n56:59 なぜ突然あちこちにハートが見えるのか\n1:00:37 なぜ他の人ばかりうまくいくのか\n1:05:42 何も言わない方が楽でしょうか？\n1:20:02 明日から始めるのはどうでしょうか？\n1:28:03 でも、私のことが好きですか？\n1:41:24 どうしていつも台無しにしてしまうのでしょうか？\n1:48:21 本当にこれを乗り越えられるのでしょうか？\n1:54:29 この章は読みたくないかもしれません\n2:01:19 やがてすべてがつながります\n2:05:47 自分のために目覚める方法\n\n本の内容を、私たちの言葉で紹介した動画です。心の傷や不安、お酒、心理療法の話が出てきますが、診断や治療に代わるものではありません。つらさが続くときは、一人で抱えず、医療機関や専門の相談窓口に相談してください。\n\n▶ 本のまとめ棚: https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22\n\nこの動画はAIで制作しております。\n人名や地名の読み方や表記に誤りが含まれる場合があります。あらかじめご了承ください。",
+      "chapters": [
+        {
+          "t": "0:00",
+          "title": "著者と本の紹介"
+        },
+        {
+          "t": "4:13",
+          "title": "はじめに"
+        },
+        {
+          "t": "4:43",
+          "title": "ハイタッチに値する人生"
+        },
+        {
+          "t": "14:27",
+          "title": "科学が証明する効果"
+        },
+        {
+          "t": "23:49",
+          "title": "よくある疑問への答え"
+        },
+        {
+          "t": "35:56",
+          "title": "なぜ自分をいじめてしまうのか"
+        },
+        {
+          "t": "44:47",
+          "title": "私は壊れているのか？"
+        },
+        {
+          "t": "51:26",
+          "title": "ネガティブな思考はどこから来るのか"
+        },
+        {
+          "t": "56:59",
+          "title": "なぜ突然あちこちにハートが見えるのか"
+        },
+        {
+          "t": "1:00:37",
+          "title": "なぜ他の人ばかりうまくいくのか"
+        },
+        {
+          "t": "1:05:42",
+          "title": "何も言わない方が楽でしょうか？"
+        },
+        {
+          "t": "1:20:02",
+          "title": "明日から始めるのはどうでしょうか？"
+        },
+        {
+          "t": "1:28:03",
+          "title": "でも、私のことが好きですか？"
+        },
+        {
+          "t": "1:41:24",
+          "title": "どうしていつも台無しにしてしまうのでしょうか？"
+        },
+        {
+          "t": "1:48:21",
+          "title": "本当にこれを乗り越えられるのでしょうか？"
+        },
+        {
+          "t": "1:54:29",
+          "title": "この章は読みたくないかもしれません"
+        },
+        {
+          "t": "2:01:19",
+          "title": "やがてすべてがつながります"
+        },
+        {
+          "t": "2:05:47",
+          "title": "自分のために目覚める方法"
+        }
+      ],
+      "videos": [
+        {
+          "format": "long",
+          "variant": "kaibou",
+          "video_id": "m0YnfpfPggA",
+          "url": "https://youtu.be/m0YnfpfPggA",
+          "privacy": "public",
+          "publish_at": "2026-12-31T19:22:00+09:00",
+          "uploaded_at": "2026-12-31T09:02:16.047514+00:00"
+        }
+      ],
+      "excerpt": null,
+      "article_category": null,
+      "article_tags": null,
+      "article_format": null,
+      "reading_time": null,
+      "article": null,
+      "sources": null,
+      "article_ruleset": null,
+      "article_has_source": false,
+      "article_review_status": null,
+      "article_reviewed_at": null,
+      "goods": [],
+      "indexable": false,
+      "has_raw": false,
+      "raw_type": null,
+      "updated_at": null
     },
     {
       "asin": "B09F3SBSWB",
@@ -23852,6 +25909,97 @@
       "indexable": false,
       "has_raw": true,
       "raw_type": "ocr",
+      "updated_at": null
+    },
+    {
+      "asin": "B09LQ8K583",
+      "slug": "b09lq8k583",
+      "title_book": "真実の引き寄せの法則",
+      "title_video": "真実の引き寄せの法則｜錦織 新｜願っても叶わず、疲れてしまった方へ。力を抜いて、感情と思い込みを見つめ直す道すじが分かり",
+      "author": "本要約",
+      "publisher": null,
+      "genre": null,
+      "amazon_url": "https://www.amazon.co.jp/dp/4799108603?tag=otona_radio-22&linkCode=ll1",
+      "shelf_name": "本のまとめ棚",
+      "shelf_url": "https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22",
+      "shelf_items": [],
+      "action_plans": [],
+      "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/4799108603.jpg",
+      "rakuten_url": null,
+      "cover_scan": "/covers/B09LQ8K583.jpg",
+      "summary_md": "▼『真実の引き寄せの法則 「ハートにしたがう」だけで、すべての願いは叶う』錦織 新 著（すばる舎）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/4799108603?tag=otona_radio-22&linkCode=ll1\n🎧 Audible（聴く読書）の無料体験: https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n📖 Kindle+（読み放題）の無料体験: https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=otona_radio-22\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。体験の対象の本は時期によって変わります。\n\n引き寄せの本を何冊も読んだのに、読むほど分からなくなる。著者の錦織新さんは、そんな人たちを「引き寄せ迷子」と呼びます。日本で『引き寄せの法則』シリーズを手がけた元編集者が、広まった誤解を解き、本来の姿を伝え直した一冊です。願うほど遠のいてしまうわけ、ハートの呼吸、感情をその場で書き留める方法、思い込みの書き換え方。お金や恋愛、健康の話まで、順にたどります。願うことに少し疲れた夜にも、ゆっくり聞ける動画です。\n\n目次\n0:00 著者と本の紹介\n4:06 はじめに\n6:51 引き寄せの法則の誤解\n17:37 願望が叶う仕組み\n26:21 頭からハートへの大転換\n34:04 感情を感じる\n39:03 手放しとビリーフの書き換え\n53:38 自分ファーストでエネルギーを確立する\n1:03:01 願望を高次のエネルギーにつなげる\n1:07:53 お金、恋愛、健康、課題別の実践\n1:19:55 終わりに\n\n本の内容を、私たちの言葉で紹介した動画です。病気や心の不調についての話は著者の考えで、治療に代わるものではありませんので、つらい時は医師や専門の窓口にご相談ください。お金や人間関係の事も、ご自身の判断を大切にお聞きください。\n\n▶ 本のまとめ棚: https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22\n\nこの動画はAIで制作しております。\n人名や地名の読み方や表記に誤りが含まれる場合があります。あらかじめご了承ください。",
+      "chapters": [
+        {
+          "t": "0:00",
+          "title": "著者と本の紹介"
+        },
+        {
+          "t": "4:06",
+          "title": "はじめに"
+        },
+        {
+          "t": "6:51",
+          "title": "引き寄せの法則の誤解"
+        },
+        {
+          "t": "17:37",
+          "title": "願望が叶う仕組み"
+        },
+        {
+          "t": "26:21",
+          "title": "頭からハートへの大転換"
+        },
+        {
+          "t": "34:04",
+          "title": "感情を感じる"
+        },
+        {
+          "t": "39:03",
+          "title": "手放しとビリーフの書き換え"
+        },
+        {
+          "t": "53:38",
+          "title": "自分ファーストでエネルギーを確立する"
+        },
+        {
+          "t": "1:03:01",
+          "title": "願望を高次のエネルギーにつなげる"
+        },
+        {
+          "t": "1:07:53",
+          "title": "お金、恋愛、健康、課題別の実践"
+        },
+        {
+          "t": "1:19:55",
+          "title": "終わりに"
+        }
+      ],
+      "videos": [
+        {
+          "format": "long",
+          "variant": "kaibou",
+          "video_id": "zp9iErGZ_6I",
+          "url": "https://youtu.be/zp9iErGZ_6I",
+          "privacy": "public",
+          "publish_at": "2026-12-31T19:36:00+09:00",
+          "uploaded_at": "2026-12-31T10:16:37.098060+00:00"
+        }
+      ],
+      "excerpt": null,
+      "article_category": null,
+      "article_tags": null,
+      "article_format": null,
+      "reading_time": null,
+      "article": null,
+      "sources": null,
+      "article_ruleset": null,
+      "article_has_source": false,
+      "article_review_status": null,
+      "article_reviewed_at": null,
+      "goods": [],
+      "indexable": false,
+      "has_raw": false,
+      "raw_type": null,
       "updated_at": null
     },
     {
@@ -24806,11 +26954,90 @@
       "updated_at": null
     },
     {
+      "asin": "B09QPNRKPS",
+      "slug": "b09qpnrkps",
+      "title_book": "1日3分 願いが叶う超感謝ノート――「運」と「お金」を引き寄せるすごい習慣",
+      "title_video": "1日3分 願いが叶う超感謝ノート｜心理カウンセラーmasa｜願っても変わらないと感じている人へ。感謝を書く習慣の始め方が",
+      "author": "本要約",
+      "publisher": null,
+      "genre": "自己啓発・人間関係・子育て",
+      "amazon_url": "https://www.amazon.co.jp/dp/486680159X?tag=otona_radio-22&linkCode=ll1",
+      "shelf_name": "習慣と人づきあいが変わる本",
+      "shelf_url": "https://www.amazon.co.jp/shop/sugiyam/list/20SHU65Q221H4?tag=otona_radio-22",
+      "shelf_items": [],
+      "action_plans": [],
+      "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/486680159X.jpg",
+      "rakuten_url": null,
+      "cover_scan": "/covers/B09QPNRKPS.jpg",
+      "summary_md": "▼『1日3分 願いが叶う超感謝ノート――「運」と「お金」を引き寄せるすごい習慣』心理カウンセラーmasa 著（フォレスト出版）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/486680159X?tag=otona_radio-22&linkCode=ll1\n🎧 Audible（聴く読書）の無料体験: https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n📖 Kindle+（読み放題）の無料体験: https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=otona_radio-22\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。体験の対象の本は時期によって変わります。\n\n会社を辞め、アルバイトをしながら母の介護をしていた24歳の頃。お金はなく、父とは縁が切れたままでした。その人がのちに15年以上続けてきたのが、寝る前に感謝を書くノートです。なぜ、願い事より先に「ありがとう」なのか。ノートの書き方、三日坊主にならない習慣の作り方、願いを一つに絞る考え方、そして4年ぶりに会った父へ伝えた一言まで。心理カウンセラーmasaさんの歩みとともに、本の言葉でたどります。夜のひとときに、ゆっくり聞ける動画です。\n\n目次\n0:00 著者と本の紹介\n3:55 はじめに\n10:42 奇跡が起こる幸運引き寄せ体質の秘密\n18:14 引き寄せの階段1段目 引き寄せの土台を作る感謝ノート\n26:53 引き寄せの階段2段目 習慣力が身につく潜在意識と仲良くなる方法\n35:38 引き寄せの階段3段目 願いが叶うすごい願望実現法\n49:31 引き寄せの階段0段目 自分の本質を変えて人生を好転させる方法\n58:53 おわりに\n\n本の内容を、私たちの言葉で紹介した動画です。病気の回復や収入の話は著者や相談者の体験談で、効果を約束するものではありません。治療や薬のこと、心のつらさは医師や専門の窓口に相談し、お金のことはご自身の判断でお決めください。\n\n▶ 習慣と人づきあいが変わる本: https://www.amazon.co.jp/shop/sugiyam/list/20SHU65Q221H4?tag=otona_radio-22\n\nこの動画はAIで制作しております。\n人名や地名の読み方や表記に誤りが含まれる場合があります。あらかじめご了承ください。",
+      "chapters": [
+        {
+          "t": "0:00",
+          "title": "著者と本の紹介"
+        },
+        {
+          "t": "3:55",
+          "title": "はじめに"
+        },
+        {
+          "t": "10:42",
+          "title": "奇跡が起こる幸運引き寄せ体質の秘密"
+        },
+        {
+          "t": "18:14",
+          "title": "引き寄せの階段1段目 引き寄せの土台を作る感謝ノート"
+        },
+        {
+          "t": "26:53",
+          "title": "引き寄せの階段2段目 習慣力が身につく潜在意識と仲良くなる方法"
+        },
+        {
+          "t": "35:38",
+          "title": "引き寄せの階段3段目 願いが叶うすごい願望実現法"
+        },
+        {
+          "t": "49:31",
+          "title": "引き寄せの階段0段目 自分の本質を変えて人生を好転させる方法"
+        },
+        {
+          "t": "58:53",
+          "title": "おわりに"
+        }
+      ],
+      "videos": [
+        {
+          "format": "long",
+          "variant": "kaibou",
+          "video_id": "mVoo9YPC2Qs",
+          "url": "https://youtu.be/mVoo9YPC2Qs",
+          "privacy": "public",
+          "publish_at": "2026-12-31T18:20:00+09:00",
+          "uploaded_at": "2026-12-31T08:35:43.709008+00:00"
+        }
+      ],
+      "excerpt": null,
+      "article_category": null,
+      "article_tags": null,
+      "article_format": null,
+      "reading_time": null,
+      "article": null,
+      "sources": null,
+      "article_ruleset": null,
+      "article_has_source": false,
+      "article_review_status": null,
+      "article_reviewed_at": null,
+      "goods": [],
+      "indexable": false,
+      "has_raw": true,
+      "raw_type": "audible",
+      "updated_at": null
+    },
+    {
       "asin": "B09RLZMK3H",
       "slug": "b09rlzmk3h",
       "title_book": "思いどおりにぜんぶ叶えてくれる潜在意識の魔法",
-      "title_video": "思いどおりにぜんぶ叶えてくれる潜在意識の魔法",
-      "author": null,
+      "title_video": "思いどおりにぜんぶ叶えてくれる潜在意識の魔法｜スピリチュアルakiko｜頑張りすぎて疲れた人へ。心の思い込みをゆるめるや",
+      "author": "本要約",
       "publisher": null,
       "genre": "衛生・健康",
       "amazon_url": "https://www.amazon.co.jp/dp/B09G2BM14Q?tag=otona_radio-22&linkCode=ll1",
@@ -24821,9 +27048,52 @@
       "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/B09G2BM14Q.jpg",
       "rakuten_url": null,
       "cover_scan": "/covers/B09RLZMK3H.jpg",
-      "summary_md": null,
-      "chapters": [],
-      "videos": [],
+      "summary_md": "▼『思いどおりにぜんぶ叶えてくれる潜在意識の魔法』スピリチュアルakiko 著（KADOKAWA）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/B09G2BM14Q?tag=otona_radio-22&linkCode=ll1\n🎧 Audible（聴く読書）の無料体験: https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n📖 Kindle+（読み放題）の無料体験: https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=otona_radio-22\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。体験の対象の本は時期によって変わります。\n\n帰らない夫を待ちながら、パートを掛け持ちして、子ども二人を育てる。仕送りはなく、借金もある。目に見えることしか信じなかった著者が「潜在意識の書き換え」に出会ったのは、そんな時期でした。光の色を思い浮かべて悩みを書き換えるやり方、人と比べてしまう時や、つい頑張りすぎる時の考え方、お金の「ない」から「ある」へ目を向ける話まで、本の流れに沿って紹介します。全部を信じようとしなくても、気になったものを一つ試すだけで大丈夫。力を抜いて、ゆっくり聞ける動画です。\n\n目次\n0:00 著者と本の紹介\n6:49 はじめに：あなたの人生はすべて思い通りになる\n15:39 潜在意識はどんな夢でも叶えてくれる\n34:27 潜在意識にある11の共通ブロック\n46:24 潜在意識の書き換え方 実践編\n54:53 潜在意識フル活用で起こるお金のミラクル\n1:07:14 宇宙の真理はリラックス\n1:16:06 終わりに ＆ 巻末スペシャル：潜在意識フル活用のミラクル事例集\n\n本の内容を、私たちの言葉で紹介した動画です。著者の体験と考えにもとづく話で、医療や心の治療に代わるものではないため、体や心の不調が続く時は、医療機関や専門の窓口にご相談ください。お金の借り入れや仕事の選択は、ご自身の状況に合わせて判断してください。\n\n▶ 体と眠りを整える本: https://www.amazon.co.jp/shop/sugiyam/list/RO9UXPEOCPL4?tag=otona_radio-22\n\nこの動画はAIで制作しております。\n人名や地名の読み方や表記に誤りが含まれる場合があります。あらかじめご了承ください。",
+      "chapters": [
+        {
+          "t": "0:00",
+          "title": "著者と本の紹介"
+        },
+        {
+          "t": "6:49",
+          "title": "はじめに：あなたの人生はすべて思い通りになる"
+        },
+        {
+          "t": "15:39",
+          "title": "潜在意識はどんな夢でも叶えてくれる"
+        },
+        {
+          "t": "34:27",
+          "title": "潜在意識にある11の共通ブロック"
+        },
+        {
+          "t": "46:24",
+          "title": "潜在意識の書き換え方 実践編"
+        },
+        {
+          "t": "54:53",
+          "title": "潜在意識フル活用で起こるお金のミラクル"
+        },
+        {
+          "t": "1:07:14",
+          "title": "宇宙の真理はリラックス"
+        },
+        {
+          "t": "1:16:06",
+          "title": "終わりに ＆ 巻末スペシャル：潜在意識フル活用のミラクル事例集"
+        }
+      ],
+      "videos": [
+        {
+          "format": "long",
+          "variant": "kaibou",
+          "video_id": "xk7PQ43oLw0",
+          "url": "https://youtu.be/xk7PQ43oLw0",
+          "privacy": "public",
+          "publish_at": "2026-12-31T18:34:00+09:00",
+          "uploaded_at": "2026-12-31T08:39:40.002828+00:00"
+        }
+      ],
       "excerpt": null,
       "article_category": null,
       "article_tags": null,
@@ -25069,7 +27339,7 @@
           "variant": "kaibou",
           "video_id": "C35Q0fwnbjU",
           "url": "https://youtu.be/C35Q0fwnbjU",
-          "privacy": "private",
+          "privacy": "public",
           "publish_at": "2026-12-31T01:34:00+09:00",
           "uploaded_at": "2026-12-30T16:09:44.250509+00:00"
         }
@@ -25496,6 +27766,85 @@
       "has_raw": false,
       "raw_type": null,
       "updated_at": "2026-06-24T07:13:16.508341+00:00"
+    },
+    {
+      "asin": "B09YTZRNLY",
+      "slug": "b09ytzrnly",
+      "title_book": "月10万円で より豊かに暮らす ミニマリスト生活",
+      "title_video": "月10万円で より豊かに暮らす ミニマリスト生活｜ミニマリスト Takeru｜物とお金の不安を減らしたい人へ。手放し方と",
+      "author": "本要約",
+      "publisher": null,
+      "genre": null,
+      "amazon_url": "https://www.amazon.co.jp/dp/4295404101?tag=otona_radio-22&linkCode=ll1",
+      "shelf_name": "本のまとめ棚",
+      "shelf_url": "https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22",
+      "shelf_items": [],
+      "action_plans": [],
+      "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/4295404101.jpg",
+      "rakuten_url": null,
+      "cover_scan": "/covers/B09YTZRNLY.jpg",
+      "summary_md": "▼『月10万円で より豊かに暮らす ミニマリスト生活』ミニマリスト Takeru 著（クロスメディア・パブリッシング）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/4295404101?tag=otona_radio-22&linkCode=ll1\n🎧 Audible（聴く読書）の無料体験: https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n📖 Kindle+（読み放題）の無料体験: https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=otona_radio-22\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。体験の対象の本は時期によって変わります。\n\n病気で1年間働けず、仕事も、一緒に暮らしていた相手も失い、貯金はゼロになりかけました。生活保護を申請する一歩手前だった著者は、一冊の本をきっかけに、およそ3年で3000個を超える物を手放していきます。暮らしにかかるお金は、それまでの半分の月10万円になりました。残す物の選び方、心の疲れをためない習慣、人づき合いの見直し、そしてお金と仕事の考え方まで。部屋の片づけから始まり、夢に向かって歩き直すまでの話を、章の順にたどります。ゆっくり聞ける動画です。\n\n目次\n0:00 著者と本の紹介\n3:49 どん底で見つけたミニマリズム\n9:50 物を減らして人生をリセットする\n23:43 自分らしく生きるための片付け術\n34:07 ストレスを減らし心を整える暮らし\n42:10 人間関係の断捨離と奇跡のご縁\n49:16 お金の不安をなくし好きを仕事にする\n56:58 大好きなことに集中して生きる\n\n本の内容を、私たちの言葉で紹介した動画です。病気や心の不調の話は著者個人の体験ですので、つらいときは医療機関や公的な相談窓口にご相談ください。貯金・借金・働き方については、ご自身の状況に合わせてご判断ください。\n\n▶ 本のまとめ棚: https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22\n\nこの動画はAIで制作しております。\n人名や地名の読み方や表記に誤りが含まれる場合があります。あらかじめご了承ください。",
+      "chapters": [
+        {
+          "t": "0:00",
+          "title": "著者と本の紹介"
+        },
+        {
+          "t": "3:49",
+          "title": "どん底で見つけたミニマリズム"
+        },
+        {
+          "t": "9:50",
+          "title": "物を減らして人生をリセットする"
+        },
+        {
+          "t": "23:43",
+          "title": "自分らしく生きるための片付け術"
+        },
+        {
+          "t": "34:07",
+          "title": "ストレスを減らし心を整える暮らし"
+        },
+        {
+          "t": "42:10",
+          "title": "人間関係の断捨離と奇跡のご縁"
+        },
+        {
+          "t": "49:16",
+          "title": "お金の不安をなくし好きを仕事にする"
+        },
+        {
+          "t": "56:58",
+          "title": "大好きなことに集中して生きる"
+        }
+      ],
+      "videos": [
+        {
+          "format": "long",
+          "variant": "kaibou",
+          "video_id": "YT6R-LmuggU",
+          "url": "https://youtu.be/YT6R-LmuggU",
+          "privacy": "public",
+          "publish_at": "2027-01-01T01:26:00+09:00",
+          "uploaded_at": "2026-12-31T16:13:19.937958+00:00"
+        }
+      ],
+      "excerpt": null,
+      "article_category": null,
+      "article_tags": null,
+      "article_format": null,
+      "reading_time": null,
+      "article": null,
+      "sources": null,
+      "article_ruleset": null,
+      "article_has_source": false,
+      "article_review_status": null,
+      "article_reviewed_at": null,
+      "goods": [],
+      "indexable": false,
+      "has_raw": false,
+      "raw_type": null,
+      "updated_at": null
     },
     {
       "asin": "B09YV475ZS",
@@ -26006,9 +28355,350 @@
           "variant": "kaibou",
           "video_id": "HhKoI-rWZHg",
           "url": "https://youtu.be/HhKoI-rWZHg",
-          "privacy": "private",
+          "privacy": "public",
           "publish_at": "2026-12-31T09:00:00+09:00",
           "uploaded_at": "2026-12-30T08:36:28.418443+00:00"
+        }
+      ],
+      "excerpt": null,
+      "article_category": null,
+      "article_tags": null,
+      "article_format": null,
+      "reading_time": null,
+      "article": null,
+      "sources": null,
+      "article_ruleset": null,
+      "article_has_source": false,
+      "article_review_status": null,
+      "article_reviewed_at": null,
+      "goods": [],
+      "indexable": false,
+      "has_raw": false,
+      "raw_type": null,
+      "updated_at": null
+    },
+    {
+      "asin": "B0B93M84VB",
+      "slug": "b0b93m84vb",
+      "title_book": "嫌われた監督 落合博満は中日をどう変えたのか",
+      "title_video": "嫌われた監督｜鈴木忠平｜人にどう思われるかが気になる方へ。落合博満と過ごした人たちの八年から、一人で立つ仕事の姿が見えて",
+      "author": "本要約",
+      "publisher": null,
+      "genre": null,
+      "amazon_url": "https://www.amazon.co.jp/dp/B0DHV3WQJW?tag=otona_radio-22&linkCode=ll1",
+      "shelf_name": "本のまとめ棚",
+      "shelf_url": "https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22",
+      "shelf_items": [],
+      "action_plans": [],
+      "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/B0DHV3WQJW.jpg",
+      "rakuten_url": null,
+      "cover_scan": "/covers/B0B93M84VB.jpg",
+      "summary_md": "▼『嫌われた監督 落合博満は中日をどう変えたのか』鈴木忠平 著（文藝春秋）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/B0DHV3WQJW?tag=otona_radio-22&linkCode=ll1\n🎧 Audible（聴く読書）の無料体験: https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n📖 Kindle+（読み放題）の無料体験: https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=otona_radio-22\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。体験の対象の本は時期によって変わります。\n\n書いた原稿が、無言でゴミ箱に捨てられる。そんな新人時代を過ごした記者が、中日の監督・落合博満を八年間追いかけました。突然、開幕投手を告げられた川崎憲次郎。完全試合を目前にした山井大輔の交代。守り慣れた場所から移された荒木雅博。そばにいた人たちの目を通して、多くを語らない監督の言葉と決断をたどります。周りの目が気になる方、仕事で一人で決める場面がある方に。野球に詳しくなくても、ゆっくり聞ける動画です。\n\n目次\n0:00 著者と本の紹介\n4:01 プロローグ　始まりの朝\n8:19 川崎憲次郎　スポットライト\n22:15 森野将彦　奪うか、奪われるか\n29:25 福留孝介　二つの涙\n35:08 宇野勝　ロマンか勝利か\n41:04 岡本真也　味方なき決断\n53:03 中田宗男 時代の逆風\n1:07:26 吉見一起 エースの条件\n1:15:46 和田一浩 逃げ場のない地獄\n1:24:02 小林正人 2というカード\n1:30:56 井手峻 グラウンド外の戦い\n1:38:29 トニ・ブランコ 真の渇望\n1:42:30 荒木雅博 内面に生まれたもの\n1:51:24 エピローグ 清冽な青\n1:54:02 後書き\n\n本の内容を、私たちの言葉で紹介した動画です。\n\n▶ 本のまとめ棚: https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22\n\nこの動画はAIで制作しております。\n人名や地名の読み方や表記に誤りが含まれる場合があります。あらかじめご了承ください。",
+      "chapters": [
+        {
+          "t": "0:00",
+          "title": "著者と本の紹介"
+        },
+        {
+          "t": "4:01",
+          "title": "プロローグ　始まりの朝"
+        },
+        {
+          "t": "8:19",
+          "title": "川崎憲次郎　スポットライト"
+        },
+        {
+          "t": "22:15",
+          "title": "森野将彦　奪うか、奪われるか"
+        },
+        {
+          "t": "29:25",
+          "title": "福留孝介　二つの涙"
+        },
+        {
+          "t": "35:08",
+          "title": "宇野勝　ロマンか勝利か"
+        },
+        {
+          "t": "41:04",
+          "title": "岡本真也　味方なき決断"
+        },
+        {
+          "t": "53:03",
+          "title": "中田宗男 時代の逆風"
+        },
+        {
+          "t": "1:07:26",
+          "title": "吉見一起 エースの条件"
+        },
+        {
+          "t": "1:15:46",
+          "title": "和田一浩 逃げ場のない地獄"
+        },
+        {
+          "t": "1:24:02",
+          "title": "小林正人 2というカード"
+        },
+        {
+          "t": "1:30:56",
+          "title": "井手峻 グラウンド外の戦い"
+        },
+        {
+          "t": "1:38:29",
+          "title": "トニ・ブランコ 真の渇望"
+        },
+        {
+          "t": "1:42:30",
+          "title": "荒木雅博 内面に生まれたもの"
+        },
+        {
+          "t": "1:51:24",
+          "title": "エピローグ 清冽な青"
+        },
+        {
+          "t": "1:54:02",
+          "title": "後書き"
+        }
+      ],
+      "videos": [
+        {
+          "format": "long",
+          "variant": "kaibou",
+          "video_id": "JF_13DQX4bg",
+          "url": "https://youtu.be/JF_13DQX4bg",
+          "privacy": "public",
+          "publish_at": "2026-12-31T09:32:00+09:00",
+          "uploaded_at": "2026-12-31T00:22:21.801483+00:00"
+        }
+      ],
+      "excerpt": null,
+      "article_category": null,
+      "article_tags": null,
+      "article_format": null,
+      "reading_time": null,
+      "article": null,
+      "sources": null,
+      "article_ruleset": null,
+      "article_has_source": false,
+      "article_review_status": null,
+      "article_reviewed_at": null,
+      "goods": [],
+      "indexable": false,
+      "has_raw": false,
+      "raw_type": null,
+      "updated_at": null
+    },
+    {
+      "asin": "B0BDQV5969",
+      "slug": "b0bdqv5969",
+      "title_book": "アシュタール 宇宙の真実 77のディスクロージャー",
+      "title_video": "アシュタール 宇宙の真実 77のディスクロージャー｜ミナミAアシュタール｜宇宙や生き方の不思議が気になる方へ、対談で語ら",
+      "author": "本要約",
+      "publisher": null,
+      "genre": "宗教・スピリチュアル",
+      "amazon_url": "https://www.amazon.co.jp/dp/B0BDQV5969?tag=otona_radio-22&linkCode=ll1",
+      "shelf_name": "見える世界が変わる本",
+      "shelf_url": "https://www.amazon.co.jp/shop/sugiyam/list/1WMMX2QYGYE0T?tag=otona_radio-22",
+      "shelf_items": [],
+      "action_plans": [],
+      "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/B0BDQV5969.jpg",
+      "rakuten_url": null,
+      "cover_scan": "/covers/B0BDQV5969.jpg",
+      "summary_md": "▼『アシュタール 宇宙の真実 77のディスクロージャー』ミナミAアシュタール 著（破常識屋出版）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/B0BDQV5969?tag=otona_radio-22&linkCode=ll1\n🎧 Audible（聴く読書）の無料体験: https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n📖 Kindle+（読み放題）の無料体験: https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=otona_radio-22\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。体験の対象の本は時期によって変わります。\n\n宇宙人に何でも聞いていいと言われたら、あなたなら何を尋ねるでしょうか。俳優の経験を持つあつしさんが地球人の代表となり、宇宙存在アシュタールに七十七の問いを向けた対談の本です。宇宙の始まり、時間とパラレルワールド、夢や閃きの正体、お金との付き合い方、そしてご機嫌に生きること。著者たちがアシュタールの言葉として伝える話を、順にたどります。信じるかどうかを先に決めなくてもかまいません。そういう話として耳を傾けながら、ゆっくり聞ける動画です。\n\n目次\n0:00 著者と本の紹介\n3:51 アシュタールとの対話と宇宙の始まり\n12:07 思考エネルギーと地球という個性\n17:30 太陽は熱くなく、宇宙には空間がない\n28:49 時間とパラレルワールドの仕組み\n39:33 テレパシー、予言、そしてアカシックレコード\n45:55 過去生はない、すべてはワンネスと循環\n52:37 フリーエネルギーと量子力学、ホログラムの現実\n55:54 身体は音のハーモニー、クローンと再生\n1:01:04 死の正体と、なぜ病気になるのか\n1:07:51 風邪と新型コロナウイルス、そして進化論の真実\n1:11:12 遺伝子操作と爬虫類族の宇宙人、ムーンショットとヤップ遺伝子\n1:15:50 異次元の存在、幽霊、憑依、そして温暖化\n1:19:14 地球の形と宇宙の姿――空洞説とフラットアースをめぐって\n1:24:04 眠りと夢の正体――エネルギーの補給と「コーヒーショップ」での情報交換\n1:35:41 閃きはどこから来るのか――エネルギー場へのオーダーと右脳・左脳のバトンタッチ\n1:40:59 あなたは「波動使い」――物質との会話と「過程を楽しむ」世界\n1:48:37 お金の本当の仕組み――「射程圏」を広げる思考と一番を選ぶコツ\n1:56:53 隠された支配の構図――爬虫類族による思考のコントロールと三つの矛盾\n2:02:25 自由と波動領域の棲み分け――「被害者と加害者」そして病気の本当の原因\n2:08:31 無意識を意識に変える――日常への疑問、感情の力、そして支配の逆手を取る方法\n2:13:47 ご機嫌に生きるシンプルな宇宙――時間のコントロール、エネルギーバンパイアへの対処、そして望む世界へ\n\n本の内容を、私たちの言葉で紹介した動画です。病気や薬、手術、ワクチン、心の不調についての話は著者たちの考えで、医学的な助言ではありませんので、治療や服薬を自分だけで変えたりやめたりせず、医師などの専門の窓口にご相談ください。お金や保険、災害への備えについても、公的な情報を確かめたうえでご自身で判断してください。\n\n▶ 見える世界が変わる本: https://www.amazon.co.jp/shop/sugiyam/list/1WMMX2QYGYE0T?tag=otona_radio-22\n\nこの動画はAIで制作しております。\n人名や地名の読み方や表記に誤りが含まれる場合があります。あらかじめご了承ください。",
+      "chapters": [
+        {
+          "t": "0:00",
+          "title": "著者と本の紹介"
+        },
+        {
+          "t": "3:51",
+          "title": "アシュタールとの対話と宇宙の始まり"
+        },
+        {
+          "t": "12:07",
+          "title": "思考エネルギーと地球という個性"
+        },
+        {
+          "t": "17:30",
+          "title": "太陽は熱くなく、宇宙には空間がない"
+        },
+        {
+          "t": "28:49",
+          "title": "時間とパラレルワールドの仕組み"
+        },
+        {
+          "t": "39:33",
+          "title": "テレパシー、予言、そしてアカシックレコード"
+        },
+        {
+          "t": "45:55",
+          "title": "過去生はない、すべてはワンネスと循環"
+        },
+        {
+          "t": "52:37",
+          "title": "フリーエネルギーと量子力学、ホログラムの現実"
+        },
+        {
+          "t": "55:54",
+          "title": "身体は音のハーモニー、クローンと再生"
+        },
+        {
+          "t": "1:01:04",
+          "title": "死の正体と、なぜ病気になるのか"
+        },
+        {
+          "t": "1:07:51",
+          "title": "風邪と新型コロナウイルス、そして進化論の真実"
+        },
+        {
+          "t": "1:11:12",
+          "title": "遺伝子操作と爬虫類族の宇宙人、ムーンショットとヤップ遺伝子"
+        },
+        {
+          "t": "1:15:50",
+          "title": "異次元の存在、幽霊、憑依、そして温暖化"
+        },
+        {
+          "t": "1:19:14",
+          "title": "地球の形と宇宙の姿――空洞説とフラットアースをめぐって"
+        },
+        {
+          "t": "1:24:04",
+          "title": "眠りと夢の正体――エネルギーの補給と「コーヒーショップ」での情報交換"
+        },
+        {
+          "t": "1:35:41",
+          "title": "閃きはどこから来るのか――エネルギー場へのオーダーと右脳・左脳のバトンタッチ"
+        },
+        {
+          "t": "1:40:59",
+          "title": "あなたは「波動使い」――物質との会話と「過程を楽しむ」世界"
+        },
+        {
+          "t": "1:48:37",
+          "title": "お金の本当の仕組み――「射程圏」を広げる思考と一番を選ぶコツ"
+        },
+        {
+          "t": "1:56:53",
+          "title": "隠された支配の構図――爬虫類族による思考のコントロールと三つの矛盾"
+        },
+        {
+          "t": "2:02:25",
+          "title": "自由と波動領域の棲み分け――「被害者と加害者」そして病気の本当の原因"
+        },
+        {
+          "t": "2:08:31",
+          "title": "無意識を意識に変える――日常への疑問、感情の力、そして支配の逆手を取る方法"
+        },
+        {
+          "t": "2:13:47",
+          "title": "ご機嫌に生きるシンプルな宇宙――時間のコントロール、エネルギーバンパイアへの対処、そして望む世界へ"
+        }
+      ],
+      "videos": [
+        {
+          "format": "long",
+          "variant": "kaibou",
+          "video_id": "oVdwkZcfiHk",
+          "url": "https://youtu.be/oVdwkZcfiHk",
+          "privacy": "public",
+          "publish_at": "2026-12-31T21:04:00+09:00",
+          "uploaded_at": "2026-12-31T11:54:30.439536+00:00"
+        }
+      ],
+      "excerpt": null,
+      "article_category": null,
+      "article_tags": null,
+      "article_format": null,
+      "reading_time": null,
+      "article": null,
+      "sources": null,
+      "article_ruleset": null,
+      "article_has_source": true,
+      "article_review_status": null,
+      "article_reviewed_at": null,
+      "goods": [],
+      "indexable": false,
+      "has_raw": true,
+      "raw_type": "ocr",
+      "updated_at": null
+    },
+    {
+      "asin": "B0BJ36C2X7",
+      "slug": "b0bj36c2x7",
+      "title_book": "Never Finished",
+      "title_video": "NEVER FINISHED｜デイビッド・ゴギンズ｜何度もつまずき、もう一度試したい人へ。信じる力のため方が分かります",
+      "author": "本要約",
+      "publisher": null,
+      "genre": null,
+      "amazon_url": "https://www.amazon.co.jp/dp/1544534086?tag=otona_radio-22&linkCode=ll1",
+      "shelf_name": "本のまとめ棚",
+      "shelf_url": "https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22",
+      "shelf_items": [],
+      "action_plans": [],
+      "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/1544534086.jpg",
+      "rakuten_url": null,
+      "cover_scan": "/covers/B0BJ36C2X7.jpg",
+      "summary_md": "▼『NEVER FINISHED Unshackle Your Mind and Win the War Within』David Goggins 著（Lioncrest Publishing）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/1544534086?tag=otona_radio-22&linkCode=ll1\n🎧 Audible（聴く読書）の無料体験: https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n📖 Kindle+（読み放題）の無料体験: https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=otona_radio-22\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。体験の対象の本は時期によって変わります。\n\n肺に水がたまり、240マイルのレースを途中で離れたデイビッド・ゴギンズ。公式の記録は、途中棄権です。けれど退院の翌朝、午前3時。頭の中で「まだ終わっていない」という声が響き、残り約40マイルを走りに戻りました。暴力のあった子ども時代、体重135キロからの出直し、何度もの手術。失敗を「何回目かの挑戦」と数え直してきた著者の歩みから、信じる力のため方や、苦しい時の心の整え方を紹介します。もう一度やってみたい事がある方に、ゆっくり聞ける動画です。\n\n目次\n0:00 著者と本の紹介\n3:45 自己啓発書ではない、脳のブートキャンプ\n14:12 最小限の可能性を最大化する\n27:38 メリー・ファッキング・クリスマス\n38:10 心の実験室\n54:47 野生の復活\n1:08:04 規律の弟子\n1:17:30 The Art of Getting Hit in the Mouth（顔面を殴られる技術）\n1:33:49 エボリューション6　小さな心と弱い人々が大きな夢を殺す\n1:38:09 The Reckoning（報い／審判）\n1:59:42 Play Until the Whistle（笛が鳴るまでプレーする）\n2:13:13 Wringing Out the Soul（魂を絞り出す）\n\n本の内容を、私たちの言葉で紹介した動画です。虐待や自殺に触れる場面があり、つらい時は無理に聞かず、専門の窓口に相談してください。けがや持病をおした運動は著者個人の体験ですので、まねをせず、体の事は医師に相談してください。\n\n▶ 本のまとめ棚: https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22\n\nこの動画はAIで制作しております。\n人名や地名の読み方や表記に誤りが含まれる場合があります。あらかじめご了承ください。",
+      "chapters": [
+        {
+          "t": "0:00",
+          "title": "著者と本の紹介"
+        },
+        {
+          "t": "3:45",
+          "title": "自己啓発書ではない、脳のブートキャンプ"
+        },
+        {
+          "t": "14:12",
+          "title": "最小限の可能性を最大化する"
+        },
+        {
+          "t": "27:38",
+          "title": "メリー・ファッキング・クリスマス"
+        },
+        {
+          "t": "38:10",
+          "title": "心の実験室"
+        },
+        {
+          "t": "54:47",
+          "title": "野生の復活"
+        },
+        {
+          "t": "1:08:04",
+          "title": "規律の弟子"
+        },
+        {
+          "t": "1:17:30",
+          "title": "The Art of Getting Hit in the Mouth（顔面を殴られる技術）"
+        },
+        {
+          "t": "1:33:49",
+          "title": "エボリューション6　小さな心と弱い人々が大きな夢を殺す"
+        },
+        {
+          "t": "1:38:09",
+          "title": "The Reckoning（報い／審判）"
+        },
+        {
+          "t": "1:59:42",
+          "title": "Play Until the Whistle（笛が鳴るまでプレーする）"
+        },
+        {
+          "t": "2:13:13",
+          "title": "Wringing Out the Soul（魂を絞り出す）"
+        }
+      ],
+      "videos": [
+        {
+          "format": "long",
+          "variant": "kaibou",
+          "video_id": "xbMLArcAlU4",
+          "url": "https://youtu.be/xbMLArcAlU4",
+          "privacy": "public",
+          "publish_at": "2026-12-31T09:39:00+09:00",
+          "uploaded_at": "2026-12-31T00:29:39.824259+00:00"
         }
       ],
       "excerpt": null,
@@ -26576,6 +29266,85 @@
       "updated_at": null
     },
     {
+      "asin": "B0BPMDNN6S",
+      "slug": "b0bpmdnn6s",
+      "title_book": "現象が一変する「量子力学的」パラレルワールドの法則",
+      "title_video": "現象が一変する「量子力学的」パラレルワールドの法則｜村松大輔｜頑張っているのに報われないと感じる人へ。ものの見方を変える",
+      "author": "本要約",
+      "publisher": null,
+      "genre": null,
+      "amazon_url": "https://www.amazon.co.jp/dp/4763140078?tag=otona_radio-22&linkCode=ll1",
+      "shelf_name": "本のまとめ棚",
+      "shelf_url": "https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22",
+      "shelf_items": [],
+      "action_plans": [],
+      "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/4763140078.jpg",
+      "rakuten_url": null,
+      "cover_scan": "/covers/B0BPMDNN6S.jpg",
+      "summary_md": "▼『現象が一変する「量子力学的」パラレルワールドの法則』村松大輔 著（サンマーク出版）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/4763140078?tag=otona_radio-22&linkCode=ll1\n🎧 Audible（聴く読書）の無料体験: https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n📖 Kindle+（読み放題）の無料体験: https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=otona_radio-22\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。体験の対象の本は時期によって変わります。\n\n長いあいだ疎ましく思っていた母。ところが、妻の出産に立ち会ったとき、命がけで産む姿に母が重なり、思いは「ただただありがたい」に変わりました。著者の村松大輔さんは、うまくいかない日々とうつ病を経て、量子力学から着想を得た生き方を伝えるようになった人です。この動画では、「せいで」を「おかげで」に変えること、怒った自分を労うこと、「ありがとう」の見つけ方などを、体験談とともに紹介します。科学の答えとしてではなく、著者の受け止め方として、ゆっくり聞ける動画です。\n\n目次\n0:00 著者と本の紹介\n7:24 プロローグ\n10:13 量子力学の不思議　なぜ現象が一変するのか\n20:06 パラレルワールドは、行き来できる\n33:26 パラレルワールドで何が変わるのか？\n47:22 パラレルワールドの深淵\n57:52 パラレルワールドを飛び移る方法\n1:06:55 エピローグ　起きる出来事には意味がある\n\n本の内容を、私たちの言葉で紹介した動画です。病気や心の不調が良くなった話は個人の体験談で、治療に代わるものではありません。体や心がつらいときは、医療機関や専門の相談窓口に相談してください。\n\n▶ 本のまとめ棚: https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22\n\nこの動画はAIで制作しております。\n人名や地名の読み方や表記に誤りが含まれる場合があります。あらかじめご了承ください。",
+      "chapters": [
+        {
+          "t": "0:00",
+          "title": "著者と本の紹介"
+        },
+        {
+          "t": "7:24",
+          "title": "プロローグ"
+        },
+        {
+          "t": "10:13",
+          "title": "量子力学の不思議　なぜ現象が一変するのか"
+        },
+        {
+          "t": "20:06",
+          "title": "パラレルワールドは、行き来できる"
+        },
+        {
+          "t": "33:26",
+          "title": "パラレルワールドで何が変わるのか？"
+        },
+        {
+          "t": "47:22",
+          "title": "パラレルワールドの深淵"
+        },
+        {
+          "t": "57:52",
+          "title": "パラレルワールドを飛び移る方法"
+        },
+        {
+          "t": "1:06:55",
+          "title": "エピローグ　起きる出来事には意味がある"
+        }
+      ],
+      "videos": [
+        {
+          "format": "long",
+          "variant": "kaibou",
+          "video_id": "4KjDXIUR0d8",
+          "url": "https://youtu.be/4KjDXIUR0d8",
+          "privacy": "public",
+          "publish_at": "2026-12-31T21:12:00+09:00",
+          "uploaded_at": "2026-12-31T12:02:42.551139+00:00"
+        }
+      ],
+      "excerpt": null,
+      "article_category": null,
+      "article_tags": null,
+      "article_format": null,
+      "reading_time": null,
+      "article": null,
+      "sources": null,
+      "article_ruleset": null,
+      "article_has_source": false,
+      "article_review_status": null,
+      "article_reviewed_at": null,
+      "goods": [],
+      "indexable": false,
+      "has_raw": false,
+      "raw_type": null,
+      "updated_at": null
+    },
+    {
       "asin": "B0BPS84ZP3",
       "slug": "cho-inflation-jidai-okane",
       "title_book": "超インフレ時代の「お金の守り方」 円安ドル高はここまで進む",
@@ -26792,6 +29561,89 @@
       "indexable_withheld": "substance_floor: 具体数値0<6, 検証できる主張0<3"
     },
     {
+      "asin": "B0BQZ3XF1T",
+      "slug": "b0bqz3xf1t",
+      "title_book": "「全自動」であらゆる願いが叶う方法 潜在意識がみるみる書き換わる",
+      "title_video": "「全自動」であらゆる願いが叶う方法｜YOKO｜自分を好きになれず、頑張ることに疲れた人へ。言葉で思い込みをほどく考え方が",
+      "author": "本要約",
+      "publisher": null,
+      "genre": "自己啓発・人間関係・子育て",
+      "amazon_url": "https://www.amazon.co.jp/dp/4046054387?tag=otona_radio-22&linkCode=ll1",
+      "shelf_name": "習慣と人づきあいが変わる本",
+      "shelf_url": "https://www.amazon.co.jp/shop/sugiyam/list/20SHU65Q221H4?tag=otona_radio-22",
+      "shelf_items": [],
+      "action_plans": [],
+      "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/4046054387.jpg",
+      "rakuten_url": null,
+      "cover_scan": "/covers/B0BQZ3XF1T.jpg",
+      "summary_md": "▼『「全自動」であらゆる願いが叶う方法 潜在意識がみるみる書き換わる』YOKO 著（KADOKAWA）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/4046054387?tag=otona_radio-22&linkCode=ll1\n🎧 Audible（聴く読書）の無料体験: https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n📖 Kindle+（読み放題）の無料体験: https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=otona_radio-22\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。体験の対象の本は時期によって変わります。\n\n「ありがとう」「豊かだ」。夫の体調不良が続き、YouTubeも伸び悩んでいた2021年のお正月明け、YOKOさんは運転中も料理中も、この言葉を唱え続けました。十年以上迷ってきた「怠け者代表」のお母さんが見つけたのは、もっと頑張る方法ではなく、言葉で思い込みを書き換えるやり方です。潜在意識を2歳の男の子「SENくん」に見立てた話、願いの言葉の組み立て方、言葉に違和感が出たときの心への寄り添い方まで、本の流れに沿って紹介します。自分を好きになれない日にも、ゆっくり聞ける動画です。\n\n目次\n0:00 著者と本の紹介\n3:39 はじめに 叶えるのではなく、叶ってしまう\n6:58 なぜ「全自動」であらゆる願いが叶うのか\n17:55 自分のことが嫌いでも、ネガティブでも大丈夫\n24:01 たった一言で現実が変わる言葉の力\n45:55 願望実現が加速して止まらなくなる秘訣\n54:53 読むだけで思い込みがほどけていく話\n1:00:32 輝く未来へ向かって、人生イージーモードに\n1:04:17 終わりに 人生って意外と簡単に変えられる\n\n本の内容を、私たちの言葉で紹介した動画です。病気や収入、体重の変化などの話は著者や体験した人の声で、効果を約束するものではありません。体や心の不調は医療機関や専門の窓口に相談し、お金のことはご自身の判断でお決めください。\n\n▶ 習慣と人づきあいが変わる本: https://www.amazon.co.jp/shop/sugiyam/list/20SHU65Q221H4?tag=otona_radio-22\n\nこの動画はAIで制作しております。\n人名や地名の読み方や表記に誤りが含まれる場合があります。あらかじめご了承ください。",
+      "chapters": [
+        {
+          "t": "0:00",
+          "title": "著者と本の紹介"
+        },
+        {
+          "t": "3:39",
+          "title": "はじめに 叶えるのではなく、叶ってしまう"
+        },
+        {
+          "t": "6:58",
+          "title": "なぜ「全自動」であらゆる願いが叶うのか"
+        },
+        {
+          "t": "17:55",
+          "title": "自分のことが嫌いでも、ネガティブでも大丈夫"
+        },
+        {
+          "t": "24:01",
+          "title": "たった一言で現実が変わる言葉の力"
+        },
+        {
+          "t": "45:55",
+          "title": "願望実現が加速して止まらなくなる秘訣"
+        },
+        {
+          "t": "54:53",
+          "title": "読むだけで思い込みがほどけていく話"
+        },
+        {
+          "t": "1:00:32",
+          "title": "輝く未来へ向かって、人生イージーモードに"
+        },
+        {
+          "t": "1:04:17",
+          "title": "終わりに 人生って意外と簡単に変えられる"
+        }
+      ],
+      "videos": [
+        {
+          "format": "long",
+          "variant": "kaibou",
+          "video_id": "-q-RN9v3Wz4",
+          "url": "https://youtu.be/-q-RN9v3Wz4",
+          "privacy": "public",
+          "publish_at": "2026-12-31T18:53:00+09:00",
+          "uploaded_at": "2026-12-31T08:43:40.397552+00:00"
+        }
+      ],
+      "excerpt": null,
+      "article_category": null,
+      "article_tags": null,
+      "article_format": null,
+      "reading_time": null,
+      "article": null,
+      "sources": null,
+      "article_ruleset": null,
+      "article_has_source": true,
+      "article_review_status": null,
+      "article_reviewed_at": null,
+      "goods": [],
+      "indexable": false,
+      "has_raw": true,
+      "raw_type": "audible",
+      "updated_at": null
+    },
+    {
       "asin": "B0BSFDY89N",
       "slug": "b0bsfdy89n",
       "title_book": "定年英語 英語が話せなかったサラリーマンがなぜ定年後に同時通訳者になれたのか",
@@ -26825,6 +29677,172 @@
       "indexable": false,
       "has_raw": true,
       "raw_type": "ocr",
+      "updated_at": null
+    },
+    {
+      "asin": "B0BTHRPGLS",
+      "slug": "b0bthrpgls",
+      "title_book": "新しい地球の歩き方 自分史上､最高の自分に出会う旅",
+      "title_video": "新しい地球の歩き方｜並木良和｜嫌な気持ちを、ついのみ込んでしまう人へ。認めて手放し、自分の心地よさで選んでいく道すじが分",
+      "author": "本要約",
+      "publisher": null,
+      "genre": null,
+      "amazon_url": "https://www.amazon.co.jp/dp/4866802081?tag=otona_radio-22&linkCode=ll1",
+      "shelf_name": "本のまとめ棚",
+      "shelf_url": "https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22",
+      "shelf_items": [],
+      "action_plans": [],
+      "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/4866802081.jpg",
+      "rakuten_url": null,
+      "cover_scan": "/covers/B0BTHRPGLS.jpg",
+      "summary_md": "▼『新しい地球の歩き方 自分史上、最高の自分に出会う旅』並木良和 著（フォレスト出版）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/4866802081?tag=otona_radio-22&linkCode=ll1\n🎧 Audible（聴く読書）の無料体験: https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n📖 Kindle+（読み放題）の無料体験: https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=otona_radio-22\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。体験の対象の本は時期によって変わります。\n\nネガティブなことを、言ってはいけないのでしょうか。そう感じて、言葉をのみ込んだことはありませんか。スピリチュアル・カウンセラーの並木良和さんが案内するのは、遠い国ではなく、これからの自分の生き方です。不安や罪悪感を責めずに認めて手放す方法、迷ったときの選び方、疲れる人付き合いとの距離の取り方を、たこ焼き屋さんやフラメンコ教室などの身近なたとえとともにたどります。目に見えない世界の話が初めての方にも、ゆっくり聞ける動画です。\n\n目次\n0:00 著者と本の紹介\n4:53 はじめに 新しい地球の新たなルールを理解し、自分史上、最高の人生を生きる\n12:52 When（ホエン） 目覚めて生きることを選択した人に、テスト期間が始まる\n32:21 What（ワット） 宇宙からのテスト対策は、自分と向き合う\n49:39 Be（ビー） 洞察力を磨いてニュートラルになる\n56:21 Do（ドゥ） 喜びから選択し、直感で行動する\n1:16:19 統合ワークでネガティブな周波数を手放す\n1:29:24 リレーションシップ 新しい地球の流れに上手に乗るために、人間関係を整える\n1:38:02 おわりに 本来の自由で雄大な意識を取り戻し、新しい地球を歩いていく\n\n本の内容を、私たちの言葉で紹介した動画です。病気やワクチン、心の不調、お金、災害、これから起こる出来事についての話は著者の考えであり、事実や効果を保証するものではありません。体や心のことは医療機関や専門の窓口に相談し、お金や暮らしの大切な選択は、公的な情報も確かめたうえでご自身で判断してください。\n\n▶ 本のまとめ棚: https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22\n\nこの動画はAIで制作しております。\n人名や地名の読み方や表記に誤りが含まれる場合があります。あらかじめご了承ください。",
+      "chapters": [
+        {
+          "t": "0:00",
+          "title": "著者と本の紹介"
+        },
+        {
+          "t": "4:53",
+          "title": "はじめに 新しい地球の新たなルールを理解し、自分史上、最高の人生を生きる"
+        },
+        {
+          "t": "12:52",
+          "title": "When（ホエン） 目覚めて生きることを選択した人に、テスト期間が始まる"
+        },
+        {
+          "t": "32:21",
+          "title": "What（ワット） 宇宙からのテスト対策は、自分と向き合う"
+        },
+        {
+          "t": "49:39",
+          "title": "Be（ビー） 洞察力を磨いてニュートラルになる"
+        },
+        {
+          "t": "56:21",
+          "title": "Do（ドゥ） 喜びから選択し、直感で行動する"
+        },
+        {
+          "t": "1:16:19",
+          "title": "統合ワークでネガティブな周波数を手放す"
+        },
+        {
+          "t": "1:29:24",
+          "title": "リレーションシップ 新しい地球の流れに上手に乗るために、人間関係を整える"
+        },
+        {
+          "t": "1:38:02",
+          "title": "おわりに 本来の自由で雄大な意識を取り戻し、新しい地球を歩いていく"
+        }
+      ],
+      "videos": [
+        {
+          "format": "long",
+          "variant": "kaibou",
+          "video_id": "5PgKNZqRdWk",
+          "url": "https://youtu.be/5PgKNZqRdWk",
+          "privacy": "public",
+          "publish_at": "2027-01-01T02:13:00+09:00",
+          "uploaded_at": "2026-12-31T17:02:40.718086+00:00"
+        }
+      ],
+      "excerpt": null,
+      "article_category": null,
+      "article_tags": null,
+      "article_format": null,
+      "reading_time": null,
+      "article": null,
+      "sources": null,
+      "article_ruleset": null,
+      "article_has_source": false,
+      "article_review_status": null,
+      "article_reviewed_at": null,
+      "goods": [],
+      "indexable": false,
+      "has_raw": false,
+      "raw_type": null,
+      "updated_at": null
+    },
+    {
+      "asin": "B0BTHZRLGC",
+      "slug": "b0bthzrlgc",
+      "title_book": "手ぶらで生きる。見栄と財布を捨てて、自由になる50の方法",
+      "title_video": "手ぶらで生きる。｜ミニマリストしぶ｜物やお金の不安を軽くしたい人へ。見栄を手放し、自分に必要なものを見きわめる考え方が分",
+      "author": "本要約",
+      "publisher": null,
+      "genre": null,
+      "amazon_url": "https://www.amazon.co.jp/dp/4801401600?tag=otona_radio-22&linkCode=ll1",
+      "shelf_name": "本のまとめ棚",
+      "shelf_url": "https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22",
+      "shelf_items": [],
+      "action_plans": [],
+      "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/4801401600.jpg",
+      "rakuten_url": null,
+      "cover_scan": "/covers/B0BTHZRLGC.jpg",
+      "summary_md": "▼『新版 手ぶらで生きる。見栄と財布を捨てて、自由になる50の方法』ミニマリストしぶ 著（サンクチュアリ出版）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/4801401600?tag=otona_radio-22&linkCode=ll1\n🎧 Audible（聴く読書）の無料体験: https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n📖 Kindle+（読み放題）の無料体験: https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=otona_radio-22\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。体験の対象の本は時期によって変わります。\n\n「冷蔵庫なし」。19歳の冬、一人暮らしを夢見ながら、お金に余裕のなかった若者は、そう検索しました。そこで出会ったのが、必要な物だけで生きるミニマリズムです。父の自己破産で暮らしが一変し、大学受験にも失敗した著者は、3年かけて今の形にたどり着きました。月7万円の生活、毎日同じ服、財布を持たない理由、物の買い方と手放し方、人との付き合い方まで。何を減らし、何を残すのかを、本の流れに沿ってたどります。ゆっくり聞ける動画です。\n\n目次\n0:00 著者と本の紹介\n5:22 はじめに　何にお金を使い、何に使わないかを決めたら、人生が動き始めた話\n10:31 暮らしを自由にする\n21:32 物を自由にする\n32:27 体を自由にする\n43:27 時間を自由にする\n48:07 思考を自由にする\n59:13 人間関係を自由にする\n1:09:35 終わりに\n\n本の内容を、私たちの言葉で紹介した動画です。1日1食や床で眠ること、腸やアトピーの話などは著者の体験や考えで、効果には個人差があります。持病や体調に不安のある方は、試す前に医師など専門の窓口にご相談ください。\n\n▶ 本のまとめ棚: https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22\n\nこの動画はAIで制作しております。\n人名や地名の読み方や表記に誤りが含まれる場合があります。あらかじめご了承ください。",
+      "chapters": [
+        {
+          "t": "0:00",
+          "title": "著者と本の紹介"
+        },
+        {
+          "t": "5:22",
+          "title": "はじめに　何にお金を使い、何に使わないかを決めたら、人生が動き始めた話"
+        },
+        {
+          "t": "10:31",
+          "title": "暮らしを自由にする"
+        },
+        {
+          "t": "21:32",
+          "title": "物を自由にする"
+        },
+        {
+          "t": "32:27",
+          "title": "体を自由にする"
+        },
+        {
+          "t": "43:27",
+          "title": "時間を自由にする"
+        },
+        {
+          "t": "48:07",
+          "title": "思考を自由にする"
+        },
+        {
+          "t": "59:13",
+          "title": "人間関係を自由にする"
+        },
+        {
+          "t": "1:09:35",
+          "title": "終わりに"
+        }
+      ],
+      "videos": [
+        {
+          "format": "long",
+          "variant": "kaibou",
+          "video_id": "IqQOblpG3bA",
+          "url": "https://youtu.be/IqQOblpG3bA",
+          "privacy": "public",
+          "publish_at": "2027-01-01T00:24:00+09:00",
+          "uploaded_at": "2026-12-31T15:13:59.061208+00:00"
+        }
+      ],
+      "excerpt": null,
+      "article_category": null,
+      "article_tags": null,
+      "article_format": null,
+      "reading_time": null,
+      "article": null,
+      "sources": null,
+      "article_ruleset": null,
+      "article_has_source": false,
+      "article_review_status": null,
+      "article_reviewed_at": null,
+      "goods": [],
+      "indexable": false,
+      "has_raw": false,
+      "raw_type": null,
       "updated_at": null
     },
     {
@@ -27288,6 +30306,77 @@
       "has_raw": true,
       "raw_type": "ocr",
       "updated_at": "2026-12-27T03:15:15+00:00"
+    },
+    {
+      "asin": "B0BZCH1QB9",
+      "slug": "b0bzch1qb9",
+      "title_book": "伝える準備",
+      "title_video": "伝える準備｜藤井貴彦｜言い方がきつくなってしまう人へ。伝える前にできる、小さな準備が分かります",
+      "author": "本要約",
+      "publisher": null,
+      "genre": null,
+      "amazon_url": "https://www.amazon.co.jp/dp/B0G48MXBSD?tag=otona_radio-22&linkCode=ll1",
+      "shelf_name": "本のまとめ棚",
+      "shelf_url": "https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22",
+      "shelf_items": [],
+      "action_plans": [],
+      "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/B0G48MXBSD.jpg",
+      "rakuten_url": null,
+      "cover_scan": "/covers/B0BZCH1QB9.jpg",
+      "summary_md": "▼『伝える準備』藤井貴彦 著（ディスカヴァー・トゥエンティワン）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/B0G48MXBSD?tag=otona_radio-22&linkCode=ll1\n🎧 Audible（聴く読書）の無料体験: https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n📖 Kindle+（読み放題）の無料体験: https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=otona_radio-22\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。体験の対象の本は時期によって変わります。\n\n後輩のためを思って伝えたのに、言葉が厳しすぎて、間柄が難しくなってしまった。アナウンサーの藤井貴彦さんにも、そんな苦い思い出がありました。そこから藤井さんは、言いたい事をすぐ口にせず、ノートに書いて寝かせ、別の言い方に直してから伝えるようになります。27年続けた5行の日記、人前で話すのが苦手だった頃の工夫、被災地でカメラを回す前に話を聞く姿勢。言葉を届ける前に何を整えればいいのかを、たどっていきます。言い方に悩む日に、ゆっくり聞ける動画です。\n\n目次\n0:00 著者と本の紹介\n9:33 はじめに：言葉の準備から「伝える準備」へ\n19:35 一生言葉を選ぶ、そして貯めておく\n43:53 言葉の積み重ねが自分を作る\n1:02:33 自分の言葉を相手に伝える\n1:17:48 おわりに：10年後の自分へ、言葉がつくる未来\n\n本の内容を、私たちの言葉で紹介した動画です。\n\n▶ 本のまとめ棚: https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22\n\nこの動画はAIで制作しております。\n人名や地名の読み方や表記に誤りが含まれる場合があります。あらかじめご了承ください。",
+      "chapters": [
+        {
+          "t": "0:00",
+          "title": "著者と本の紹介"
+        },
+        {
+          "t": "9:33",
+          "title": "はじめに：言葉の準備から「伝える準備」へ"
+        },
+        {
+          "t": "19:35",
+          "title": "一生言葉を選ぶ、そして貯めておく"
+        },
+        {
+          "t": "43:53",
+          "title": "言葉の積み重ねが自分を作る"
+        },
+        {
+          "t": "1:02:33",
+          "title": "自分の言葉を相手に伝える"
+        },
+        {
+          "t": "1:17:48",
+          "title": "おわりに：10年後の自分へ、言葉がつくる未来"
+        }
+      ],
+      "videos": [
+        {
+          "format": "long",
+          "variant": "kaibou",
+          "video_id": "mKm7GBx0OvI",
+          "url": "https://youtu.be/mKm7GBx0OvI",
+          "privacy": "public",
+          "publish_at": "2026-12-31T17:50:00+09:00",
+          "uploaded_at": "2026-12-31T08:20:30.208473+00:00"
+        }
+      ],
+      "excerpt": null,
+      "article_category": null,
+      "article_tags": null,
+      "article_format": null,
+      "reading_time": null,
+      "article": null,
+      "sources": null,
+      "article_ruleset": null,
+      "article_has_source": false,
+      "article_review_status": null,
+      "article_reviewed_at": null,
+      "goods": [],
+      "indexable": false,
+      "has_raw": false,
+      "raw_type": null,
+      "updated_at": null
     },
     {
       "asin": "B0BZP3T7L5",
@@ -27774,7 +30863,7 @@
           "variant": "kaibou",
           "video_id": "s6Jzs5I8wy8",
           "url": "https://youtu.be/s6Jzs5I8wy8",
-          "privacy": "private",
+          "privacy": "public",
           "publish_at": "2026-12-31T08:10:00+09:00",
           "uploaded_at": "2026-12-30T19:36:10.476173+00:00"
         }
@@ -29054,6 +32143,101 @@
       "has_raw": true,
       "raw_type": "ocr",
       "updated_at": "2026-06-23T07:13:44.526823+00:00"
+    },
+    {
+      "asin": "B0CL8PVT8V",
+      "slug": "b0cl8pvt8v",
+      "title_book": "今まででいちばんやさしい「奇跡のコース」",
+      "title_video": "今まででいちばんやさしい「奇跡のコース」｜アラン・コーエン｜難しくて本棚に眠らせている人へ。心の平安を選ぶ考え方が分かり",
+      "author": "本要約",
+      "publisher": null,
+      "genre": null,
+      "amazon_url": "https://www.amazon.co.jp/dp/B018Q2Y6KS?tag=otona_radio-22&linkCode=ll1",
+      "shelf_name": "本のまとめ棚",
+      "shelf_url": "https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22",
+      "shelf_items": [],
+      "action_plans": [],
+      "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/B018Q2Y6KS.jpg",
+      "rakuten_url": null,
+      "cover_scan": "/covers/B0CL8PVT8V.jpg",
+      "summary_md": "▼『今まででいちばんやさしい「奇跡のコース」』アラン・コーエン 著／積田美也子 訳（フォレスト出版）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/B018Q2Y6KS?tag=otona_radio-22&linkCode=ll1\n🎧 Audible（聴く読書）の無料体験: https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n📖 Kindle+（読み放題）の無料体験: https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=otona_radio-22\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。体験の対象の本は時期によって変わります。\n\n地下鉄の駅を降りた男性が、ナイフを突きつけられます。男性は財布を渡したうえで、「外は寒いぞ」と上着まで差し出し、その青年を食事に誘いました。恐れから動くか、愛から動くか。難しくて本棚に眠らせてしまう人も多い『奇跡のコース』を、こうした身近な例でかみくだいた入門書を紹介します。35年も抱えた気まずい思い出がほどけた話や、困った相手との向き合い方、人間関係が苦しくなるわけなどをお話しします。おやすみ前にも、ゆっくり聞ける動画です。\n\n目次\n0:00 著者と本の紹介\n3:32 本当の家に帰る旅の始まり\n8:35 重要なのはたった1つの選択\n11:03 本来の姿を奪う個人情報泥棒\n17:27 現実を見るということ\n22:50 世界は心の投影である\n31:02 影響のない罪と本当の赦し\n36:48 あなたの手で生きる\n40:35 特別な関係から神聖な関係へ\n50:45 絵と額縁\n59:15 最後の無益な旅\n1:04:14 マジックを超えて、ただ神の法則のもとに\n\n本の内容を、私たちの言葉で紹介した動画です。病気や癒しについての話は著者の考え方や体験談で、治療の効果を示すものではありません。体や心の不調があるときは、治療や薬を自分の判断でやめず、医師や専門の窓口にご相談ください。\n\n▶ 本のまとめ棚: https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22\n\nこの動画はAIで制作しております。\n人名や地名の読み方や表記に誤りが含まれる場合があります。あらかじめご了承ください。",
+      "chapters": [
+        {
+          "t": "0:00",
+          "title": "著者と本の紹介"
+        },
+        {
+          "t": "3:32",
+          "title": "本当の家に帰る旅の始まり"
+        },
+        {
+          "t": "8:35",
+          "title": "重要なのはたった1つの選択"
+        },
+        {
+          "t": "11:03",
+          "title": "本来の姿を奪う個人情報泥棒"
+        },
+        {
+          "t": "17:27",
+          "title": "現実を見るということ"
+        },
+        {
+          "t": "22:50",
+          "title": "世界は心の投影である"
+        },
+        {
+          "t": "31:02",
+          "title": "影響のない罪と本当の赦し"
+        },
+        {
+          "t": "36:48",
+          "title": "あなたの手で生きる"
+        },
+        {
+          "t": "40:35",
+          "title": "特別な関係から神聖な関係へ"
+        },
+        {
+          "t": "50:45",
+          "title": "絵と額縁"
+        },
+        {
+          "t": "59:15",
+          "title": "最後の無益な旅"
+        },
+        {
+          "t": "1:04:14",
+          "title": "マジックを超えて、ただ神の法則のもとに"
+        }
+      ],
+      "videos": [
+        {
+          "format": "long",
+          "variant": "kaibou",
+          "video_id": "noUcuxjiekw",
+          "url": "https://youtu.be/noUcuxjiekw",
+          "privacy": "public",
+          "publish_at": "2027-01-01T02:18:00+09:00",
+          "uploaded_at": "2026-12-31T17:05:09.792038+00:00"
+        }
+      ],
+      "excerpt": null,
+      "article_category": null,
+      "article_tags": null,
+      "article_format": null,
+      "reading_time": null,
+      "article": null,
+      "sources": null,
+      "article_ruleset": null,
+      "article_has_source": false,
+      "article_review_status": null,
+      "article_reviewed_at": null,
+      "goods": [],
+      "indexable": false,
+      "has_raw": false,
+      "raw_type": null,
+      "updated_at": null
     },
     {
       "asin": "B0CL97CXGD",
@@ -30414,6 +33598,144 @@
       "indexable_withheld": "unverified_against_source: ruleset='legacy'（原著と照合し直すまで審査面へ出さない）"
     },
     {
+      "asin": "B0CT83YCRF",
+      "slug": "b0ct83ycrf",
+      "title_book": "歎異抄",
+      "title_video": "歎異抄｜金子大栄 校注｜古くて難しそうと感じていた方へ。喜べない心に、親鸞がどう答えたかが分かります",
+      "author": "本要約",
+      "publisher": null,
+      "genre": null,
+      "amazon_url": "https://www.amazon.co.jp/dp/B079FMMFSL?tag=otona_radio-22&linkCode=ll1",
+      "shelf_name": "本のまとめ棚",
+      "shelf_url": "https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22",
+      "shelf_items": [],
+      "action_plans": [],
+      "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/B079FMMFSL.jpg",
+      "rakuten_url": null,
+      "cover_scan": "/covers/B0CT83YCRF.jpg",
+      "summary_md": "▼『歎異抄』金子大栄 校注（岩波書店）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/B079FMMFSL?tag=otona_radio-22&linkCode=ll1\n🎧 Audible（聴く読書）の無料体験: https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n📖 Kindle+（読み放題）の無料体験: https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=otona_radio-22\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。体験の対象の本は時期によって変わります。\n\n念仏をしているのに、喜ぶ心が湧いてこない。弟子の唯円がそう打ち明けると、親鸞は「親鸞もこの不信ありつるに、唯円房おなじ心にてありけり」と答えました。『歎異抄』は、師の言葉を耳の底に留めた弟子が、異なる説を嘆いて書いたとされる書物です。この動画では、注を付けた金子大栄の歩みから、「善人なおもて往生をとぐ、いわんや悪人をや」の意味、後半の八つの批判までを、順にたどります。古い言葉は難しそうと感じていた方にも、ゆっくり聞ける動画です。\n\n目次\n0:00 著者と本の紹介\n7:48 『歎異抄』の誕生と作者・唯円\n11:30 『歎異抄』が説く真宗の教義\n22:00 親鸞の言葉——前半・九つの語録\n30:06 異説を嘆く——後半・唯円の八つの批判\n45:17 結文と後記——受け継がれる『歎異抄』\n\n本の内容を、私たちの言葉で紹介した動画です。\n\n▶ 本のまとめ棚: https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22\n\nこの動画はAIで制作しております。\n人名や地名の読み方や表記に誤りが含まれる場合があります。あらかじめご了承ください。",
+      "chapters": [
+        {
+          "t": "0:00",
+          "title": "著者と本の紹介"
+        },
+        {
+          "t": "7:48",
+          "title": "『歎異抄』の誕生と作者・唯円"
+        },
+        {
+          "t": "11:30",
+          "title": "『歎異抄』が説く真宗の教義"
+        },
+        {
+          "t": "22:00",
+          "title": "親鸞の言葉——前半・九つの語録"
+        },
+        {
+          "t": "30:06",
+          "title": "異説を嘆く——後半・唯円の八つの批判"
+        },
+        {
+          "t": "45:17",
+          "title": "結文と後記——受け継がれる『歎異抄』"
+        }
+      ],
+      "videos": [
+        {
+          "format": "long",
+          "variant": "kaibou",
+          "video_id": "OpKdySdCuUY",
+          "url": "https://youtu.be/OpKdySdCuUY",
+          "privacy": "public",
+          "publish_at": "2026-12-31T19:07:00+09:00",
+          "uploaded_at": "2026-12-31T08:47:43.923604+00:00"
+        }
+      ],
+      "excerpt": null,
+      "article_category": null,
+      "article_tags": null,
+      "article_format": null,
+      "reading_time": null,
+      "article": null,
+      "sources": null,
+      "article_ruleset": null,
+      "article_has_source": false,
+      "article_review_status": null,
+      "article_reviewed_at": null,
+      "goods": [],
+      "indexable": false,
+      "has_raw": false,
+      "raw_type": null,
+      "updated_at": null
+    },
+    {
+      "asin": "B0CTKL4YLS",
+      "slug": "b0ctkl4yls",
+      "title_book": "人生を好転させる掃除道",
+      "title_video": "人生を好転させる掃除道｜枡野俊明｜片付けてもすぐ散らかってしまう人へ。禅僧が毎日掃除をする理由と、心が整う暮らし方が分か",
+      "author": "本要約",
+      "publisher": null,
+      "genre": null,
+      "amazon_url": "https://www.amazon.co.jp/dp/B0CNCS4M9Q?tag=otona_radio-22&linkCode=ll1",
+      "shelf_name": "本のまとめ棚",
+      "shelf_url": "https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22",
+      "shelf_items": [],
+      "action_plans": [],
+      "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/B0CNCS4M9Q.jpg",
+      "rakuten_url": null,
+      "cover_scan": "/covers/B0CTKL4YLS.jpg",
+      "summary_md": "▼『人生を好転させる掃除道』枡野俊明 著（三笠書房）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/B0CNCS4M9Q?tag=otona_radio-22&linkCode=ll1\n🎧 Audible（聴く読書）の無料体験: https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n📖 Kindle+（読み放題）の無料体験: https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=otona_radio-22\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。体験の対象の本は時期によって変わります。\n\n葉っぱ一枚落ちていない庭を、どうして毎日掃除するのか。禅僧の枡野俊明さんは、お参りに来た人から、よくそうたずねられるそうです。片付けてもすぐに散らかり、探し物のたびに心が焦る。そんな毎日に、枡野さんは、汚れる前に掃除をする大切さを伝えます。小石が竹に当たる音で悟りを得た僧の話から、物の置き場所の決め方、服を捨てる基準、朝一番の10分ほどの掃除まで。掃除が心を磨く修行になる理由を、順にたどります。一日の終わりに、ゆっくり聞ける動画です。\n\n目次\n0:00 著者と本の紹介\n3:56 はじめに\n5:48 掃除が人生に与えてくれるもの\n27:25 より少なく、より豊かに暮らすヒント\n39:24 三百六十五日を磨く禅的シンプル掃除術\n\n本の内容を、私たちの言葉で紹介した動画です。眠りや持病の薬についての話も出てきますが、感じ方や効果には個人差があります。体調や薬のことは、自分だけで判断せず、医師や薬剤師に相談してください。\n\n▶ 本のまとめ棚: https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22\n\nこの動画はAIで制作しております。\n人名や地名の読み方や表記に誤りが含まれる場合があります。あらかじめご了承ください。",
+      "chapters": [
+        {
+          "t": "0:00",
+          "title": "著者と本の紹介"
+        },
+        {
+          "t": "3:56",
+          "title": "はじめに"
+        },
+        {
+          "t": "5:48",
+          "title": "掃除が人生に与えてくれるもの"
+        },
+        {
+          "t": "27:25",
+          "title": "より少なく、より豊かに暮らすヒント"
+        },
+        {
+          "t": "39:24",
+          "title": "三百六十五日を磨く禅的シンプル掃除術"
+        }
+      ],
+      "videos": [
+        {
+          "format": "long",
+          "variant": "kaibou",
+          "video_id": "n-94U00mZOw",
+          "url": "https://youtu.be/n-94U00mZOw",
+          "privacy": "public",
+          "publish_at": "2027-01-01T01:31:00+09:00",
+          "uploaded_at": "2026-12-31T16:14:43.079721+00:00"
+        }
+      ],
+      "excerpt": null,
+      "article_category": null,
+      "article_tags": null,
+      "article_format": null,
+      "reading_time": null,
+      "article": null,
+      "sources": null,
+      "article_ruleset": null,
+      "article_has_source": false,
+      "article_review_status": null,
+      "article_reviewed_at": null,
+      "goods": [],
+      "indexable": false,
+      "has_raw": false,
+      "raw_type": null,
+      "updated_at": null
+    },
+    {
       "asin": "B0CVXF49J1",
       "slug": "b0cvxf49j1",
       "title_book": "わが投資術 市場は誰に微笑むか",
@@ -31089,9 +34411,80 @@
           "variant": "kaibou",
           "video_id": "Fc_e_nM5K-k",
           "url": "https://youtu.be/Fc_e_nM5K-k",
-          "privacy": "private",
+          "privacy": "public",
           "publish_at": "2026-12-31T08:40:00+09:00",
           "uploaded_at": "2026-12-30T20:47:52.203573+00:00"
+        }
+      ],
+      "excerpt": null,
+      "article_category": null,
+      "article_tags": null,
+      "article_format": null,
+      "reading_time": null,
+      "article": null,
+      "sources": null,
+      "article_ruleset": null,
+      "article_has_source": false,
+      "article_review_status": null,
+      "article_reviewed_at": null,
+      "goods": [],
+      "indexable": false,
+      "has_raw": false,
+      "raw_type": null,
+      "updated_at": null
+    },
+    {
+      "asin": "B0CZ8W6ZHZ",
+      "slug": "b0cz8w6zhz",
+      "title_book": "捨てること、離れること",
+      "title_video": "捨てること、離れること｜枡野俊明｜物や肩書き、人付き合いを見直して、心を軽くしたい人へ",
+      "author": "本要約",
+      "publisher": null,
+      "genre": null,
+      "amazon_url": "https://www.amazon.co.jp/dp/4479320849?tag=otona_radio-22&linkCode=ll1",
+      "shelf_name": "本のまとめ棚",
+      "shelf_url": "https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22",
+      "shelf_items": [],
+      "action_plans": [],
+      "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/4479320849.jpg",
+      "rakuten_url": null,
+      "cover_scan": "/covers/B0CZ8W6ZHZ.jpg",
+      "summary_md": "▼『捨てること、離れること シンプルに生きる禅思考』枡野俊明 著（大和書房）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/4479320849?tag=otona_radio-22&linkCode=ll1\n🎧 Audible（聴く読書）の無料体験: https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n📖 Kindle+（読み放題）の無料体験: https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=otona_radio-22\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。体験の対象の本は時期によって変わります。\n\nもう着ないのに「もったいない」と、しまったままの服はありませんか。ある50代の女性が思い切ってワンピースを友人に譲ると、数日後、それを着た笑顔の写真が届き、とても幸せな気分になったといいます。禅僧で庭園デザイナーでもある枡野俊明さんが、物や肩書き、「いい人」でいようとする気持ちの手放し方を語る一冊です。怒りを腹に留める工夫、孤独と孤立の違い、定年後の過ごし方、心に余白のある庭をつくる話まで。夜のひとときに、ゆっくり聞ける動画です。\n\n目次\n0:00 著者と本の紹介\n5:33 はじめに\n8:11 第1章 恐れず捨てる\n31:23 第2章 ひるまず離れる\n40:30 幸福の物差し\n1:08:51 終わりに\n\n本の内容を、私たちの言葉で紹介した動画です。心や体の不調、血圧などの数値、薬については、自分だけで判断せず、医師や専門の窓口にご相談ください。\n\n▶ 本のまとめ棚: https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22\n\nこの動画はAIで制作しております。\n人名や地名の読み方や表記に誤りが含まれる場合があります。あらかじめご了承ください。",
+      "chapters": [
+        {
+          "t": "0:00",
+          "title": "著者と本の紹介"
+        },
+        {
+          "t": "5:33",
+          "title": "はじめに"
+        },
+        {
+          "t": "8:11",
+          "title": "第1章 恐れず捨てる"
+        },
+        {
+          "t": "31:23",
+          "title": "第2章 ひるまず離れる"
+        },
+        {
+          "t": "40:30",
+          "title": "幸福の物差し"
+        },
+        {
+          "t": "1:08:51",
+          "title": "終わりに"
+        }
+      ],
+      "videos": [
+        {
+          "format": "long",
+          "variant": "kaibou",
+          "video_id": "aHwLwwiT3RU",
+          "url": "https://youtu.be/aHwLwwiT3RU",
+          "privacy": "public",
+          "publish_at": "2027-01-01T03:08:00+09:00",
+          "uploaded_at": "2026-12-31T17:57:26.783422+00:00"
         }
       ],
       "excerpt": null,
@@ -31825,7 +35218,7 @@
           "variant": "kaibou",
           "video_id": "JIWUhsNCAgs",
           "url": "https://youtu.be/JIWUhsNCAgs",
-          "privacy": "private",
+          "privacy": "public",
           "publish_at": "2026-12-31T07:50:00+09:00",
           "uploaded_at": "2026-12-30T16:53:57.471639+00:00"
         }
@@ -32577,6 +35970,89 @@
       "updated_at": null
     },
     {
+      "asin": "B0D8RCCWQV",
+      "slug": "b0d8rccwqv",
+      "title_book": "家事か地獄か　最期まですっくと生き抜く唯一の選択",
+      "title_video": "家事か地獄か｜稲垣えみ子｜お金と老後が気がかりな人へ。家事が苦手だった著者が見つけた、1日40分の家事で豊かに暮らす道",
+      "author": "本要約",
+      "publisher": null,
+      "genre": null,
+      "amazon_url": "https://www.amazon.co.jp/dp/B0C5R9GZNV?tag=otona_radio-22&linkCode=ll1",
+      "shelf_name": "本のまとめ棚",
+      "shelf_url": "https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22",
+      "shelf_items": [],
+      "action_plans": [],
+      "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/B0C5R9GZNV.jpg",
+      "rakuten_url": null,
+      "cover_scan": "/covers/B0D8RCCWQV.jpg",
+      "summary_md": "▼『家事か地獄か 最期まですっくと生き抜く唯一の選択』稲垣えみ子 著（マガジンハウス）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/B0C5R9GZNV?tag=otona_radio-22&linkCode=ll1\n🎧 Audible（聴く読書）の無料体験: https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n📖 Kindle+（読み放題）の無料体験: https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=otona_radio-22\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。体験の対象の本は時期によって変わります。\n\n五十歳で会社を辞め、毎月の給料が入らなくなった稲垣えみ子さん。家には冷蔵庫がなく、ガスの契約もありません。その時に気づいたのは、長いあいだ「永遠の敵」だった家事さえできれば、豊かに暮らせるということでした。家電を手放すほど家事が楽になった理由、1日40分の家事で回る暮らし、認知症になった母の姿から考えた老後の備えまで、順にお話しします。家事に追われている方、これからのお金や老いが気がかりな方へ。ゆっくり聞ける動画です。\n\n目次\n0:00 著者と本の紹介\n3:47 家事なんてなくなればいい？\n10:38 1日40分の極楽家事生活\n20:04 なぜ家事は楽にならないのか\n27:38 可能性を広げず、分担をやめる\n40:49 ローコスト・防災・エコという果実\n47:59 母の認知症と老後の現実\n58:51 どこまで物を減らせるか実践編\n1:07:17 死ぬまで家事、そして未来へ\n\n本の内容を、私たちの言葉で紹介した動画です。認知症や食事など体のことで気がかりがある時は、医師や地域包括支援センターなど専門の窓口にご相談ください。家電や物の手放し方、老後のお金のことは、ご自分の体調や暮らしに合わせてご判断ください。\n\n▶ 本のまとめ棚: https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22\n\nこの動画はAIで制作しております。\n人名や地名の読み方や表記に誤りが含まれる場合があります。あらかじめご了承ください。",
+      "chapters": [
+        {
+          "t": "0:00",
+          "title": "著者と本の紹介"
+        },
+        {
+          "t": "3:47",
+          "title": "家事なんてなくなればいい？"
+        },
+        {
+          "t": "10:38",
+          "title": "1日40分の極楽家事生活"
+        },
+        {
+          "t": "20:04",
+          "title": "なぜ家事は楽にならないのか"
+        },
+        {
+          "t": "27:38",
+          "title": "可能性を広げず、分担をやめる"
+        },
+        {
+          "t": "40:49",
+          "title": "ローコスト・防災・エコという果実"
+        },
+        {
+          "t": "47:59",
+          "title": "母の認知症と老後の現実"
+        },
+        {
+          "t": "58:51",
+          "title": "どこまで物を減らせるか実践編"
+        },
+        {
+          "t": "1:07:17",
+          "title": "死ぬまで家事、そして未来へ"
+        }
+      ],
+      "videos": [
+        {
+          "format": "long",
+          "variant": "kaibou",
+          "video_id": "-OXU1YUT4C8",
+          "url": "https://youtu.be/-OXU1YUT4C8",
+          "privacy": "public",
+          "publish_at": "2027-01-01T02:54:00+09:00",
+          "uploaded_at": "2026-12-31T17:44:14.136336+00:00"
+        }
+      ],
+      "excerpt": null,
+      "article_category": null,
+      "article_tags": null,
+      "article_format": null,
+      "reading_time": null,
+      "article": null,
+      "sources": null,
+      "article_ruleset": null,
+      "article_has_source": false,
+      "article_review_status": null,
+      "article_reviewed_at": null,
+      "goods": [],
+      "indexable": false,
+      "has_raw": false,
+      "raw_type": null,
+      "updated_at": null
+    },
+    {
       "asin": "B0D9H7H4H4",
       "slug": "aruku-jinsei-ga-kawaru-shukan",
       "title_book": "歩く　マジで人生が変わる習慣",
@@ -32948,6 +36424,89 @@
       "has_raw": true,
       "raw_type": "ocr",
       "updated_at": "2026-09-08T22:29:05.655222+00:00"
+    },
+    {
+      "asin": "B0DCGGRH2Q",
+      "slug": "b0dcggrh2q",
+      "title_book": "宇宙が思い通りに動き出す！理想の人生を手に入れる潜在意識活用術 法則と図でわか",
+      "title_video": "宇宙が思い通りに動き出す！理想の人生を手に入れる潜在意識活用術｜おのももこ｜がんばっているのに報われないと感じる人へ。自",
+      "author": "おのももこ",
+      "publisher": null,
+      "genre": "宗教・スピリチュアル",
+      "amazon_url": "https://www.amazon.co.jp/dp/B0DCGGRH2Q?tag=otona_radio-22&linkCode=ll1",
+      "shelf_name": "見える世界が変わる本",
+      "shelf_url": "https://www.amazon.co.jp/shop/sugiyam/list/1WMMX2QYGYE0T?tag=otona_radio-22",
+      "shelf_items": [],
+      "action_plans": [],
+      "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/B0DCGGRH2Q.jpg",
+      "rakuten_url": null,
+      "cover_scan": "/covers/B0DCGGRH2Q.jpg",
+      "summary_md": "▼『宇宙が思い通りに動き出す！ 理想の人生を手に入れる潜在意識活用術』おのももこ 著（個人出版）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/B0DCGGRH2Q?tag=otona_radio-22&linkCode=ll1\n🎧 Audible（聴く読書）の無料体験: https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n📖 Kindle+（読み放題）の無料体験: https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=otona_radio-22\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。体験の対象の本は時期によって変わります。\n\n「私は必死に止めたのよ」。四歳のとき、著者は育ての親の叔母から、自分が生まれた時の話を聞きました。自分は誰にも望まれていなかった。その思いを長く抱えた人が、心の学びを自分の暮らしで試していきます。使わない物を手放す。叶えたい事を時期まで決める。つらい時は「がんばったね」と自分に声をかける。うまくいった話だけでなく、愛犬を亡くして引きこもった日々の話も出てきます。がんばっているのに報われないと感じる夜に、ゆっくり聞ける動画です。\n\n目次\n0:00 著者と本の紹介\n4:08 プロローグ\n13:41 私達の現実を創っているもの\n22:20 「手放し」のすすめ\n28:26 「在り方」を整える\n33:07 「直感」を信じ「行動」する\n41:34 お金と波動の関係性\n44:37 理想の未来を叶えるために\n51:45 エピローグ\n\n本の内容を、私たちの言葉で紹介した動画です。波動や引き寄せ、お金の話は著者の体験と考えにもとづくもので、効果を約束するものではないため、お金の使い方はご自身で判断してください。心や体のつらさが続く時は、医療機関や専門の窓口に相談してください。\n\n▶ 見える世界が変わる本: https://www.amazon.co.jp/shop/sugiyam/list/1WMMX2QYGYE0T?tag=otona_radio-22\n\nこの動画はAIで制作しております。\n人名や地名の読み方や表記に誤りが含まれる場合があります。あらかじめご了承ください。",
+      "chapters": [
+        {
+          "t": "0:00",
+          "title": "著者と本の紹介"
+        },
+        {
+          "t": "4:08",
+          "title": "プロローグ"
+        },
+        {
+          "t": "13:41",
+          "title": "私達の現実を創っているもの"
+        },
+        {
+          "t": "22:20",
+          "title": "「手放し」のすすめ"
+        },
+        {
+          "t": "28:26",
+          "title": "「在り方」を整える"
+        },
+        {
+          "t": "33:07",
+          "title": "「直感」を信じ「行動」する"
+        },
+        {
+          "t": "41:34",
+          "title": "お金と波動の関係性"
+        },
+        {
+          "t": "44:37",
+          "title": "理想の未来を叶えるために"
+        },
+        {
+          "t": "51:45",
+          "title": "エピローグ"
+        }
+      ],
+      "videos": [
+        {
+          "format": "long",
+          "variant": "kaibou",
+          "video_id": "8P4rWndjH9s",
+          "url": "https://youtu.be/8P4rWndjH9s",
+          "privacy": "public",
+          "publish_at": "2026-12-31T18:41:00+09:00",
+          "uploaded_at": "2026-12-31T08:41:05.284281+00:00"
+        }
+      ],
+      "excerpt": null,
+      "article_category": null,
+      "article_tags": null,
+      "article_format": null,
+      "reading_time": null,
+      "article": null,
+      "sources": null,
+      "article_ruleset": null,
+      "article_has_source": true,
+      "article_review_status": null,
+      "article_reviewed_at": null,
+      "goods": [],
+      "indexable": false,
+      "has_raw": true,
+      "raw_type": "ocr",
+      "updated_at": null
     },
     {
       "asin": "B0DDB5BMS3",
@@ -34592,6 +38151,89 @@
       "indexable_withheld": "unverified_against_source: ruleset='legacy'（原著と照合し直すまで審査面へ出さない）"
     },
     {
+      "asin": "B0DP6B5SHL",
+      "slug": "b0dp6b5shl",
+      "title_book": "不思議なくらい部屋が片づく魔法の言葉",
+      "title_video": "不思議なくらい部屋が片づく魔法の言葉｜おむらちも｜片づけのやる気が出ず、自分を責めてしまう人へ。動けない理由と、心が軽く",
+      "author": "本要約",
+      "publisher": null,
+      "genre": null,
+      "amazon_url": "https://www.amazon.co.jp/dp/B0DMN2MJJY?tag=otona_radio-22&linkCode=ll1",
+      "shelf_name": "本のまとめ棚",
+      "shelf_url": "https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22",
+      "shelf_items": [],
+      "action_plans": [],
+      "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/B0DMN2MJJY.jpg",
+      "rakuten_url": null,
+      "cover_scan": "/covers/B0DP6B5SHL.jpg",
+      "summary_md": "▼『不思議なくらい部屋が片づく魔法の言葉』おむらちも 著（幻冬舎）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/B0DMN2MJJY?tag=otona_radio-22&linkCode=ll1\n🎧 Audible（聴く読書）の無料体験: https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n📖 Kindle+（読み放題）の無料体験: https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=otona_radio-22\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。体験の対象の本は時期によって変わります。\n\n「片づけできなくて何が悪いの？」。子育ての最中に追いつめられ、やけくそになって心の中で叫んだとき、著者のおむらちもさんは、ふっと肩の力が抜けたそうです。部屋づくりの仕事をしながら、自分の部屋だけは片づけられなかった人が、なぜ変われたのか。やる気が出ないときの脳と心のしくみ、捨てられない人の優しさ、わざと中途半端に終える掃除のこつ、戻しやすい収納の考え方までをたどります。散らかった部屋を見て、つい自分を責めてしまう日に、ゆっくり聞ける動画です。\n\n目次\n0:00 著者と本の紹介\n4:22 プロローグ：片付けられない本当の理由\n7:41 優しいあなたが捨てられないわけ\n17:58 10歳までの記憶と自分像\n26:11 理想に縛られない自分だけの答え\n35:08 頑張るほどリバウンドする仕組み\n39:46 美しい収納よりズボラを極める\n44:59 ありの一歩と女王様収納の極意\n54:39 エピローグ：今日もありがとう、私\n\n本の内容を、私たちの言葉で紹介した動画です。心のつらさが続くときは、ひとりで抱えず、医療機関や専門の相談窓口に頼ってください。お風呂の洗剤は製品の表示を確かめ、塩素系と酸性のものを混ぜずにお使いください。\n\n▶ 本のまとめ棚: https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22\n\nこの動画はAIで制作しております。\n人名や地名の読み方や表記に誤りが含まれる場合があります。あらかじめご了承ください。",
+      "chapters": [
+        {
+          "t": "0:00",
+          "title": "著者と本の紹介"
+        },
+        {
+          "t": "4:22",
+          "title": "プロローグ：片付けられない本当の理由"
+        },
+        {
+          "t": "7:41",
+          "title": "優しいあなたが捨てられないわけ"
+        },
+        {
+          "t": "17:58",
+          "title": "10歳までの記憶と自分像"
+        },
+        {
+          "t": "26:11",
+          "title": "理想に縛られない自分だけの答え"
+        },
+        {
+          "t": "35:08",
+          "title": "頑張るほどリバウンドする仕組み"
+        },
+        {
+          "t": "39:46",
+          "title": "美しい収納よりズボラを極める"
+        },
+        {
+          "t": "44:59",
+          "title": "ありの一歩と女王様収納の極意"
+        },
+        {
+          "t": "54:39",
+          "title": "エピローグ：今日もありがとう、私"
+        }
+      ],
+      "videos": [
+        {
+          "format": "long",
+          "variant": "kaibou",
+          "video_id": "WBpVpMKQ10E",
+          "url": "https://youtu.be/WBpVpMKQ10E",
+          "privacy": "public",
+          "publish_at": "2027-01-01T01:36:00+09:00",
+          "uploaded_at": "2026-12-31T16:21:17.191895+00:00"
+        }
+      ],
+      "excerpt": null,
+      "article_category": null,
+      "article_tags": null,
+      "article_format": null,
+      "reading_time": null,
+      "article": null,
+      "sources": null,
+      "article_ruleset": null,
+      "article_has_source": false,
+      "article_review_status": null,
+      "article_reviewed_at": null,
+      "goods": [],
+      "indexable": false,
+      "has_raw": false,
+      "raw_type": null,
+      "updated_at": null
+    },
+    {
       "asin": "B0DRC6L5TR",
       "slug": "finance-cho-nyumon-kuroda",
       "title_book": "【図解】ファイナンス超入門：コーポレートファイナンスでお金、投資、資産運用、節約",
@@ -36133,6 +39775,129 @@
           "privacy": "private",
           "publish_at": null,
           "uploaded_at": "2026-12-29T08:31:43.525363+00:00"
+        }
+      ],
+      "excerpt": null,
+      "article_category": null,
+      "article_tags": null,
+      "article_format": null,
+      "reading_time": null,
+      "article": null,
+      "sources": null,
+      "article_ruleset": null,
+      "article_has_source": true,
+      "article_review_status": null,
+      "article_reviewed_at": null,
+      "goods": [],
+      "indexable": false,
+      "has_raw": true,
+      "raw_type": "ocr",
+      "updated_at": null
+    },
+    {
+      "asin": "B0FG28RWZL",
+      "slug": "b0fg28rwzl",
+      "title_book": "巨富を築く思考法 THINK AND GROW RICH",
+      "title_video": "巨富を築く思考法｜ナポレオン・ヒル｜願いはあるのに、なかなか動き出せない人へ。望みを計画と行動に変える13のステップが分",
+      "author": "本要約",
+      "publisher": null,
+      "genre": "自伝・回顧録",
+      "amazon_url": "https://www.amazon.co.jp/dp/B0F3CNCPBF?tag=otona_radio-22&linkCode=ll1",
+      "shelf_name": "世の中の読み方が変わる本",
+      "shelf_url": "https://www.amazon.co.jp/shop/sugiyam/list/12ACG8I7D5ZFH?tag=otona_radio-22",
+      "shelf_items": [],
+      "action_plans": [],
+      "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/B0F3CNCPBF.jpg",
+      "rakuten_url": null,
+      "cover_scan": "/covers/B0FG28RWZL.jpg",
+      "summary_md": "▼『巨富を築く思考法 THINK AND GROW RICH』ナポレオン・ヒル 著／児島修 訳、青木仁志 監訳（アチーブメント出版）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/B0F3CNCPBF?tag=otona_radio-22&linkCode=ll1\n🎧 Audible（聴く読書）の無料体験: https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n📖 Kindle+（読み放題）の無料体験: https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=otona_radio-22\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。体験の対象の本は時期によって変わります。\n\n金の鉱脈が消え、機械を売って故郷へ帰った男がいました。ところが金は、掘るのをやめた所から、わずか1メートル先に眠っていたのです。この失敗を、彼はのちに保険の仕事で生かします。貨物列車でエジソンのもとへ向かった男や、36回断られても書き続けた作家の話も交えながら、ナポレオン・ヒルが説いた、豊かさへの13のステップをたどります。やりたい事を先延ばしにしてしまう時に、ゆっくり聞ける動画です。\n\n目次\n0:00 著者と本の紹介\n3:54 はじめに：人生を変える一冊との出会い\n11:56 はじめに：思考の力でトーマス・エジソンの共同事業者になった男\n27:07 願望：あらゆる達成の出発点（豊かさへの第1ステップ）\n39:19 信念：願望の達成を思い描き、信じる（豊かさへの第2ステップ）\n49:03 自己暗示：潜在意識に影響を与える媒体（豊かさへの第3ステップ）\n53:30 専門知識：個人的な経験や観察力を高める（豊かさへの第4ステップ）\n1:02:19 想像力：心の工房（豊かさへの第5ステップ）\n1:09:01 計画：願望を行動に結晶化させる（豊かさへの第6ステップ）\n1:18:58 決断：先延ばしをやめる方法（豊かさへの第7ステップ）\n1:22:22 プロローグ：時代を越えて読み継がれる『思考は現実化する』の原点\n1:25:10 第1章から第7章までの教え：思考から計画へ、豊かさへの土台\n1:33:51 決断――アメリカ独立宣言に刻まれた56人の覚悟\n1:42:18 忍耐力――鋼鉄の炭素のように、夢を現実に変える持続力\n1:50:24 マスターマインド――複数の頭脳が調和して生み出す力\n1:54:09 性エネルギーの転換――創造力と天才性を引き出す原動力\n2:00:35 第12章・第13章・第14章：潜在意識、脳、そして第六感――知恵の神殿への扉\n2:06:24 6つの恐怖の原因――成功を阻む心の敵と第7の悪魔\n2:15:23 エピローグ：実践マニュアルが導く、今日からの一歩\n\n本の内容を、私たちの言葉で紹介した動画です。成功や収入を約束するものではなく、お金に関わる事は、ご自身の判断でお決めください。病気や聞こえ、心の不調についての話も本の中の逸話ですので、気になる事がある時は、医師や専門の窓口にご相談ください。\n\n▶ 世の中の読み方が変わる本: https://www.amazon.co.jp/shop/sugiyam/list/12ACG8I7D5ZFH?tag=otona_radio-22\n\nこの動画はAIで制作しております。\n人名や地名の読み方や表記に誤りが含まれる場合があります。あらかじめご了承ください。",
+      "chapters": [
+        {
+          "t": "0:00",
+          "title": "著者と本の紹介"
+        },
+        {
+          "t": "3:54",
+          "title": "はじめに：人生を変える一冊との出会い"
+        },
+        {
+          "t": "11:56",
+          "title": "はじめに：思考の力でトーマス・エジソンの共同事業者になった男"
+        },
+        {
+          "t": "27:07",
+          "title": "願望：あらゆる達成の出発点（豊かさへの第1ステップ）"
+        },
+        {
+          "t": "39:19",
+          "title": "信念：願望の達成を思い描き、信じる（豊かさへの第2ステップ）"
+        },
+        {
+          "t": "49:03",
+          "title": "自己暗示：潜在意識に影響を与える媒体（豊かさへの第3ステップ）"
+        },
+        {
+          "t": "53:30",
+          "title": "専門知識：個人的な経験や観察力を高める（豊かさへの第4ステップ）"
+        },
+        {
+          "t": "1:02:19",
+          "title": "想像力：心の工房（豊かさへの第5ステップ）"
+        },
+        {
+          "t": "1:09:01",
+          "title": "計画：願望を行動に結晶化させる（豊かさへの第6ステップ）"
+        },
+        {
+          "t": "1:18:58",
+          "title": "決断：先延ばしをやめる方法（豊かさへの第7ステップ）"
+        },
+        {
+          "t": "1:22:22",
+          "title": "プロローグ：時代を越えて読み継がれる『思考は現実化する』の原点"
+        },
+        {
+          "t": "1:25:10",
+          "title": "第1章から第7章までの教え：思考から計画へ、豊かさへの土台"
+        },
+        {
+          "t": "1:33:51",
+          "title": "決断――アメリカ独立宣言に刻まれた56人の覚悟"
+        },
+        {
+          "t": "1:42:18",
+          "title": "忍耐力――鋼鉄の炭素のように、夢を現実に変える持続力"
+        },
+        {
+          "t": "1:50:24",
+          "title": "マスターマインド――複数の頭脳が調和して生み出す力"
+        },
+        {
+          "t": "1:54:09",
+          "title": "性エネルギーの転換――創造力と天才性を引き出す原動力"
+        },
+        {
+          "t": "2:00:35",
+          "title": "第12章・第13章・第14章：潜在意識、脳、そして第六感――知恵の神殿への扉"
+        },
+        {
+          "t": "2:06:24",
+          "title": "6つの恐怖の原因――成功を阻む心の敵と第7の悪魔"
+        },
+        {
+          "t": "2:15:23",
+          "title": "エピローグ：実践マニュアルが導く、今日からの一歩"
+        }
+      ],
+      "videos": [
+        {
+          "format": "long",
+          "variant": "kaibou",
+          "video_id": "0A4nmPbJjD4",
+          "url": "https://youtu.be/0A4nmPbJjD4",
+          "privacy": "public",
+          "publish_at": "2027-01-01T03:01:00+09:00",
+          "uploaded_at": "2026-12-31T17:51:45.139365+00:00"
         }
       ],
       "excerpt": null,
@@ -39477,6 +43242,81 @@
       "indexable_withheld": "unverified_against_source: ruleset=None（原著と照合し直すまで審査面へ出さない）"
     },
     {
+      "asin": "B0GSF5DC36",
+      "slug": "b0gsf5dc36",
+      "title_book": "科学的「お金」と「幸運」の引き寄せ方",
+      "title_video": "科学的「お金」と「幸運」の引き寄せ方｜小森圭太｜「もっとお金があれば」とつい考えてしまう人へ。不足の意識から離れ、先に幸",
+      "author": "本要約",
+      "publisher": null,
+      "genre": "自己啓発・人間関係・子育て",
+      "amazon_url": "https://www.amazon.co.jp/dp/B07P63HK3K?tag=otona_radio-22&linkCode=ll1",
+      "shelf_name": "習慣と人づきあいが変わる本",
+      "shelf_url": "https://www.amazon.co.jp/shop/sugiyam/list/20SHU65Q221H4?tag=otona_radio-22",
+      "shelf_items": [],
+      "action_plans": [],
+      "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/B07P63HK3K.jpg",
+      "rakuten_url": null,
+      "cover_scan": "/covers/B0GSF5DC36.jpg",
+      "summary_md": "▼『科学的「お金」と「幸運」の引き寄せ方』小森圭太 著（PHP研究所）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/B07P63HK3K?tag=otona_radio-22&linkCode=ll1\n🎧 Audible（聴く読書）の無料体験: https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n📖 Kindle+（読み放題）の無料体験: https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=otona_radio-22\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。体験の対象の本は時期によって変わります。\n\n「はぁ、もっとお金があればなぁ」。そう何度もつぶやいたことはありませんか。著者の小森圭太さんも、会社を離れて年収ゼロ円を味わった一人です。この本は、量子論と脳科学を手がかりに、お金と幸せの関係を語ります。南の島の漁師と経営コンサルタントの会話、買い物でお金を払う時の表情、迷った時に胸の反応で選ぶこと。身近な場面をたどりながら、すでにある豊かさに気づくための考え方を紹介します。一日の終わりなどに、ゆっくり聞ける動画です。\n\n目次\n0:00 著者と本の紹介\n3:41 はじめに\n6:01 引き寄せは科学的に説明できる\n22:24 幸せについて知っておきたい3つのこと\n35:54 潜在意識を書き換える方法\n52:38 幸せなお金持ちが実践していること\n1:04:33 終わりに\n\n本の内容を、私たちの言葉で紹介した動画です。量子論や脳科学の説明は著者の考えによるもので、科学的に定まった見方とは限らず、収入や幸運を約束するものでもありません。お金や仕事の大事な決定はご自身で判断し、借金や心身の不調でお困りの時は、専門の窓口や医療機関にご相談ください。\n\n▶ 習慣と人づきあいが変わる本: https://www.amazon.co.jp/shop/sugiyam/list/20SHU65Q221H4?tag=otona_radio-22\n\nこの動画はAIで制作しております。\n人名や地名の読み方や表記に誤りが含まれる場合があります。あらかじめご了承ください。",
+      "chapters": [
+        {
+          "t": "0:00",
+          "title": "著者と本の紹介"
+        },
+        {
+          "t": "3:41",
+          "title": "はじめに"
+        },
+        {
+          "t": "6:01",
+          "title": "引き寄せは科学的に説明できる"
+        },
+        {
+          "t": "22:24",
+          "title": "幸せについて知っておきたい3つのこと"
+        },
+        {
+          "t": "35:54",
+          "title": "潜在意識を書き換える方法"
+        },
+        {
+          "t": "52:38",
+          "title": "幸せなお金持ちが実践していること"
+        },
+        {
+          "t": "1:04:33",
+          "title": "終わりに"
+        }
+      ],
+      "videos": [
+        {
+          "format": "long",
+          "variant": "kaibou",
+          "video_id": "-8lcO7V6zlY",
+          "url": "https://youtu.be/-8lcO7V6zlY",
+          "privacy": "public",
+          "publish_at": "2026-12-31T09:57:00+09:00",
+          "uploaded_at": "2026-12-31T00:47:28.256553+00:00"
+        }
+      ],
+      "excerpt": null,
+      "article_category": null,
+      "article_tags": null,
+      "article_format": null,
+      "reading_time": null,
+      "article": null,
+      "sources": null,
+      "article_ruleset": null,
+      "article_has_source": true,
+      "article_review_status": null,
+      "article_reviewed_at": null,
+      "goods": [],
+      "indexable": false,
+      "has_raw": true,
+      "raw_type": "ocr",
+      "updated_at": null
+    },
+    {
       "asin": "B0GSQSSCMW",
       "slug": "b0gsqsscmw",
       "title_book": "ロードマップ",
@@ -40871,6 +44711,89 @@
       "raw_type": "ocr",
       "updated_at": "2026-07-28",
       "indexable_withheld": "substance_floor: 具体数値2<6, 検証できる主張1<3"
+    },
+    {
+      "asin": "B0GXYX6SWB",
+      "slug": "b0gxyx6swb",
+      "title_book": "運気のすごい磨き方",
+      "title_video": "運気のすごい磨き方｜masa｜自分は運が悪いと感じている人へ。毎日の「心の態度」の整え方が分かります",
+      "author": "本要約",
+      "publisher": null,
+      "genre": null,
+      "amazon_url": "https://www.amazon.co.jp/dp/B0G8W13PS7?tag=otona_radio-22&linkCode=ll1",
+      "shelf_name": "本のまとめ棚",
+      "shelf_url": "https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22",
+      "shelf_items": [],
+      "action_plans": [],
+      "amazon_cover_url": "https://images-na.ssl-images-amazon.com/images/P/B0G8W13PS7.jpg",
+      "rakuten_url": null,
+      "cover_scan": "/covers/B0GXYX6SWB.jpg",
+      "summary_md": "▼『運気のすごい磨き方』masa 著（三笠書房 王様文庫）\n▶ Amazonで見る: https://www.amazon.co.jp/dp/B0G8W13PS7?tag=otona_radio-22&linkCode=ll1\n🎧 Audible（聴く読書）の無料体験: https://www.amazon.co.jp/b/ref=adbl_JP_as_0068?ie=UTF8&node=7471076051&tag=otona_radio-22\n📖 Kindle+（読み放題）の無料体験: https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=otona_radio-22\n【PR】Amazonアソシエイトとして適格販売により収入を得ています。体験の対象の本は時期によって変わります。\n\n24歳の時、お母さんがうつ病になりました。正社員の仕事を辞め、コンビニのアルバイトで暮らしを立てながら、病院へ付き添う日々。そんなどん底で、著者のmasaさんは「ついてる」「ありがとう」と、良い言葉だけを使おうと決めます。この動画では、運の流れを左右するという「心の態度」の話を中心に、嫉妬から自分の願いを知る見方、「なんで」を「どうしたら」に変える問いかけ、エレベーターでの小さな気づかいがつないだご縁までを紹介します。がんばり続けて少し疲れた日に、ゆっくり聞ける動画です。\n\n目次\n0:00 著者と本の紹介\n4:45 はじめに\n7:22 心の態度がいいことを引き寄せる\n20:30 心を緩めて楽しいことにフォーカス\n30:17 起こることは偶然ではありません\n40:17 自分に優しくすると奇跡は日常になる\n50:01 苦悩はギフトと思えたら幸せは目前\n59:27 これからの自分が楽しみになる\n1:09:52 おわりに\n\n本の内容を、私たちの言葉で紹介した動画です。病気の回復やお金にまつわる話は著者や相談者の体験談で、同じ結果を約束するものではありません。心や体の不調は医療機関や専門の窓口に相談し、投資などお金のことはご自身の判断でお願いします。\n\n▶ 本のまとめ棚: https://www.amazon.co.jp/shop/sugiyam?tag=otona_radio-22\n\nこの動画はAIで制作しております。\n人名や地名の読み方や表記に誤りが含まれる場合があります。あらかじめご了承ください。",
+      "chapters": [
+        {
+          "t": "0:00",
+          "title": "著者と本の紹介"
+        },
+        {
+          "t": "4:45",
+          "title": "はじめに"
+        },
+        {
+          "t": "7:22",
+          "title": "心の態度がいいことを引き寄せる"
+        },
+        {
+          "t": "20:30",
+          "title": "心を緩めて楽しいことにフォーカス"
+        },
+        {
+          "t": "30:17",
+          "title": "起こることは偶然ではありません"
+        },
+        {
+          "t": "40:17",
+          "title": "自分に優しくすると奇跡は日常になる"
+        },
+        {
+          "t": "50:01",
+          "title": "苦悩はギフトと思えたら幸せは目前"
+        },
+        {
+          "t": "59:27",
+          "title": "これからの自分が楽しみになる"
+        },
+        {
+          "t": "1:09:52",
+          "title": "おわりに"
+        }
+      ],
+      "videos": [
+        {
+          "format": "long",
+          "variant": "kaibou",
+          "video_id": "lhdfyHS1-E0",
+          "url": "https://youtu.be/lhdfyHS1-E0",
+          "privacy": "public",
+          "publish_at": "2026-12-31T18:27:00+09:00",
+          "uploaded_at": "2026-12-31T08:37:38.083465+00:00"
+        }
+      ],
+      "excerpt": null,
+      "article_category": null,
+      "article_tags": null,
+      "article_format": null,
+      "reading_time": null,
+      "article": null,
+      "sources": null,
+      "article_ruleset": null,
+      "article_has_source": true,
+      "article_review_status": null,
+      "article_reviewed_at": null,
+      "goods": [],
+      "indexable": false,
+      "has_raw": true,
+      "raw_type": "ocr",
+      "updated_at": null
     },
     {
       "asin": "B0GYD975QQ",
@@ -42879,7 +46802,7 @@
           "variant": "kaibou",
           "video_id": "xyT9RuJxNMs",
           "url": "https://youtu.be/xyT9RuJxNMs",
-          "privacy": "private",
+          "privacy": "public",
           "publish_at": "2026-12-31T10:30:00+09:00",
           "uploaded_at": "2026-12-30T14:26:27.454919+00:00"
         }
